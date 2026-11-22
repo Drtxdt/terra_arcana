@@ -1,0 +1,225 @@
+import {shuffle,spreads} from './session.js';
+const $=id=>document.getElementById(id);
+const table=$('table'), pieces=$('pieces'), slots=$('slots'), act=$('act');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let catalog=[], remaining=[], placed=[], phase='idle', n=3, cursor=0;
+let epoch=0, timer=0, raf=0, snapping=false, gesture=null, auto=false, opening=[];
+let W=0,H=0,bw=0,bh=0,step=0, anchors=[], lastPick=0;
+const nodes=new Map(), poses=new WeakMap();
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+const duration=ms=>reduced.matches?0:ms;
+function dimensions(){
+  W=table.clientWidth;H=table.clientHeight;
+  bw=Math.min(W<620?W*.31:W*.185,H*.235,164);bh=bw*1984/1152;
+  step=Math.max(23,Math.min(bw*.36,W/14+7));
+  const done=['full','reading'].includes(phase), config=spreads[n], rows=Math.ceil(n/config.cols);
+  const availableHeight=H*(done?.91:.45), gap=W<620?8:18, label=24;
+  const sw=Math.min((W-32-(config.cols-1)*gap)/config.cols,(availableHeight/rows-label)*1152/1984,done?255:178);
+  const sh=sw*1984/1152;
+  const y0=done?(H-rows*(sh+label))/2:H*.04;
+  anchors=Array.from({length:n},(_,i)=>({x:W/2+(i%config.cols-(config.cols-1)/2)*(sw+gap),y:y0+sh/2+Math.floor(i/config.cols)*(sh+label),w:sw,h:sh,r:0}));
+}
+function move(el,{x,y,w,r=0},instant=false){
+  const t='translate3d('+(x-bw/2)+'px,'+(y-bh/2)+'px,0) rotate('+r+'deg) scale('+w/bw+')';
+  el.style.width=bw+'px';el.style.height=bh+'px';
+  el.style.transformOrigin='center';el.classList.toggle('live',instant);
+  el.style.transform=t;el.style.setProperty('--untilt',(-r*.32)+'deg');
+  poses.set(el,{x,y,w,r});
+}
+function make(card){
+  const el=document.createElement('button');el.className='piece';el.type='button';el.tabIndex=-1;
+  el.dataset.card=card.id;el.setAttribute('aria-label','选择这张牌');
+  el.innerHTML='<span class="lift"><span class="turn"><span class="back"></span><span class="front"></span></span></span>';
+  pieces.append(el);nodes.set(card.id,el);return el;
+}
+function slotLayout(){
+  while(slots.children.length<n){
+    const el=document.createElement('div');el.className='slot';el.setAttribute('aria-hidden','true');el.innerHTML='◇<span></span>';slots.append(el);
+  }
+  while(slots.children.length>n)slots.lastChild.remove();
+  anchors.forEach((p,i)=>{
+    const el=slots.children[i];el.style.cssText='width:'+p.w+'px;height:'+p.h+'px;transform:translate('+(p.x-p.w/2)+'px,'+(p.y-p.h/2)+'px)';
+    el.classList.toggle('next',phase==='choose'&&placed.length===i);el.firstElementChild.textContent=spreads[n].labels[i];
+  });
+}
+function fanPose(d){
+  const span=W<620?4.5:7, u=clamp(d/span,-1.2,1.2);
+  return {x:W/2+d*step,y:H*.74+u*u*Math.min(26,H*.04),w:bw*(1-.12*Math.min(1,Math.abs(u))),r:u*(W<620?13:21)};
+}
+function stackPose(d){
+  return {x:W/2+d*1.35,y:H*.72-Math.abs(d)*.65,w:bw,r:d*1.15};
+}
+let layoutKey='';
+function layout(instant=false){
+  const key=[W,H,n,phase,placed.length].join('/');
+  if(key!==layoutKey){dimensions();slotLayout();layoutKey=[W,H,n,phase,placed.length].join('/');}
+  const picking=phase==='choose', stack=phase==='idle'||phase==='shuffle';
+  const focus=clamp(Math.round(cursor),0,remaining.length-1);
+  const radius=stack?4:(W<620?6:8);
+  const shown=new Set(placed.map(v=>v.card.id));
+  if(picking||stack){
+    for(let i=Math.max(0,focus-radius);i<Math.min(remaining.length,focus+radius+1);i++){
+      const card=remaining[i],d=i-cursor;
+      const el=nodes.get(card.id)||make(card);shown.add(card.id);
+      if(gesture?.mode==='lift'&&gesture.el===el)continue;
+      el.disabled=!picking;el.tabIndex=picking&&i===focus?0:-1;
+      el.classList.toggle('selectable',picking);el.style.zIndex=String(120-Math.round(Math.abs(d)*4)+(d>0?1:0));
+      el.style.opacity=picking?String(clamp(radius+.45-Math.abs(d),0,1)):'1';
+      move(el,stack?stackPose(d):fanPose(d),instant);
+    }
+  }
+  for(const [id,el] of nodes){
+    if(!shown.has(id)){
+      nodes.delete(id);
+      if(!stack&&!picking&&!reduced.matches){
+        el.classList.remove('selectable');el.disabled=true;
+        const a=el.animate([{transform:el.style.transform,opacity:1},{transform:'translate('+ (W/2-bw/2)+'px,'+(H*.86-bh/2)+'px) scale(.17)',opacity:0}],{duration:360,fill:'forwards'});
+        a.finished.then(()=>el.remove()).catch(()=>el.remove());
+      }else el.remove();
+    }
+  }
+  placed.forEach((v,i)=>{v.el.style.zIndex=String(200+i);move(v.el,anchors[i],instant);});
+}
+function ui(){
+  const full=phase==='full'||phase==='reading';
+  $('phase').textContent=({idle:'备牌',shuffle:'洗牌中',choose:'选牌',full:'牌阵已就位',reading:'牌阵已揭示'})[phase];
+  $('count').textContent=placed.length+' / '+n;
+  $('hint').textContent=({idle:'选好牌阵，准备好时开始。',shuffle:'牌叠正在交错归拢。',choose:'左右拨动，轻点或向上拖出一张牌。',full:'轻点牌背翻开，点已揭示的牌可放大。',reading:'轻点牌面，细看这张牌。'})[phase];
+  act.textContent=({idle:'洗牌',shuffle:'跳过洗牌',choose:'抽取中间牌',full:auto?'揭示中…':'依次揭示',reading:'再来一局'})[phase];
+  act.disabled=auto||!catalog.length;
+  $('restart').hidden=phase!=='full'&&phase!=='choose';
+  $('spread').disabled=phase!=='idle';$('rev').disabled=phase!=='idle';
+  for(const v of placed){v.el.disabled=!full;v.el.tabIndex=full?0:-1;}
+}
+function stopScroll(){cancelAnimationFrame(raf);raf=0;snapping=false;}
+function reset(){
+  epoch++;clearTimeout(timer);stopScroll();for(const a of opening)a.cancel();opening=[];
+  gesture=null;auto=false;phase='idle';placed=[];nodes.clear();pieces.replaceChildren();
+  remaining=catalog;cursor=Math.floor(remaining.length/2);layout(true);ui();
+}
+function begin(){
+  if(!catalog.length)return;
+  remaining=shuffle(catalog,$('rev').checked);cursor=Math.floor(remaining.length/2);phase='shuffle';layout(true);ui();
+  if(reduced.matches){openFan();return;}
+  opening=[...nodes.values()].map((el,i)=>{
+    const t=el.style.transform,dir=i%2?-1:1;
+    return el.animate([{transform:t},{transform:t+' translateX('+dir*bw*.6+'px) rotate('+dir*9+'deg)',offset:.43},{transform:t}],{duration:645,easing:'cubic-bezier(.3,.05,.25,1)'});
+  });
+  timer=setTimeout(openFan,650);
+}
+function openFan(){
+  if(phase!=='shuffle')return;
+  clearTimeout(timer);for(const a of opening)a.cancel();opening=[];
+  phase='choose';
+  // Seed newly visible edge cards at the stack before they fan out.
+  const radius=W<620?6:8;
+  remaining.slice(Math.max(0,cursor-radius),cursor+radius+1).forEach(c=>{if(!nodes.has(c.id))move(make(c),stackPose(0),true)});
+  pieces.getBoundingClientRect();layout();
+  if(!reduced.matches)for(const [id,el] of nodes){const lag=Math.min(88,Math.abs(remaining.findIndex(c=>c.id===id)-cursor)*10);el.style.transitionDelay=lag+'ms';setTimeout(()=>el.style.transitionDelay='',560);}
+  ui();
+}
+function centerOn(target,ms=220){
+  stopScroll();target=clamp(Math.round(target),0,remaining.length-1);
+  if(reduced.matches||Math.abs(cursor-target)<.01){cursor=target;layout(true);return;}
+  const from=cursor,start=performance.now();snapping=true;
+  function tick(now){const p=Math.min(1,(now-start)/ms);cursor=from+(target-from)*(1-(1-p)**3);layout(true);
+    if(p<1)raf=requestAnimationFrame(tick);else stopScroll();}
+  raf=requestAnimationFrame(tick);
+}
+function pick(el){
+  if(phase!=='choose'||!el||el.dataset.placed!==undefined)return;
+  const i=remaining.findIndex(c=>c.id===el.dataset.card);if(i<0)return;el.style.transitionDelay='';
+  stopScroll();lastPick=performance.now();const [card]=remaining.splice(i,1);
+  const v={card,el,shown:false};placed.push(v);el.dataset.placed=String(placed.length-1);el.style.opacity='1';
+  el.classList.remove('selectable');el.setAttribute('aria-label',spreads[n].labels[placed.length-1]+'，翻开');
+  const print=document.createElement('span');print.className='print';
+  const img=new Image();img.alt='';img.src='art/'+card.id+'.webp';
+  const mark=document.createElement('span');mark.className='mark';mark.textContent=card.mark;
+  const title=document.createElement('small');title.textContent=card.title;
+  print.append(img,mark,title);el.querySelector('.front').append(print);v.img=img;
+  cursor=clamp(Math.round(cursor)-(i<cursor?1:0),0,remaining.length-1);
+  if(placed.length===n)phase='full';layout();ui();
+}
+async function reveal(v){
+  if(!v||v.shown||v.loading||!['full','reading'].includes(phase))return;
+  const id=epoch;v.loading=true;
+  try{if(!v.img.complete||!v.img.naturalWidth){if(v.img.complete)v.img.src='art/'+v.card.id+'.webp';await v.img.decode();}}
+  catch{if(id===epoch)$('hint').textContent='牌面未加载，请再点一次重试。';return;}
+  finally{v.loading=false;}
+  if(id!==epoch)return;
+  v.shown=true;v.el.classList.toggle('reverse',v.card.reversed);v.el.classList.add('revealed');
+  v.el.setAttribute('aria-label',v.card.title+'，'+(v.card.reversed?'逆位':'正位')+'，放大');
+  if(placed.every(x=>x.shown))phase='reading';ui();
+}
+async function sequence(){
+  if(auto)return;const id=epoch;auto=true;ui();
+  for(const v of placed){if(epoch!==id)return;if(!v.shown){await reveal(v);if(epoch!==id)return;if(!v.shown)break;await wait(duration(270));}}
+  if(id===epoch){auto=false;ui();}
+}
+function zoom(v){
+  const im=new Image();im.src=v.img.src;im.alt=v.card.title;
+  im.style.transform=v.card.reversed?'rotate(180deg)':'';
+  $('large').replaceChildren(im);$('caption').textContent=v.card.mark+' · '+v.card.title+' · '+v.card.operator+' · '+(v.card.reversed?'逆位':'正位')+' ｜ '+v.card.en;
+  $('zoom').showModal();
+}
+function primaryAction(){if(phase==='idle')begin();else if(phase==='shuffle')openFan();else if(phase==='choose')pick(nodes.get(remaining[Math.round(cursor)].id));else if(phase==='full')sequence();else reset()}
+let touchAction=null,lastTouchAction=-Infinity;
+act.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')touchAction={id:e.pointerId,x:e.clientX,y:e.clientY};});
+act.addEventListener('pointercancel',()=>touchAction=null);
+act.addEventListener('pointerup',e=>{if(touchAction?.id===e.pointerId&&Math.hypot(e.clientX-touchAction.x,e.clientY-touchAction.y)<9){lastTouchAction=performance.now();primaryAction();}touchAction=null;});
+act.onclick=e=>{const touchClick=e.pointerType==='touch'||e.sourceCapabilities?.firesTouchEvents;if(!touchClick||performance.now()-lastTouchAction>700)primaryAction();};
+$('restart').onclick=reset;
+$('spread').onclick=e=>{const b=e.target.closest('[data-n]');if(!b||phase!=='idle')return;n=Number(b.dataset.n);
+  for(const item of $('spread').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));layout();ui();};
+$('help').onclick=()=>$('guide').showModal();
+table.addEventListener('click',e=>{
+  const el=e.target.closest('.piece');if(!el)return;
+  if(el.hasAttribute('data-placed')){
+    if(performance.now()-lastPick<220)return;
+    const v=placed[Number(el.dataset.placed)];if(v.shown)zoom(v);else reveal(v);
+  }else if(e.detail===0)pick(el);
+});
+table.addEventListener('pointerdown',e=>{
+  if(phase!=='choose'||gesture||e.button!==0)return;
+  const el=e.target.closest('.piece');if(!el||el.dataset.placed!==undefined)return;
+  const stopping=snapping;stopScroll();
+  gesture={el,id:e.pointerId,x:e.clientX,y:e.clientY,lastX:e.clientX,time:e.timeStamp,v:0,start:cursor,pose:poses.get(el),mode:stopping?'stop':'pending'};
+  table.setPointerCapture(e.pointerId);
+});
+table.addEventListener('pointermove',e=>{
+  const g=gesture;if(!g||g.id!==e.pointerId)return;
+  const dx=e.clientX-g.x,dy=e.clientY-g.y;
+  if(g.mode==='stop')return;
+  if(g.mode==='pending'&&Math.max(Math.abs(dx),Math.abs(dy))>7)g.mode=dy < -Math.abs(dx)*1.15?'lift':'pan';
+  if(g.mode==='pan'){cursor=clamp(g.start-dx/step,0,remaining.length-1);g.v=.65*g.v+.35*(g.lastX-e.clientX)/Math.max(1,e.timeStamp-g.time)/step;layout(true);}
+  if(g.mode==='lift'){g.el.classList.remove('selectable');g.el.style.zIndex='400';move(g.el,{...g.pose,x:g.pose.x+dx,y:g.pose.y+dy,r:0},true);}
+  g.lastX=e.clientX;g.time=e.timeStamp;
+});
+function endPointer(e,cancel=false){
+  const g=gesture;if(!g||g.id!==e.pointerId)return;
+  gesture=null;if(table.hasPointerCapture(g.id))table.releasePointerCapture(g.id);
+  if(cancel){centerOn(cursor);layout();return;}
+  if(g.mode==='pending'||(g.mode==='lift'&&g.y-e.clientY>Math.min(64,bh*.25)))pick(g.el);
+  else if(g.mode==='pan'){const velocity=e.timeStamp-g.time>80||reduced.matches?0:g.v;centerOn(cursor+clamp(velocity*140,-8,8),velocity?360:180);}
+  else if(g.mode==='stop')centerOn(cursor,150);
+  else layout();
+}
+table.onpointerup=e=>endPointer(e);table.onpointercancel=e=>endPointer(e,true);
+table.onlostpointercapture=e=>endPointer(e,true);
+table.addEventListener('wheel',e=>{
+  if(phase!=='choose'||gesture)return;e.preventDefault();stopScroll();clearTimeout(timer);
+  const delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;
+  cursor=clamp(cursor+delta*(e.deltaMode===1?16:1)/step,0,remaining.length-1);layout(true);
+  timer=setTimeout(()=>{if(phase==='choose'&&!gesture)centerOn(cursor,180)},110);
+},{passive:false});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&gesture){endPointer({pointerId:gesture.id},true);return;}
+  if(phase!=='choose'||document.querySelector('dialog[open]')||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+  e.preventDefault();stopScroll();cursor=clamp(Math.round(cursor)+(e.key==='ArrowRight'?1:-1),0,remaining.length-1);layout(reduced.matches);
+  nodes.get(remaining[cursor].id)?.focus({preventScroll:true});
+});
+new ResizeObserver(()=>{layoutKey='';if(gesture)endPointer({pointerId:gesture.id},true);layout(true)}).observe(table);
+try{const r=await fetch('deck.json');if(!r.ok)throw Error();catalog=await r.json();reset();}
+catch{$('hint').textContent='牌组加载失败，请刷新重试。';}
+
