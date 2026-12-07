@@ -1,0 +1,1560 @@
+{
+  "MA00": {
+    "upright": {
+      "core": "陌生的路口唤起了试一试的兴致。",
+      "challenge": "踏出第一步时，很难同时看清整段路。",
+      "advice": "给自己一次随时可以回头的小尝试。",
+      "themes": [
+        "freedom",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "一心赶路时，脚下的缺口容易被忽略。",
+      "challenge": "新鲜感过去以后，收尾的责任依然在。",
+      "advice": "出发前查好一项关键条件，也想好如何返回。",
+      "themes": [
+        "action",
+        "constraint"
+      ]
+    }
+  },
+  "MA01": {
+    "upright": {
+      "core": "手边已有材料可以把一个念头做成实物。",
+      "challenge": "太多工具摊在面前，反而容易忘记想做什么。",
+      "advice": "挑一个清楚的小目标，用现有资源把它完成。",
+      "themes": [
+        "craft",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "忙着展示本领，可能挤掉了真正创作的时间。",
+      "challenge": "漂亮的承诺让人难以分清能力和愿望。",
+      "advice": "把最想证明的一句话落实成可检验的样品。",
+      "themes": [
+        "constraint",
+        "craft"
+      ]
+    }
+  },
+  "MA02": {
+    "upright": {
+      "core": "值得留意的线索，藏在你尚未说出口的感受里。",
+      "challenge": "急于听取答案，可能盖过自己细微的迟疑。",
+      "advice": "安静片刻，把直觉与支持它的观察分别记下。",
+      "themes": [
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "压下心里的疑问久了，连疑问从何而来也会模糊。",
+      "challenge": "没有说开的事容易在沉默里越变越重。",
+      "advice": "找一个能安心开口的场合，先问清一件小事。",
+      "themes": [
+        "reflection",
+        "constraint"
+      ]
+    }
+  },
+  "MA03": {
+    "upright": {
+      "core": "持续的照料给尚在生长的事物留出了空间。",
+      "challenge": "成长有自己的速度，催促也会消耗养分。",
+      "advice": "观察眼下最缺什么，再给一份恰好的照顾。",
+      "themes": [
+        "recovery",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "把精力都用于照顾别人，自己的创意便少了养分。",
+      "challenge": "习惯随时回应，让疲惫很难被察觉。",
+      "advice": "把一段原本留给别人的时间留给自己。",
+      "themes": [
+        "constraint",
+        "recovery"
+      ]
+    }
+  },
+  "MA04": {
+    "upright": {
+      "core": "明确的责任和界线让人知道可以依靠什么。",
+      "challenge": "制定规则的人也需要承担规则带来的后果。",
+      "advice": "把分工讲清楚，并说明遇到意外由谁负责。",
+      "themes": [
+        "stability",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "曾经有用的规矩，可能正挡住处理新问题的人。",
+      "challenge": "事事需要批准，会让真正的责任变得模糊。",
+      "advice": "找出一条失效的规定，请执行它的人参与调整。",
+      "themes": [
+        "constraint",
+        "conflict"
+      ]
+    }
+  },
+  "MA05": {
+    "upright": {
+      "core": "一段传承下来的经验，可以帮人少走弯路。",
+      "challenge": "学会做法之后，还要理解它适用的条件。",
+      "advice": "请有经验的人讲一个例外，听听当时如何判断。",
+      "themes": [
+        "connection",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "沿用已久的答案，和眼前在意的价值出现了距离。",
+      "challenge": "对惯例提出疑问，可能牵动归属感。",
+      "advice": "说清你愿意保留的部分，再讨论想改变的一条。",
+      "themes": [
+        "freedom",
+        "conflict"
+      ]
+    }
+  },
+  "MA06": {
+    "upright": {
+      "core": "真诚的选择会让彼此看见各自珍视的东西。",
+      "challenge": "好感和默契无法代替对重要事情的明确约定。",
+      "advice": "分别说出一个不可割舍的愿望，再找交集。",
+      "themes": [
+        "connection",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "迟迟不表态，也会让一段关系承受选择的后果。",
+      "challenge": "为了维持和气，真实分歧可能一直没有名字。",
+      "advice": "从一个具体决定谈起，听清双方各自在保护什么。",
+      "themes": [
+        "conflict",
+        "connection"
+      ]
+    }
+  },
+  "MA07": {
+    "upright": {
+      "core": "几股不同的力量可以朝同一个方向前进。",
+      "challenge": "速度越快，微小的方向偏差越难及时察觉。",
+      "advice": "定一个检查点，到那里再决定是否继续加速。",
+      "themes": [
+        "action",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "争着跑在前面，容易偏离最初想去的地方。",
+      "challenge": "越用力纠正，越可能在两个极端间摇摆。",
+      "advice": "先慢下来，说出这趟路真正的终点。",
+      "themes": [
+        "action",
+        "conflict"
+      ]
+    }
+  },
+  "MA08": {
+    "upright": {
+      "core": "温和而持续的回应，也能承接强烈的情绪。",
+      "challenge": "耐心需要补充，强撑会让分寸越来越难把握。",
+      "advice": "回应之前留出一口呼吸，选一句坚定而温和的话。",
+      "themes": [
+        "stability",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "耐性接近用尽时，小摩擦也会显得格外刺耳。",
+      "challenge": "把一时失态看成能力不足，会加重自我怀疑。",
+      "advice": "先离开让你绷紧的场合，给自己一个缓冲。",
+      "themes": [
+        "constraint",
+        "recovery"
+      ]
+    }
+  },
+  "MA09": {
+    "upright": {
+      "core": "独处让自己的判断，逐渐从众多声音里清晰起来。",
+      "challenge": "继续搜集意见，可能推迟与自己真正的疑问相处。",
+      "advice": "腾出一段安静时间，写下此刻最想弄懂的问题。",
+      "themes": [
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "独自揣摩太久，可能已经听不到有用的回应。",
+      "challenge": "封闭起来的想法，很难靠反复思考自行松动。",
+      "advice": "把一个还没想通的问题交给值得信任的人听听。",
+      "themes": [
+        "constraint",
+        "connection"
+      ]
+    }
+  },
+  "MA10": {
+    "upright": {
+      "core": "局势正在转动，原先不起眼的机会可能来到近处。",
+      "challenge": "机会经过的时点，并不完全听从个人安排。",
+      "advice": "看看最近哪项条件变了，再调整原定计划。",
+      "themes": [
+        "change",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "熟悉的困局再次出现，提示旧有应对方式值得检查。",
+      "challenge": "想让一切回到从前，会耗尽应变所需的力气。",
+      "advice": "回想上一次遇到相似局面时，哪一步可以换个做法。",
+      "themes": [
+        "change",
+        "constraint"
+      ]
+    }
+  },
+  "MA11": {
+    "upright": {
+      "core": "一项决定需要经得起事实和后果的双重检验。",
+      "challenge": "只从熟悉的一侧看问题，会错过另一侧的代价。",
+      "advice": "把已知事实列出来，也给受影响的人发言的机会。",
+      "themes": [
+        "reflection",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "标准在不同人身上被用得不一样，判断便容易偏斜。",
+      "challenge": "承认自己的疏漏，比找一个替罪者更费力。",
+      "advice": "重看一个有争议的决定，说明你愿意修正的地方。",
+      "themes": [
+        "conflict",
+        "reflection"
+      ]
+    }
+  },
+  "MA12": {
+    "upright": {
+      "core": "暂时放手，可以从意外的角度看清僵局。",
+      "challenge": "在没有可见进展时，主动等待需要定力。",
+      "advice": "换一个当事人的位置，看原来的问题有何不同。",
+      "themes": [
+        "reflection",
+        "change"
+      ]
+    },
+    "reversed": {
+      "core": "一再让步却没有带来变化，等待可能已经变成消耗。",
+      "challenge": "付出越多，越难承认原来的约定需要重谈。",
+      "advice": "给这段等待定一个期限和重新讨论的条件。",
+      "themes": [
+        "constraint",
+        "action"
+      ]
+    }
+  },
+  "MA13": {
+    "upright": {
+      "core": "一个阶段走到尽头，也为新的生活方式腾出了位置。",
+      "challenge": "即使决定合适，告别仍可能带来舍不得。",
+      "advice": "给结束留一个具体动作，归还、整理或道别都可以。",
+      "themes": [
+        "change",
+        "freedom"
+      ]
+    },
+    "reversed": {
+      "core": "旧的身份或习惯已经松动，脚步却仍停在原处。",
+      "challenge": "熟悉感会让耗尽作用的安排显得不可替代。",
+      "advice": "从一件已经完成使命的小事开始松手。",
+      "themes": [
+        "constraint",
+        "change"
+      ]
+    }
+  },
+  "MA14": {
+    "upright": {
+      "core": "不同节奏经过慢慢调和，有机会找到可持续的比例。",
+      "challenge": "急于一次调准，会错过细微调整产生的效果。",
+      "advice": "只改动一个变量，留出观察变化的时间。",
+      "themes": [
+        "stability",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "一阵猛冲接着一阵耗尽，可能让节奏越来越乱。",
+      "challenge": "靠另一个极端补偿当前的失衡，往往难以持久。",
+      "advice": "找回一个能够连续维持几天的小习惯。",
+      "themes": [
+        "recovery",
+        "conflict"
+      ]
+    }
+  },
+  "MA15": {
+    "upright": {
+      "core": "某种即时满足带来吸引，也可能让选择的余地变小。",
+      "challenge": "习以为常的依赖，往往最难被自己看见。",
+      "advice": "记下最难停手的一刻，辨认当时真正需要的东西。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "看清束缚的运作方式后，重新选择的空间开始出现。",
+      "challenge": "刚松开的旧习惯，仍可能在熟悉的情境里回来。",
+      "advice": "为容易失手的时刻，预先准备一个可行的替代动作。",
+      "themes": [
+        "freedom",
+        "change"
+      ]
+    }
+  },
+  "MA16": {
+    "upright": {
+      "core": "意外的变化，让原有结构里的裂缝显露出来。",
+      "challenge": "事情尚在变动时，很难分清哪些部分还能依靠。",
+      "advice": "先确认眼下稳固的支点，再决定从哪里重整。",
+      "themes": [
+        "change",
+        "conflict"
+      ]
+    },
+    "reversed": {
+      "core": "表面恢复平静，旧变动的余波可能仍在。",
+      "challenge": "反复遮住裂缝，会推迟真正的修整。",
+      "advice": "检查一个迟迟未处理的薄弱处，安排能做到的修补。",
+      "themes": [
+        "constraint",
+        "change"
+      ]
+    }
+  },
+  "MA17": {
+    "upright": {
+      "core": "一点可以相信的事，为慢慢恢复提供了方向。",
+      "challenge": "恢复的速度不均匀，偶尔低落容易被误读为倒退。",
+      "advice": "留意一件比昨日轻松的小事，并为它多留些空间。",
+      "themes": [
+        "recovery",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "看不见明显进展时，希望也会暂时显得遥远。",
+      "challenge": "试着强迫自己振作，反而多出一层负担。",
+      "advice": "先照顾当日的精力，向愿意陪伴的人发出一个信号。",
+      "themes": [
+        "recovery",
+        "connection"
+      ]
+    }
+  },
+  "MA18": {
+    "upright": {
+      "core": "线索还在雾里，感受能提示你去哪里多看一眼。",
+      "challenge": "熟悉的恐惧可能替不完整的信息补上情节。",
+      "advice": "把亲眼所见和心中猜测分开，给未知留个空位。",
+      "themes": [
+        "reflection",
+        "change"
+      ]
+    },
+    "reversed": {
+      "core": "一些模糊的影子开始散开，先前的推测值得重新核对。",
+      "challenge": "旧的担忧可能比新的证据更先浮现。",
+      "advice": "找出一项已经可以查证的细节，慢慢缩小疑问。",
+      "themes": [
+        "reflection",
+        "recovery"
+      ]
+    }
+  },
+  "MA19": {
+    "upright": {
+      "core": "明朗的时刻让人看见自己的生命力，也愿意与人分享。",
+      "challenge": "事情顺畅时，容易跳过对共同付出的感谢。",
+      "advice": "把具体的好消息告诉一起出力的人。",
+      "themes": [
+        "connection",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "喜悦可能来得比预想慢，微小的好转仍值得留意。",
+      "challenge": "拿眼前的感受和想象中的快乐比较，会添一层失望。",
+      "advice": "挑一件当下确实能享受的小事，好好过完它。",
+      "themes": [
+        "recovery",
+        "reflection"
+      ]
+    }
+  },
+  "MA20": {
+    "upright": {
+      "core": "重新回看一路的选择，可能听见一个更清楚的召唤。",
+      "challenge": "回应改变，需要承认有些旧判断已经过时。",
+      "advice": "写下你如今会作出不同选择的一件事，再试一次。",
+      "themes": [
+        "reflection",
+        "change"
+      ]
+    },
+    "reversed": {
+      "core": "心里的批评声太响，盖过了真正想回应的事。",
+      "challenge": "反复审判过去，容易把下一步也拖进迟疑。",
+      "advice": "把一句责备换成一个具体的改进动作。",
+      "themes": [
+        "constraint",
+        "recovery"
+      ]
+    }
+  },
+  "MA21": {
+    "upright": {
+      "core": "散落的经验终于连成整体，一个阶段可以安心收束。",
+      "challenge": "急着开启下一段路，可能跳过对成果的确认。",
+      "advice": "整理交接和收尾，留下一份可供回看的记录。",
+      "themes": [
+        "stability",
+        "craft"
+      ]
+    },
+    "reversed": {
+      "core": "主体工作已接近完成，仍有一处接口尚未合上。",
+      "challenge": "最后几步缺少新鲜感，容易被新的目标挤开。",
+      "advice": "列出完成所需的最小清单，先关掉一个尾项。",
+      "themes": [
+        "constraint",
+        "craft"
+      ]
+    }
+  },
+  "WA01": {
+    "upright": {
+      "core": "一个新念头带来了立即动手的劲头。",
+      "challenge": "灵感正盛时，可能把开头想得比实际更大。",
+      "advice": "趁印象鲜明做一个粗样，看看最吸引你的是哪部分。",
+      "themes": [
+        "action",
+        "craft"
+      ]
+    },
+    "reversed": {
+      "core": "热情仍在寻找可以落脚的方向。",
+      "challenge": "同时追着几个开头跑，容易把火苗耗散。",
+      "advice": "选一个成本最低的试法，试完再决定要不要继续。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    }
+  },
+  "WA02": {
+    "upright": {
+      "core": "站在出发前的高处，可以比较不同路线的远景。",
+      "challenge": "计划看得越远，越需要分清哪些条件仍待证实。",
+      "advice": "为两条可行路线各找一个值得打听的问题。",
+      "themes": [
+        "reflection",
+        "freedom"
+      ]
+    },
+    "reversed": {
+      "core": "过于依赖熟悉的地图，可能让选择看起来比实际更少。",
+      "challenge": "踌躇有时来自对另一条路缺少具体认识。",
+      "advice": "找一个走过不同路线的人，问问第一步怎样迈出。",
+      "themes": [
+        "constraint",
+        "change"
+      ]
+    }
+  },
+  "WA03": {
+    "upright": {
+      "core": "先前投出的努力正在远处逐渐显出回应。",
+      "challenge": "等待回音时，还要给后续合作和扩展留出容量。",
+      "advice": "为第一批反馈预留时间，再决定下一次投入。",
+      "themes": [
+        "action",
+        "change"
+      ]
+    },
+    "reversed": {
+      "core": "等候的回应迟迟未到，原定节奏需要重新估量。",
+      "challenge": "把沉默当成失败，可能过早撤走已有投入。",
+      "advice": "追踪进度卡在何处，再决定催办还是改道。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    }
+  },
+  "WA04": {
+    "upright": {
+      "core": "一个稳当的落脚处，让人可以放下忙碌共同庆祝。",
+      "challenge": "忙着办好每个细节，有时反而忽略了身边的人。",
+      "advice": "邀请一起出力的人，分享一个值得纪念的瞬间。",
+      "themes": [
+        "connection",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "庆祝的时机或方式与期待有了落差。",
+      "challenge": "表面热闹的安排，未必照顾到每个人的归属感。",
+      "advice": "问问缺席或沉默的人，希望怎样参与。",
+      "themes": [
+        "connection",
+        "conflict"
+      ]
+    }
+  },
+  "WA05": {
+    "upright": {
+      "core": "几种主张同时登场，碰撞也能激发新的做法。",
+      "challenge": "没有共同规则，讨论就容易滑向争输赢。",
+      "advice": "先约定比较方案的标准，再各试一个具体做法。",
+      "themes": [
+        "conflict",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "消耗性的较量或刻意避开的争执，正在拖慢合作。",
+      "challenge": "表面安静下来，并不代表分歧已有出口。",
+      "advice": "把争议缩小到一件能讨论的事，给双方相同的时间。",
+      "themes": [
+        "conflict",
+        "constraint"
+      ]
+    }
+  },
+  "WA06": {
+    "upright": {
+      "core": "一项努力得到看见，也为下一步积累了信心。",
+      "challenge": "掌声集中在少数人身上，幕后付出容易被遗漏。",
+      "advice": "说清成果如何达成，并点出帮过忙的人。",
+      "themes": [
+        "action",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "外界的评价和实际投入并不总是同步。",
+      "challenge": "把目光全放在掌声上，会让自己的标准变得模糊。",
+      "advice": "为这次努力写下一条自己认可的成果证据。",
+      "themes": [
+        "reflection",
+        "constraint"
+      ]
+    }
+  },
+  "WA07": {
+    "upright": {
+      "core": "在压力之中守住立场，需要知道什么最值得捍卫。",
+      "challenge": "每个质疑都回应，会消耗原本用于守住边界的精力。",
+      "advice": "选出核心底线，用一个具体理由说明它。",
+      "themes": [
+        "conflict",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "长时间防守正在耗尽精力，原先的立场也容易动摇。",
+      "challenge": "把所有退让都视为失败，会错过保存力量的机会。",
+      "advice": "划分必须坚持与可以协商的部分，放下一场次要争执。",
+      "themes": [
+        "constraint",
+        "recovery"
+      ]
+    }
+  },
+  "WA08": {
+    "upright": {
+      "core": "消息和行动接连抵达，事情有了向前的动能。",
+      "challenge": "许多环节同步加速时，一处旧信息就会引起错位。",
+      "advice": "在推进前确认接手人、时间和最新版本。",
+      "themes": [
+        "action",
+        "change"
+      ]
+    },
+    "reversed": {
+      "core": "进展忽快忽慢，冲动发出的消息可能又要追回。",
+      "challenge": "一味催促会盖过真正拖慢进度的环节。",
+      "advice": "先确认哪一步必须等待，再处理能独立完成的部分。",
+      "themes": [
+        "constraint",
+        "action"
+      ]
+    }
+  },
+  "WA09": {
+    "upright": {
+      "core": "过去的经验让人懂得防备，也积累了继续的韧性。",
+      "challenge": "随时戒备会耗费原本用来恢复的力量。",
+      "advice": "保留必要的防线，为自己安排明确的换班时间。",
+      "themes": [
+        "stability",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "经历过太多消耗后，连伸来的援手也容易被看成威胁。",
+      "challenge": "疲惫会让每一道小摩擦都像新一轮攻防。",
+      "advice": "把一件风险低的小事交给可信的人试试看。",
+      "themes": [
+        "constraint",
+        "connection"
+      ]
+    }
+  },
+  "WA10": {
+    "upright": {
+      "core": "终点渐近，承担的责任却也累积得格外沉重。",
+      "challenge": "双手占满时，很难看见其实可以放下什么。",
+      "advice": "逐项检查手里的任务，把可交接的一项说清交出去。",
+      "themes": [
+        "constraint",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "超载已经使继续独扛的代价变得清楚。",
+      "challenge": "口头答应分担，若无明确交接，负担仍会回到原处。",
+      "advice": "为移出的责任约好接手人、范围和期限。",
+      "themes": [
+        "freedom",
+        "connection"
+      ]
+    }
+  },
+  "WAP": {
+    "upright": {
+      "core": "好奇心带你摸到一个值得尝试的新领域。",
+      "challenge": "新鲜劲过后，需要一个足够小的练习留住兴趣。",
+      "advice": "用今天能完成的实验，把第一个问题问到底。",
+      "themes": [
+        "action",
+        "craft"
+      ]
+    },
+    "reversed": {
+      "core": "冲动开启的项目，正经历热情回落的阶段。",
+      "challenge": "一开始就追求熟练，会让探索显得索然无味。",
+      "advice": "挑回最初令你好奇的一个细节，换种方式玩一遍。",
+      "themes": [
+        "constraint",
+        "craft"
+      ]
+    }
+  },
+  "WAK": {
+    "upright": {
+      "core": "行动的胆量可以带你越过迟迟未跨出的门槛。",
+      "challenge": "奔向新目标时，容易把承诺过的收尾留在身后。",
+      "advice": "出发前说明行动范围，并约好回报进展的时点。",
+      "themes": [
+        "action",
+        "freedom"
+      ]
+    },
+    "reversed": {
+      "core": "起步很快，耐心却可能赶不上计划的长度。",
+      "challenge": "接连转换目标，会让每条路都只走到开头。",
+      "advice": "先完成手里一段路，再决定下一次冒险。",
+      "themes": [
+        "action",
+        "constraint"
+      ]
+    }
+  },
+  "WAQ": {
+    "upright": {
+      "core": "自在表达自己的热情，也能鼓励身边的人行动。",
+      "challenge": "带动气氛时，仍需给安静的人留下自己的节奏。",
+      "advice": "清楚分享你的想法，再邀请别人提出不同的做法。",
+      "themes": [
+        "freedom",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "过于留意别人是否赞同，会磨损原本自然的自信。",
+      "challenge": "越想证明自己，越难听清真正感兴趣的事。",
+      "advice": "做一件无需展示也愿意完成的事。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    }
+  },
+  "WAG": {
+    "upright": {
+      "core": "清楚的远景让分散的行动能够汇向共同方向。",
+      "challenge": "带头的人还要为节奏和资源的分配负责。",
+      "advice": "说清目标，让最靠近现场的人决定一个执行细节。",
+      "themes": [
+        "action",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "急于掌控全局，可能压缩了团队判断和试错的空间。",
+      "challenge": "未经倾听的指令会让不同意见转入沉默。",
+      "advice": "把一个已下定论的安排重新开放给具体反馈。",
+      "themes": [
+        "conflict",
+        "constraint"
+      ]
+    }
+  },
+  "CU01": {
+    "upright": {
+      "core": "一份新生的感受，正在寻找被接纳和表达的空间。",
+      "challenge": "感情初起时，急着给它命名可能反而束住它。",
+      "advice": "留意今天让你心软的一刻，试着说给自己听。",
+      "themes": [
+        "connection",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "习惯把杯口盖住，连自己的需要也可能变得难以辨认。",
+      "challenge": "照顾别人之前，杯中可供分享的东西已经不多。",
+      "advice": "给自己一段无需回应任何人的时间，辨认此刻的感受。",
+      "themes": [
+        "constraint",
+        "recovery"
+      ]
+    }
+  },
+  "CU02": {
+    "upright": {
+      "core": "双向的回应让信任有了可以落脚的地方。",
+      "challenge": "彼此亲近时，容易以为对方自然知道自己的期待。",
+      "advice": "各自说出愿意付出什么，也说出希望得到的回应。",
+      "themes": [
+        "connection",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "关系中的付出和回应可能没有落在同一处。",
+      "challenge": "猜测对方怎么想，会让真正的分歧藏得更深。",
+      "advice": "从最近一次错过的回应谈起，确认彼此的理解。",
+      "themes": [
+        "connection",
+        "conflict"
+      ]
+    }
+  },
+  "CU03": {
+    "upright": {
+      "core": "有人可以一起庆祝，平常的小事也有了回响。",
+      "challenge": "群体中的默契，有时会把新来的人留在圈外。",
+      "advice": "向一位很久没有联系的朋友发出具体邀请。",
+      "themes": [
+        "connection",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "朋友圈里的摩擦或距离，可能让人觉得难以加入。",
+      "challenge": "靠猜测填补缺席的原因，容易让隔阂再深一点。",
+      "advice": "挑一位愿意倾听的朋友，先恢复一对一的交流。",
+      "themes": [
+        "conflict",
+        "connection"
+      ]
+    }
+  },
+  "CU04": {
+    "upright": {
+      "core": "暂时无心接过新邀请，也许是在辨认自己真正需要什么。",
+      "challenge": "视线只停在失望上时，眼前的善意也会失去轮廓。",
+      "advice": "给自己一点停顿，再重新看一眼最近收到的邀请。",
+      "themes": [
+        "reflection",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "倦怠延长了停顿，也可能让值得尝试的机会悄悄过去。",
+      "challenge": "等到兴趣完全恢复才行动，会让日子越发相似。",
+      "advice": "给一个仍有些好奇的可能性十分钟试试。",
+      "themes": [
+        "constraint",
+        "action"
+      ]
+    }
+  },
+  "CU05": {
+    "upright": {
+      "core": "失去留下的空缺真实可感，尚存的支持也仍在那里。",
+      "challenge": "急着把注意力转开，可能让遗憾一直没有被好好说出。",
+      "advice": "说出你最舍不得的部分，再看看谁愿意陪你走一段。",
+      "themes": [
+        "recovery",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "目光开始从已经失去的地方移向仍能建立的联系。",
+      "challenge": "重新得到一些快乐时，心里也可能同时牵挂往事。",
+      "advice": "允许两种感受并存，接住一次来自当下的善意。",
+      "themes": [
+        "change",
+        "recovery"
+      ]
+    }
+  },
+  "CU06": {
+    "upright": {
+      "core": "一段旧日经验重新唤起熟悉的善意与亲近。",
+      "challenge": "回忆里最温柔的部分，未必足以代表完整的过去。",
+      "advice": "把那份曾收到的好意，用适合今天的方式传下去。",
+      "themes": [
+        "connection",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "过去的自己仍有可爱之处，也有些角色已不合身。",
+      "challenge": "按旧日印象理解别人，会错过对方这几年的变化。",
+      "advice": "重新问候一次，听听对方如今真正在意什么。",
+      "themes": [
+        "change",
+        "freedom"
+      ]
+    }
+  },
+  "CU07": {
+    "upright": {
+      "core": "丰富的想象把许多可能同时摆到了眼前。",
+      "challenge": "最吸引眼球的选项，往往也最容易藏住代价。",
+      "advice": "给最心动的两个选项分别写下一项实际要求。",
+      "themes": [
+        "freedom",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "当想象逐渐散去，真正重要的选择浮现得更清楚。",
+      "challenge": "放弃其余可能，难免让决定带上一点遗憾。",
+      "advice": "写下当前最重要的标准，用它排除一项诱人选择。",
+      "themes": [
+        "action",
+        "reflection"
+      ]
+    }
+  },
+  "CU08": {
+    "upright": {
+      "core": "熟悉的环境仍有可留恋之处，心里却开始寻找别的意义。",
+      "challenge": "离开一个尚可维持的选择，需要认真听见自己的理由。",
+      "advice": "说清想追寻什么，再安排一个可以探索的下一站。",
+      "themes": [
+        "change",
+        "freedom"
+      ]
+    },
+    "reversed": {
+      "core": "来回徘徊，可能是因为留下与离开都有尚未说尽的代价。",
+      "challenge": "用拖延维持两种可能，同样会耗去时间与精力。",
+      "advice": "分别写下留下的条件和离开的条件，再设一个复看日期。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    }
+  },
+  "CU09": {
+    "upright": {
+      "core": "得到想要的东西时，停下来享受也是一份能力。",
+      "challenge": "总在打算下一个愿望，容易错过此刻已有的满足。",
+      "advice": "把一项成果真正用起来，体会它给日常带来的变化。",
+      "themes": [
+        "stability",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "拥有更多之后，原来的空缺可能仍未被照顾到。",
+      "challenge": "重复同一种享受，容易把满足和暂时分心混在一起。",
+      "advice": "回想最近一次真正充实的时刻，看看当时有什么不同。",
+      "themes": [
+        "reflection",
+        "constraint"
+      ]
+    }
+  },
+  "CU10": {
+    "upright": {
+      "core": "共同生活的喜悦，来自日常里反复发生的照顾和回应。",
+      "challenge": "维持和乐画面的期待，有时会压低个别人的声音。",
+      "advice": "和亲近的人聊聊，哪一件平常小事最让彼此安心。",
+      "themes": [
+        "connection",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "想象中的圆满和真实相处之间，可能留着一道缝。",
+      "challenge": "为了显得和睦而避开差异，会让需要更难被听见。",
+      "advice": "请每个人说一件希望改变的小事，先听完再商量。",
+      "themes": [
+        "connection",
+        "conflict"
+      ]
+    }
+  },
+  "CUP": {
+    "upright": {
+      "core": "一个出乎意料的感受或讯息，打开了表达的新入口。",
+      "challenge": "感受很鲜明时，也需要分清心动与已经发生的事实。",
+      "advice": "用一句坦率而留有余地的话，试着表达你的在意。",
+      "themes": [
+        "connection",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "有些话留在想象里越演越多，反而更难在现实中开口。",
+      "challenge": "预演所有回应，会让一次简单的交流变得沉重。",
+      "advice": "只说一件你确实感受到的事，给对方回答的空间。",
+      "themes": [
+        "constraint",
+        "connection"
+      ]
+    }
+  },
+  "CUK": {
+    "upright": {
+      "core": "对美好关系或作品的想象，正推动你发出真诚的邀请。",
+      "challenge": "动人的愿景，需要在细小的行动里得到承接。",
+      "advice": "把一个浪漫的念头落到明确的时间和安排上。",
+      "themes": [
+        "connection",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "期待中的形象，可能盖过了眼前的人与真实条件。",
+      "challenge": "许下漂亮承诺很容易，持续兑现却需要容量。",
+      "advice": "核对最近一次承诺，先完成其中最具体的一步。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    }
+  },
+  "CUQ": {
+    "upright": {
+      "core": "细致倾听让没有说全的感受也能被接住。",
+      "challenge": "太快替人解释，会无意中盖过对方自己的声音。",
+      "advice": "先复述你听到的感受，再问对方希望得到怎样的支持。",
+      "themes": [
+        "connection",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "别人的情绪占满了心里的位置，自己的边界变得模糊。",
+      "challenge": "把陪伴等同于替人解决一切，会让双方都疲惫。",
+      "advice": "明确这次能陪到什么时候，把选择权还给对方。",
+      "themes": [
+        "constraint",
+        "stability"
+      ]
+    }
+  },
+  "CUG": {
+    "upright": {
+      "core": "在强烈感受中保持平稳，让关心和判断可以同时存在。",
+      "challenge": "承担安抚角色的人，也需要有表达脆弱的地方。",
+      "advice": "先为情绪取一个名字，再选择适当的回应时机。",
+      "themes": [
+        "stability",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "表面的镇定可能掩住积累已久的委屈或愤怒。",
+      "challenge": "压得太久的感受，容易在不相干的小事上溢出来。",
+      "advice": "找安全的场合谈谈累积了什么，再回头处理眼前的事。",
+      "themes": [
+        "recovery",
+        "constraint"
+      ]
+    }
+  },
+  "SW01": {
+    "upright": {
+      "core": "清楚的一句话，能把混在一起的问题分开。",
+      "challenge": "判断力很锋利时，也容易把复杂情形切得过于简单。",
+      "advice": "用最短的话写出核心问题，再用一个反例检验它。",
+      "themes": [
+        "reflection",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "话越说越多，事实和判断却可能缠得更紧。",
+      "challenge": "急着证明自己正确，可能让言语失去分寸。",
+      "advice": "退回双方都能核实的细节，重新表述争点。",
+      "themes": [
+        "conflict",
+        "reflection"
+      ]
+    }
+  },
+  "SW02": {
+    "upright": {
+      "core": "两边都有理由，暂缓判断可以给权衡留下余地。",
+      "challenge": "维持平衡本身也有代价，时间并不会随之停住。",
+      "advice": "找出真正能改变决定的那条信息，约定作答时间。",
+      "themes": [
+        "reflection",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "积压的选择和不断增加的信息，让判断更难启动。",
+      "challenge": "持续搜集意见，有时只是推迟面对代价的方式。",
+      "advice": "暂停新增资料，只比较眼下最在意的两项条件。",
+      "themes": [
+        "constraint",
+        "action"
+      ]
+    }
+  },
+  "SW03": {
+    "upright": {
+      "core": "一道裂痕需要被看见，伤心才有地方安放。",
+      "challenge": "急于寻找道理，可能掩盖真正感到受伤的部分。",
+      "advice": "把伤人的具体事情说清楚，为自己的感受留出位置。",
+      "themes": [
+        "conflict",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "伤口开始有了愈合的余地，记忆仍可能偶尔刺痛。",
+      "challenge": "要求自己立刻原谅，会给恢复添上不必要的时限。",
+      "advice": "选一件能减轻负担的小事，按自己的节奏去做。",
+      "themes": [
+        "recovery",
+        "change"
+      ]
+    }
+  },
+  "SW04": {
+    "upright": {
+      "core": "暂时退到安静处，能让绷紧的注意力重新聚拢。",
+      "challenge": "休息时仍在心里反复处理任务，停顿就难以生效。",
+      "advice": "给待办留一张便条，把接下来一段时间完整留白。",
+      "themes": [
+        "recovery",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "疲惫已经堆积，停下来却可能比继续忙更困难。",
+      "challenge": "把恢复推到所有事做完以后，会让休息一直落空。",
+      "advice": "删去今天一个低优先级安排，留出有边界的空档。",
+      "themes": [
+        "constraint",
+        "recovery"
+      ]
+    }
+  },
+  "SW05": {
+    "upright": {
+      "core": "争论里赢下最后一句，可能也拉开了人与人的距离。",
+      "challenge": "只计算谁让步，会遗漏合作受损的代价。",
+      "advice": "在继续交锋前，说清这段关系里有什么值得保留。",
+      "themes": [
+        "conflict",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "放下争输赢的冲动，才可能重新谈损失与修复。",
+      "challenge": "表面停战之后，受过的伤仍需要被承认。",
+      "advice": "从自己愿意负责的一件事说起，再邀请对方回应。",
+      "themes": [
+        "recovery",
+        "connection"
+      ]
+    }
+  },
+  "SW06": {
+    "upright": {
+      "core": "离开最混乱的水域，是恢复秩序的一段过渡。",
+      "challenge": "行李里仍带着旧经历，换个地方也需要适应。",
+      "advice": "安排过渡期里最基本的支持，让下一站容易落脚。",
+      "themes": [
+        "change",
+        "recovery"
+      ]
+    },
+    "reversed": {
+      "core": "旧事或现实阻力拖住了本想启程的脚步。",
+      "challenge": "只盯着目的地，容易忽略出发前仍缺的一个条件。",
+      "advice": "区分尚需告别的事与眼下能解决的实际阻碍。",
+      "themes": [
+        "constraint",
+        "change"
+      ]
+    }
+  },
+  "SW07": {
+    "upright": {
+      "core": "谨慎选择何时公开计划，给独立行动留下了空间。",
+      "challenge": "保留信息也会改变信任，必须想清影响到谁。",
+      "advice": "为暂缓公开的内容设定边界和说明时机。",
+      "themes": [
+        "freedom",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "原先隐而未说的部分浮现，策略也需要重新交代。",
+      "challenge": "继续遮掩细节，会让后来的澄清更难让人相信。",
+      "advice": "把与你的决定有关的事实讲完整，并承担相应影响。",
+      "themes": [
+        "change",
+        "conflict"
+      ]
+    }
+  },
+  "SW08": {
+    "upright": {
+      "core": "限制感让视野变窄，眼下未必看得见所有出口。",
+      "challenge": "有些阻碍确实存在，另一些则是还未验证的假设。",
+      "advice": "挑一个安全的小动作，检验哪道边界能够松动。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "发现一个可移动的支点，就有机会重新取得主动。",
+      "challenge": "初见出口时，旧有顾虑仍可能让人不敢尝试。",
+      "advice": "先行使一个小而真实的选择，再观察下一步空间。",
+      "themes": [
+        "freedom",
+        "action"
+      ]
+    }
+  },
+  "SW09": {
+    "upright": {
+      "core": "反复担忧让尚未发生的事，也像已经压在眼前。",
+      "challenge": "一个人反复推想，容易把可能性误当成定局。",
+      "advice": "把担忧和已知事实分成两栏，找人一起核对一项。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "说出担忧，可能让独自承受的重量变轻一些。",
+      "challenge": "稍有缓解时，仍可能害怕相同的念头再次回来。",
+      "advice": "记下哪种陪伴或做法曾让你轻松，下次提早使用。",
+      "themes": [
+        "recovery",
+        "connection"
+      ]
+    }
+  },
+  "SW10": {
+    "upright": {
+      "core": "一段路已经走到尽头，承认受挫有助于停止额外消耗。",
+      "challenge": "还在痛的时候，很难立刻看见结尾以外的风景。",
+      "advice": "先处理收尾和支持，给寻找新方向留些时间。",
+      "themes": [
+        "change",
+        "constraint"
+      ]
+    },
+    "reversed": {
+      "core": "结局已经留下痕迹，心里可能仍在重演最后一幕。",
+      "challenge": "试图改写已经发生的事，会拖慢对眼下需要的照顾。",
+      "advice": "分清哪些后续可以处理，哪些遗憾需要慢慢放下。",
+      "themes": [
+        "recovery",
+        "reflection"
+      ]
+    }
+  },
+  "SWP": {
+    "upright": {
+      "core": "敏锐的疑问提醒你，有些消息值得追到源头。",
+      "challenge": "保持警觉时，也容易让提问听起来像质问。",
+      "advice": "找一手信息，先问一个允许对方完整回答的问题。",
+      "themes": [
+        "reflection",
+        "craft"
+      ]
+    },
+    "reversed": {
+      "core": "先下结论再找证据，会让讨论迅速变成争辩。",
+      "challenge": "转述中的细节可能已经偏离原意。",
+      "advice": "回到原话和原始记录，必要时公开修正自己的说法。",
+      "themes": [
+        "conflict",
+        "reflection"
+      ]
+    }
+  },
+  "SWK": {
+    "upright": {
+      "core": "认准方向后的果断，可以打破一段迟迟未动的局面。",
+      "challenge": "说得太快，别人可能来不及理解你的理由。",
+      "advice": "陈述行动建议时，同时给出依据和回应的机会。",
+      "themes": [
+        "action",
+        "change"
+      ]
+    },
+    "reversed": {
+      "core": "急于冲破阻力，言语或行动可能比目标本身更具冲击。",
+      "challenge": "越是急着纠正别人，越可能漏掉重要的背景。",
+      "advice": "发送或行动前暂停一下，删去一句带攻击性的表达。",
+      "themes": [
+        "action",
+        "conflict"
+      ]
+    }
+  },
+  "SWQ": {
+    "upright": {
+      "core": "清楚的界线让独立判断和坦诚交流有了空间。",
+      "challenge": "看穿问题以后，仍需要选择对方听得进去的说法。",
+      "advice": "把观察到的行为与个人评价分开，再提出你的要求。",
+      "themes": [
+        "freedom",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "过于严厉的标准，可能让尚未听全的解释被早早否定。",
+      "challenge": "用一次行为概括一个人，会让误解难以松动。",
+      "advice": "先听对方讲完整经过，再决定该守哪条界线。",
+      "themes": [
+        "conflict",
+        "reflection"
+      ]
+    }
+  },
+  "SWG": {
+    "upright": {
+      "core": "一致的原则帮助复杂决定经得起复查。",
+      "challenge": "掌握裁量权时，尤其需要给异议留出位置。",
+      "advice": "公开判断依据，也说明什么新证据会让你改判。",
+      "themes": [
+        "stability",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "规则若只服务于掌权的一方，合理的程序也会失去公信。",
+      "challenge": "以专业口吻结束讨论，可能遮住真实的不公平。",
+      "advice": "让受影响的人检视依据，并给决定留下申诉的路径。",
+      "themes": [
+        "constraint",
+        "conflict"
+      ]
+    }
+  },
+  "PE01": {
+    "upright": {
+      "core": "一份可以实际利用的资源，给新的成长提供了起点。",
+      "challenge": "机会刚出现时，往往还小得看不出将来的样子。",
+      "advice": "用现有时间或材料做出第一步投入。",
+      "themes": [
+        "craft",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "一个有潜力的开端，可能因为缺少后续投入而搁置。",
+      "challenge": "只是保留机会，却没有留出执行所需的容量。",
+      "advice": "确认自己能投入多少，再决定接下还是及时放手。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    }
+  },
+  "PE02": {
+    "upright": {
+      "core": "在几项责任之间调整轻重，有助于维持日常运转。",
+      "challenge": "眼前看似平衡，也可能依靠不停加速才能维持。",
+      "advice": "给每项承诺标出期限，预留一段处理意外的余量。",
+      "themes": [
+        "change",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "几件事同时争抢有限资源，已经出现顾此失彼。",
+      "challenge": "继续靠临时调整，容易让最重要的事也被耽搁。",
+      "advice": "明确这周优先保住哪一项，主动延后次要任务。",
+      "themes": [
+        "constraint",
+        "action"
+      ]
+    }
+  },
+  "PE03": {
+    "upright": {
+      "core": "不同专长在同一件作品上相遇，能让手艺更进一步。",
+      "challenge": "各自做得很好，也未必自然能在接口处配合。",
+      "advice": "拿出一处半成品，让实际接手它的人给反馈。",
+      "themes": [
+        "craft",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "配合失灵可能出在分工、交接或尚未练熟的环节。",
+      "challenge": "只评价最终成果，难以看见究竟哪一步脱节。",
+      "advice": "一起走查一段工作过程，补一次示范或交接。",
+      "themes": [
+        "craft",
+        "conflict"
+      ]
+    }
+  },
+  "PE04": {
+    "upright": {
+      "core": "守住积累的资源，让人有余力应付变化。",
+      "challenge": "握得过紧时，原本用来支撑生活的东西也难以使用。",
+      "advice": "分清必需的储备和可以灵活运用的那部分。",
+      "themes": [
+        "stability",
+        "constraint"
+      ]
+    },
+    "reversed": {
+      "core": "害怕失去，可能使每一次分享或调整都显得危险。",
+      "challenge": "过度控制细节，会让维持安全本身耗费更多代价。",
+      "advice": "挑一项可控的小事放宽限制，再观察真实影响。",
+      "themes": [
+        "constraint",
+        "freedom"
+      ]
+    }
+  },
+  "PE05": {
+    "upright": {
+      "core": "现实的匮乏带来压力，也提醒人留意附近可获得的支持。",
+      "challenge": "窘迫或难为情，可能让可以敲的门一直被绕过。",
+      "advice": "把最迫切的需要具体说出来，向一个合适的渠道询问。",
+      "themes": [
+        "constraint",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "可用的帮助渐渐出现，生活有了重新站稳的支点。",
+      "challenge": "支持刚到手时，仍需要安排如何接住和延续它。",
+      "advice": "先解决最急的一项需要，再梳理下一周的支持来源。",
+      "themes": [
+        "recovery",
+        "stability"
+      ]
+    }
+  },
+  "PE06": {
+    "upright": {
+      "core": "给予和接受都能发生在平等、清楚的交换里。",
+      "challenge": "资源不对称时，出发点再好也可能无意中制造压力。",
+      "advice": "先问对方真正需要什么，再约定双方都舒服的方式。",
+      "themes": [
+        "connection",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "一份帮助如果带着未说明的条件，接受的人就很难自由选择。",
+      "challenge": "人情与义务混在一起，双方可能对回报有不同预期。",
+      "advice": "在接受或给出之前，把条件和退出方式说清楚。",
+      "themes": [
+        "constraint",
+        "connection"
+      ]
+    }
+  },
+  "PE07": {
+    "upright": {
+      "core": "已投入的功夫需要时间生长，也值得停下来评估。",
+      "challenge": "成果尚未成熟时，投入过多或过早撤走都容易误判。",
+      "advice": "约一个复看日期，选一项能反映进展的实际迹象。",
+      "themes": [
+        "craft",
+        "reflection"
+      ]
+    },
+    "reversed": {
+      "core": "回报迟迟未到，焦躁可能驱使人频繁改变做法。",
+      "challenge": "把所有等待都当作值得，会掩盖应当调整的投入。",
+      "advice": "比较原先预期与实际进度，决定再等多久或改变哪里。",
+      "themes": [
+        "constraint",
+        "reflection"
+      ]
+    }
+  },
+  "PE08": {
+    "upright": {
+      "core": "反复打磨一个细节，能让熟练变成靠得住的手艺。",
+      "challenge": "没有反馈的重复，可能只是让一个偏差越来越熟悉。",
+      "advice": "选一项核心能力完成一次练习，请人指出可改进的一处。",
+      "themes": [
+        "craft",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "重复劳动中的倦意，可能已经影响原本在乎的质量。",
+      "challenge": "硬把练习次数堆高，会让注意力从作品上溜走。",
+      "advice": "减少一次练习的范围，用明确标准细看一件作品。",
+      "themes": [
+        "craft",
+        "recovery"
+      ]
+    }
+  },
+  "PE09": {
+    "upright": {
+      "core": "长期努力换来的余裕，让人有条件按自己的节奏生活。",
+      "challenge": "习惯不断进取时，安心享用成果也需要练习。",
+      "advice": "腾出一段不必证明价值的时间，使用一份已有的收获。",
+      "themes": [
+        "freedom",
+        "stability"
+      ]
+    },
+    "reversed": {
+      "core": "对已有生活仍感不安，可能和依赖的支点有关。",
+      "challenge": "外表的舒适，未必说明自己掌握了安排生活的自由。",
+      "advice": "盘点一项真正可以自主调度的资源，从那里建立底气。",
+      "themes": [
+        "constraint",
+        "freedom"
+      ]
+    }
+  },
+  "PE10": {
+    "upright": {
+      "core": "跨越时间积累的资源、经验和关系，能给后来的人打下基础。",
+      "challenge": "传承一种安排时，不同世代可能看重完全不同的东西。",
+      "advice": "把一项值得留下的经验讲清楚，也听听接手者的打算。",
+      "themes": [
+        "stability",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "共同基础正在承受不同价值取向带来的压力。",
+      "challenge": "习惯含糊处理的分配问题，可能在交接时集中浮现。",
+      "advice": "把资源、责任和期待分开讨论，逐条记录已有共识。",
+      "themes": [
+        "conflict",
+        "stability"
+      ]
+    }
+  },
+  "PEP": {
+    "upright": {
+      "core": "一个务实的小目标，能让学习从向往变成日常练习。",
+      "challenge": "刚起步就盯着远期成果，容易忽略基础动作。",
+      "advice": "找一个有反馈的小作业，用手边材料亲自完成。",
+      "themes": [
+        "craft",
+        "action"
+      ]
+    },
+    "reversed": {
+      "core": "四散的兴趣可能让学习计划一直停留在纸面。",
+      "challenge": "目标过于宽泛，做了一天也很难辨认进度。",
+      "advice": "把本周目标改成一件可交付、可检查的小作品。",
+      "themes": [
+        "constraint",
+        "craft"
+      ]
+    }
+  },
+  "PEK": {
+    "upright": {
+      "core": "稳定履行承诺的步调，适合完成需要长期积累的事。",
+      "challenge": "认真执行既有计划时，也需要检查环境是否已经变化。",
+      "advice": "保留每天做得来的步骤，同时固定一次回顾。",
+      "themes": [
+        "stability",
+        "craft"
+      ]
+    },
+    "reversed": {
+      "core": "曾经可靠的例行做法，可能已不再带来进展。",
+      "challenge": "把坚持和重复绑得太紧，会让改良看似背弃承诺。",
+      "advice": "保留原目标，只替换一个费力又低效的步骤。",
+      "themes": [
+        "constraint",
+        "change"
+      ]
+    }
+  },
+  "PEQ": {
+    "upright": {
+      "core": "能把实际需要照顾周全，是让人安心的一种本领。",
+      "challenge": "为许多人安排日常，也要为自己保留同等细致的照顾。",
+      "advice": "先问清真正短缺的东西，再用最合适的资源补上。",
+      "themes": [
+        "stability",
+        "connection"
+      ]
+    },
+    "reversed": {
+      "core": "一心维持大家的生活，可能把自己的需求排到了末尾。",
+      "challenge": "零碎的照料很少被算作劳动，却同样消耗心力。",
+      "advice": "列出自己承担的日常工作，挑一项重新分配。",
+      "themes": [
+        "constraint",
+        "recovery"
+      ]
+    }
+  },
+  "PEG": {
+    "upright": {
+      "core": "稳健经营的价值，在于让资源长期支撑实际生活。",
+      "challenge": "已有成果丰厚时，仍需留意谁承担了维持它的代价。",
+      "advice": "把眼前收益和长期维护放在一起衡量，再作决定。",
+      "themes": [
+        "stability",
+        "craft"
+      ]
+    },
+    "reversed": {
+      "core": "只看得到手的收益，可能遮住合作和环境付出的成本。",
+      "challenge": "曾经有效的经营经验，也可能成为拒绝新信息的理由。",
+      "advice": "请一个立场不同的人指出，这笔账里遗漏了什么。",
+      "themes": [
+        "constraint",
+        "conflict"
+      ]
+    }
+  }
+}

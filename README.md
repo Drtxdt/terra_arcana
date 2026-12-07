@@ -89,14 +89,13 @@ python .\produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6-fla
 
 另有硬性检查：数字牌花色道具的**确切数量**、人物手/脚/角/耳/尾是否正确、衣服与武器是否归属对、画面无文字/Logo、主要人物没有被卡名安全区遮挡、是否误导为已发生的正史。任一硬性失败则先修复，不用平均分抵消。
 
-## 网站 MVP 的最小架构
+## 绒面牌桌与离线解读
 
-- **离线牌库**：发布通过审核的78张静态卡图和 `cards.json`，不用每次用户抽卡时实时生图；可使用 CDN、WebP/AVIF 缩略图和原图。
-- **公平抽取**：浏览器 `crypto.getRandomValues()` + 无偏索引或服务端 `secrets` Fisher–Yates 洗牌，按牌阵抽取不放回；正/逆位独立掷概率（例如30%逆位只是可调产品决定，不是标准规定）。
-- **基础牌阵**：一张（每日主题）、三张（过去/现在/未来、问题/阻碍/行动）、可选五张，不要首版做十几种。
-- **解释引擎**：先以本地 `cards.json` 给出「牌义、正逆位、牌阵位置」，可选接入文字模型综合解读用户问题；让模型引用所抽中的卡与关键词，禁止编造未在数据库中的干员设定，也不要把占卜当作医学、法律和投资决策依据。
-- **数据隐私**：匿名使用应无需注册；历史记录默认保存在用户设备，敏感提问无需长时保存；使用在线模型时清楚披露数据处理。
-- **体验设计**：卡背、洗牌和翻牌动作使用 CSS/SVG，提供减少动态效果选项。不要直接复制 tarot.run 的程序、界面资产或文案。
+网站源码位于独立的 Sites Git 工作区 `sites/terra-six`。入口是 `dist/sandbox/index.html`。在站点仓库运行 `python -m http.server --directory dist` 后，可以在本地浏览器打开 `/sandbox/`。
+
+牌桌以浏览器安全随机源洗牌，每张牌独立掷一次正逆位。选中的牌从剩余牌堆移除。九种牌阵共用配置、桌面和移动端布局。用户主动保存离线资源后，可在该浏览器离线打开牌桌。问题和本局结果仅保留在页面内存中。
+
+`meanings.json` 保存 78 张牌的双向解读。修改内容后，在美术仓库执行 `python export_readings.py sites/terra-six/dist/sandbox/meanings.json`，将牌义、关键词与花色导出至站点。根仓库检查运行 `python -m unittest discover -s tests`，站点单测运行 `npm test`，浏览器回归运行 `python tests/browser.py`（需 Playwright 和 Chromium）。
 
 ## 权利与公开发布的现实问题
 
