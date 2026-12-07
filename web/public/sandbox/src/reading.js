@@ -18,7 +18,8 @@ export function parseQuestion(question='') {
   const state = states.find(([,pattern])=>pattern.test(question));
   const intent = /怎么|怎样|如何|应该|建议|调整/.test(question)?'advice':
     /哪个|哪种|要不要|是否|二选一|还是/.test(question)?'compare':'reflect';
-  return {domain,intent,label:copy.domainLabels[domain],signal:state?copy.signalLabels[state[0]]:''};
+  const jobSearch=domain==='career'&&/找实习|投递|求职|投简历|找工作/.test(question);
+  return {domain,intent,jobSearch,label:copy.domainLabels[domain],signal:state?copy.signalLabels[state[0]]:''};
 }
 // Only use a contemporary example when its heading actually names the question's domain.
 const scenarioTopics={
@@ -70,10 +71,12 @@ export function interpret(question,cards,spread,meanings){
     const side=record[dir],angle=angles[position.id]||'core';
     const row={card,position,dir,side,record,arcana:record.arcana,keywords:record[dir+'_keywords'],text:side[angle]};
     row.blocks=[block('terra',record.terra,[row],['terra']),block('orientation',side.essay,[row],[dir+'.essay']),
-      block('position',position.meaning+'。'+row.text,[row],[position.id,dir+'.'+angle])];
-    if(side[context.domain])row.blocks.push(block('application',side[context.domain],[row],[dir+'.'+context.domain]));
+      block('position',row.text,[row],[position.id,dir+'.'+angle])];
+    if(record.imageReading)row.blocks.unshift(block('image',record.imageReading,[row],['tarovia','core']));
+    const topic=context.jobSearch&&side.jobSearch?'jobSearch':context.domain;
+    if(side[topic])row.blocks.push(block('application',side[topic],[row],[dir+'.'+topic]));
     else {
-      const pattern=scenarioTopics[context.domain];
+      const pattern=context.jobSearch?null:scenarioTopics[context.domain];
       const example=record.modern.contexts.find(c=>pattern?.test(c.heading));
       if(example)row.blocks.push(block('scenario',example.text,[row],['tarovia',example.heading]));
     }
@@ -81,8 +84,8 @@ export function interpret(question,cards,spread,meanings){
   });
   const synthesis=joinCards(rows,context);
   const anchor=rows.find(r=>r.position.id==='advice')||rows.at(-1);
-  const options=copy.applications[context.domain];
-  if(anchor&&options&&!rows.some(r=>r.side[context.domain])){
+  const options=context.jobSearch?copy.jobSearch:copy.applications[context.domain];
+  if(anchor&&options&&!rows.some(r=>r.blocks.some(b=>b.type==='application'))){
     const theme=anchor.side.themes.find(t=>options[t])||'default';
     synthesis.push(block('application',options[theme],[anchor],[context.domain,theme]));
   }

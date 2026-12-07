@@ -270,6 +270,7 @@ function evidence(parent,row){
   paragraph(panel,'summary',copy.reader.evidence);
   paragraph(panel,'h4',copy.reader.traditional);
   paragraph(panel,'p',row.record.symbol+' · '+row.keywords.join('、'));
+  paragraph(panel,'p',row.position.label+' · '+row.position.meaning);
   paragraph(panel,'h4',copy.reader.historical);
   const quote=paragraph(panel,'blockquote',row.side.historical);quote.lang='en';
   for(const source of [sources.waite,sources.starTarot]){
@@ -309,7 +310,7 @@ function renderReading(mode=placed.length<=3?'deep':'short'){
     if(mode==='deep'){
       for(const b of row.blocks){
         paragraph(section,'p',b.text);
-        if(b.type==='scenario')sourceLink(section,sources.tarovia.label,row.record.modern.url);
+
       }
       evidence(section,row);
     }else paragraph(section,'p',row.text);

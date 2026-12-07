@@ -104,7 +104,20 @@ python tools/produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6
 
 另有硬性检查：数字牌花色道具的**确切数量**、人物手/脚/角/耳/尾是否正确、衣服与武器是否归属对、画面无文字/Logo、主要人物没有被卡名安全区遮挡、是否误导为已发生的正史。任一硬性失败则先修复，不用平均分抵消。
 
-## 绒面牌桌与离线解读
+## 编辑牌桌文案
+
+[统一文案原稿](catalog/meanings.json) 管理主牌桌的界面文字、牌阵标签、跨牌段落、78 张牌的双向解释和来源记录。改文案后在仓库根目录运行 `python tools/export_readings.py`，一并提交生成的静态数据和页面标签。浏览器读取本地文件；用户的问题不参与资料下载。
+
+| 修改内容 | 原稿位置 |
+| --- | --- |
+| 标题、表单、状态提示、牌阵名称 | `copy.ui`、`copy.controls`、`copy.states`、`copy.roles`、`copy.spreadNames` |
+| 阅读模式、主题应用、跨牌段落 | `copy.reader`、`copy.applications`、`copy.relations` |
+| 单牌稿、符号、干员构图 | `cards.<ID>` 下的 `upright`、`reversed`、`symbol`、`terra` |
+| 参考资料与署名 | `sources` 和各牌的 `sourceIds`、`modern`、`historical` |
+
+两份开放数据固定到具体提交。维护者可以运行 `python tools/import_reading_sources.py --check` 联网核对；去掉参数会重新导入参考字段。原典英文与本作的现代解读分别展示。早期六牌原型保留历史界面。
+
+## 离线解读
 
 网站源码与测试由本仓库统一管理，位于 `web`。入口是 `public/sandbox/index.html`。在该目录运行 `python -m http.server --directory public` 后，可以在本地浏览器打开 `/sandbox/`。
 
