@@ -1,4 +1,6 @@
 *{box-sizing:border-box}
+.question-label{display:flex;align-items:center;gap:.7rem;margin:.7rem 0;color:#d5c8ae;font-size:.875rem}.question-label input{flex:1;min-width:0;max-width:34rem}
+#reading{max-width:46rem;margin:1rem auto 4rem;padding:1rem 0;border-top:1px solid #80765d}#reading h2,#reading h3{font-family:Georgia,SimSun,serif;color:#edd7ac}#reading details{padding:.6rem;border-bottom:1px solid #81795f66}summary{cursor:pointer}
 select,input[type=text]{font:inherit;color:inherit;background:#30332f;border:1px solid #827963;border-radius:4px;padding:.45rem}
 nav{display:flex;align-items:center;gap:.4rem}nav button{font-size:.9rem;padding:.32rem .65rem}
 .spread-label{display:grid;gap:.1rem;font-size:.85rem;color:#ded3bd}.spread-label select{max-width:100%}

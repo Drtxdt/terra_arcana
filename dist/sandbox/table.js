@@ -1,4 +1,5 @@
 import {shuffle,takeCard} from './session.js';
+import {interpret} from './reading.js';
 import {spreads,layoutSlots} from './spreads.js';
 let spreadId='time';
 const $=id=>document.getElementById(id);
@@ -87,11 +88,12 @@ function ui(){
   act.textContent=({idle:'洗牌',shuffle:'跳过洗牌',placing:'落位中…',choose:'抽取中间牌',full:auto?'揭示中…':'依次揭示',reading:'再来一局'})[phase];
   act.disabled=auto||phase==='placing'||!catalog.length;
   $('restart').hidden=phase!=='full'&&phase!=='choose';
-  $('spread-select').disabled=phase!=='idle';$('rev').disabled=phase!=='idle';
+  $('question').disabled=phase!=='idle';$('spread-select').disabled=phase!=='idle';$('rev').disabled=phase!=='idle';
   for(const v of placed){v.el.disabled=!full;v.el.tabIndex=full?0:-1;}
 }
 function stopScroll(){cancelAnimationFrame(raf);raf=0;snapping=false;}
 function reset(){
+  $('question').value='';$('reading').hidden=true;$('reading').replaceChildren();
   epoch++;clearTimeout(timer);stopScroll();for(const a of opening)a.cancel();opening=[];
   gesture=null;auto=false;phase='idle';journal=[];placed=[];nodes.clear();pieces.replaceChildren();
   remaining=catalog;cursor=Math.floor(remaining.length/2);layout(true);ui();
@@ -130,7 +132,7 @@ function pick(el){
   if(phase!=='choose'||!el||el.dataset.placed!==undefined)return;
   const i=remaining.findIndex(c=>c.id===el.dataset.card);if(i<0)return;neighborShift(el,false);el.style.removeProperty('--neighbor-shift');el.style.transitionDelay='';
   stopScroll();lastPick=performance.now();const card=takeCard(remaining,i);
-  journal.push({event:'draw',index,id:card.id,reversed:card.reversed,slot:placed.length});
+  journal.push({event:'draw',index:i,id:card.id,reversed:card.reversed,slot:placed.length});
   const v={card,el,shown:false};placed.push(v);el.dataset.placed=String(placed.length-1);el.style.opacity='1';
   el.classList.remove('selectable');el.setAttribute('aria-label',spreads[spreadId].positions[placed.length-1].label+'，翻开');
   const print=document.createElement('span');print.className='print';
@@ -152,7 +154,7 @@ async function reveal(v){
   if(id!==epoch)return;
   v.shown=true;v.el.classList.toggle('reverse',v.card.reversed);v.el.classList.add('revealed');
   v.el.setAttribute('aria-label',v.card.title+'，'+(v.card.reversed?'逆位':'正位')+'，放大');
-  if(placed.every(x=>x.shown))phase='reading';ui();
+  if(placed.every(x=>x.shown)){phase='reading';renderReading();}ui();
 }
 async function sequence(){
   if(auto)return;const id=epoch;auto=true;ui();
@@ -178,6 +180,22 @@ selector.value=spreadId;
 selector.onchange=()=>{
   if(phase!=='idle')return;
   spreadId=selector.value;n=spreads[spreadId].positions.length;layoutKey='';layout();ui();
+};
+$('offline').onclick=async()=>{
+  const button=$('offline'),status=$('offline-status');button.disabled=true;
+  status.textContent='正在保存牌桌和 78 张牌面…';
+  try{
+    await navigator.serviceWorker.register('./offline.js');
+    const reg=await navigator.serviceWorker.ready,channel=new MessageChannel();
+    const saved=new Promise((resolve,reject)=>{
+      const timeout=setTimeout(()=>reject(Error()),120000);
+      channel.port1.onmessage=e=>{clearTimeout(timeout);channel.port1.close();resolve(e.data);};
+    });
+    reg.active.postMessage('prepare',[channel.port2]);
+    if(!await saved)throw Error();
+    status.textContent='已保存，可以在此浏览器离线打开牌桌。';
+  }catch{status.textContent='保存失败，请保持联网并重试。';}
+  finally{button.disabled=false;}
 };
 $('help').onclick=()=>$('guide').showModal();
 table.addEventListener('click',e=>{
@@ -242,6 +260,27 @@ let meanings={};
 function paragraph(parent,tag,content){
   const el=document.createElement(tag);el.textContent=content;parent.append(el);return el;
 }
+function renderReading(){
+  const target=$('reading');target.replaceChildren();target.hidden=false;
+  const result=interpret($('question').value,placed.map(v=>v.card),spreads[spreadId],meanings);
+  paragraph(target,'h2','本次解读');
+  const {context}=result;
+  const intentText={advice:'可以尝试的行动',compare:'比较选择的条件',reflect:'值得观察的线索'};
+  paragraph(target,'p',context.label+' · '+intentText[context.intent]+(context.signal?' · '+context.signal:''));
+  paragraph(target,'p',context.prompt);
+  for(const row of result.rows){
+    const box=document.createElement('details');target.append(box);
+    paragraph(box,'summary',row.position.label+' · '+row.card.title+'（'+(row.card.reversed?'逆位':'正位')+'）');
+    paragraph(box,'p',row.position.meaning+'。'+row.text);
+    if(row.reflection)paragraph(box,'p',row.reflection);
+    paragraph(box,'p','牌义依据 · '+row.keywords.join('、'));
+    if(row.text!==row.side.core)paragraph(box,'p',row.side.core);
+  }
+  if(result.relations.length){paragraph(target,'h3','合起来看');for(const line of result.relations)paragraph(target,'p',line);}
+  else paragraph(target,'p',result.rows[0].side.advice);
+  const log=document.createElement('details');target.append(log);paragraph(log,'summary','查看本局抽牌记录');
+  for(const event of journal.slice(1))paragraph(log,'p',spreads[spreadId].positions[event.slot].label+' · 从剩余牌堆第 '+(event.index+1)+' 张抽出 · '+event.id+' · '+(event.reversed?'逆位':'正位'));
+}
 function showEntry(){
   const card=catalog.find(c=>c.id===$('catalog-list').value);
   if(!card)return;
@@ -250,6 +289,7 @@ function showEntry(){
   for(const [dir,label] of [['upright','正位'],['reversed','逆位']]){
     paragraph(entry,'h4',label);
     paragraph(entry,'p',record[dir+'_keywords'].join(' · '));
+    for(const key of ['core','challenge','advice'])paragraph(entry,'p',record[dir][key]);
   }
 }
 $('catalog-list').onchange=showEntry;
