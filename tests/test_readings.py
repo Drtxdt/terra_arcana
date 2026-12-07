@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from export_readings import export
+from tools.export_readings import export
 
 class ReadingReleaseTest(unittest.TestCase):
     def test_release_is_complete_and_contains_no_production_prompts(self):

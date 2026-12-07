@@ -6,7 +6,7 @@ import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 
-from enrich_cards import enrich
+from tools.enrich_cards import enrich
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,10 +38,10 @@ class Gallery(HTMLParser):
 
 class CatalogTests(unittest.TestCase):
     def test_committed_catalog_matches_one_step_rebuild(self):
-        subprocess.run([sys.executable, ROOT / 'build_catalog.py', '--check'], check=True)
+        subprocess.run([sys.executable, ROOT / 'tools/build_catalog.py', '--check'], check=True)
 
     def test_enrichment_is_stable_by_id(self):
-        cards = read_json(ROOT / 'cards.json')
+        cards = read_json(ROOT / 'catalog/cards.json')
         expected = {card['id']: dict(card) for card in cards}
         cards.reverse()
         for card in cards:
@@ -50,7 +50,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(expected, {card['id']: card for card in cards})
 
     def test_missing_or_duplicate_id_fails(self):
-        cards = read_json(ROOT / 'cards.json')
+        cards = read_json(ROOT / 'catalog/cards.json')
         with self.assertRaises(ValueError):
             enrich(cards[:-1])
         cards[1] = cards[0]
@@ -58,7 +58,7 @@ class CatalogTests(unittest.TestCase):
             enrich(cards)
 
     def test_release_art_matches_manifest(self):
-        cards = read_json(ROOT / 'cards.json')
+        cards = read_json(ROOT / 'catalog/cards.json')
         entries = read_json(FINAL / 'deck-final.json')
         ids = {c['id'] for c in cards}
         self.assertEqual(len(ids), 78)

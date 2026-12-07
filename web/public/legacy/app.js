@@ -12,7 +12,7 @@ function card(data, extra, interactive=false) {
   const [id,num,cn,en,operator] = data;
   const el = document.createElement(interactive ? 'button' : 'div');
   el.className = 'card ' + extra;
-  el.innerHTML = '<span class="face"><span class="painting"><img src="art/'+id+'.webp" alt=""><span class="num">'+num+'</span></span><span class="plate"><strong>'+cn+'</strong><small lang="en">'+en+'</small></span></span><span class="back"><span class="seal">✧</span></span>';
+  el.innerHTML = '<span class="face"><span class="painting"><img src="legacy/art/'+id+'.webp" alt=""><span class="num">'+num+'</span></span><span class="plate"><strong>'+cn+'</strong><small lang="en">'+en+'</small></span></span><span class="back"><span class="seal">✧</span></span>';
   if (interactive) {
     el.classList.add('interactive');
     el.setAttribute('aria-label','翻开抽到的牌');

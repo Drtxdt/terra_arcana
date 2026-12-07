@@ -22,7 +22,7 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 @contextmanager
 def serve():
-    root = Path(__file__).resolve().parents[1] / "dist"
+    root = Path(__file__).resolve().parents[1] / "public"
     with ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(root))) as server:
         thread = Thread(target=server.serve_forever, daemon=True)
         thread.start()
