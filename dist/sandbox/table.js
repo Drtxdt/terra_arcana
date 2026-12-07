@@ -1,4 +1,4 @@
-import {shuffle,spreads} from './session.js';
+import {shuffle,spreads,takeCard} from './session.js';
 const $=id=>document.getElementById(id);
 const table=$('table'), pieces=$('pieces'), slots=$('slots'), act=$('act');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -130,7 +130,7 @@ function centerOn(target,ms=220){
 function pick(el){
   if(phase!=='choose'||!el||el.dataset.placed!==undefined)return;
   const i=remaining.findIndex(c=>c.id===el.dataset.card);if(i<0)return;el.style.transitionDelay='';
-  stopScroll();lastPick=performance.now();const [card]=remaining.splice(i,1);
+  stopScroll();lastPick=performance.now();const card=takeCard(remaining,i);
   const v={card,el,shown:false};placed.push(v);el.dataset.placed=String(placed.length-1);el.style.opacity='1';
   el.classList.remove('selectable');el.setAttribute('aria-label',spreads[n].labels[placed.length-1]+'，翻开');
   const print=document.createElement('span');print.className='print';
