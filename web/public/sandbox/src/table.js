@@ -1,7 +1,7 @@
 import {shuffle,takeCard} from './session.js';
 import {copy} from '../data/copy.js';
 import {interpret,format} from './reading.js';
-import {spreads,layoutSlots} from './spreads.js';
+import {spreads,layoutSlots,deckLayout} from './spreads.js';
 let spreadId='time';
 const $=id=>document.getElementById(id);
 const table=$('table'), pieces=$('pieces'), slots=$('slots'), act=$('act');
@@ -9,14 +9,14 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let catalog=[], remaining=[], placed=[], phase='idle', n=3, cursor=0;
 let journal=[];
 let epoch=0, timer=0, raf=0, snapping=false, gesture=null, auto=false, opening=[];
-let W=0,H=0,bw=0,bh=0,step=0, anchors=[], lastPick=0;
+let W=0,H=0,bw=0,bh=0,step=0, deck, anchors=[], lastPick=0;
 const nodes=new Map(), poses=new WeakMap();
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 const duration=ms=>reduced.matches?0:ms;
 function dimensions(){
   W=table.clientWidth;H=table.clientHeight;
-  bw=Math.min(W<620?W*.31:W*.185,H*.235,164);bh=bw*1984/1152;
+  deck=deckLayout(W,H);bw=deck.w;bh=deck.h;
   step=Math.max(23,Math.min(bw*.36,W/14+7));
   anchors=layoutSlots(spreads[spreadId],W,H,['full','reading'].includes(phase));
 }
@@ -45,10 +45,10 @@ function slotLayout(){
 }
 function fanPose(d){
   const span=W<620?4.5:7, u=clamp(d/span,-1.2,1.2);
-  return {x:W/2+d*step,y:H*.74+u*u*Math.min(26,H*.04),w:bw*(1-.12*Math.min(1,Math.abs(u))),r:u*(W<620?13:21)};
+  return {x:W/2+d*step,y:deck.y+u*u*deck.curve,w:bw*(1-.12*Math.min(1,Math.abs(u))),r:u*(W<620?13:21)};
 }
 function stackPose(d){
-  return {x:W/2+d*1.35,y:H*.72-Math.abs(d)*.65,w:bw,r:d*1.15};
+  return {x:W/2+d*1.35,y:deck.y-Math.abs(d)*.65,w:bw,r:d*1.15};
 }
 let layoutKey='';
 function layout(instant=false){
@@ -180,7 +180,7 @@ for(const [id,config] of Object.entries(spreads))selector.add(new Option(config.
 selector.value=spreadId;
 selector.onchange=()=>{
   if(phase!=='idle')return;
-  spreadId=selector.value;n=spreads[spreadId].positions.length;layoutKey='';layout();ui();
+  spreadId=selector.value;n=spreads[spreadId].positions.length;table.classList.toggle('dense',n>=7);layoutKey='';layout();ui();
 };
 $('offline').onclick=async()=>{
   const button=$('offline'),status=$('offline-status');button.disabled=true;

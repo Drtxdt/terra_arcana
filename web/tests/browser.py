@@ -54,6 +54,19 @@ def shown_slots(page, count):
             });
         });
     }"""), f"A slot fell outside the table in the {count}-card spread"
+    conflicts = slots.evaluate_all("""slots => {
+        const labels = slots.map(slot => slot.querySelector('span'));
+        const obstacles = [...slots, ...labels, ...document.querySelectorAll('.piece .lift')];
+        return labels.filter(label => {
+            const a = label.getBoundingClientRect();
+            return obstacles.some(other => {
+                if (label === other) return false;
+                const b = other.getBoundingClientRect();
+                return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+            });
+        }).map(label => label.textContent);
+    }""")
+    assert not conflicts, f"Obscured captions: {conflicts}"
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
 
 
@@ -61,9 +74,21 @@ def check_spread_layouts(page, url):
     open_table(page, url, "one")
     layouts = {"one": 1, "time": 3, "guidance": 3, "relationship": 3, "decision": 5,
                "route": 6, "horseshoe": 7, "eight": 8, "celtic": 10}
+    page.emulate_media(reduced_motion="reduce")
     for spread, count in layouts.items():
         page.locator("#spread-select").select_option(spread)
         shown_slots(page, count)
+        select_phase(page, skip=False)
+        shown_slots(page, count)
+        for _ in range(count):
+            page.locator("#act").click()
+            shown_slots(page, count)
+        page.locator("#act").click()
+        expect(page.locator(".revealed")).to_have_count(count)
+        shown_slots(page, count)
+        page.reload()
+        expect(page.locator("#act")).to_be_enabled()
+    page.emulate_media(reduced_motion="reduce" if page.viewport_size["width"] == 320 else "no-preference")
 
 
 def select_phase(page, skip):

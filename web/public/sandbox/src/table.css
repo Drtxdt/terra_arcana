@@ -20,3 +20,35 @@ html{color-scheme:dark;background:#252624;color:#eee6d4;font:16px/1.5 system-ui,
 .reading-modes{display:flex;gap:.5rem;margin-bottom:1rem}.reading-modes [aria-pressed=true]{background:#dbc69e;color:#292b27}#reading article{padding:.65rem 0;border-top:1px solid #81795f55}#reading article p{line-height:1.85}#reading a{color:#e6c990;margin-right:.75rem}#reading blockquote{margin:.8rem 0;padding-left:1rem;border-left:2px solid #bca071}
 
 .brand b [data-ui]{font:inherit;color:inherit;letter-spacing:inherit}
+
+/* Keep each caption in the space reserved by layoutSlots. */
+.slot span {
+  left: 50%;
+  transform: translateX(-50%);
+  top: calc(100% + 4px);
+  color: #e0d6c2;
+  line-height: 18px;
+}
+.slot.next { border-style: solid; border-color: #c5ac7e; }
+.slot.next span { color: #f3d69d; }
+#table.dense { min-height: 540px; }
+#count { font-variant-numeric: tabular-nums; }
+select:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 2px solid #ebc987;
+  outline-offset: 3px;
+}
+@media (max-width: 620px) {
+  header { height: auto; min-height: 52px; flex-wrap: wrap; }
+  nav button, .actions button, .switch, .spread-label select { min-height: 44px; }
+  .options { width: 100%; justify-content: space-between; }
+  .spread-label { display: flex; align-items: center; gap: .6rem; }
+  .question-label { flex-wrap: wrap; gap: .35rem .65rem; }
+  .question-label input { min-width: min(12rem,100%); font-size: 16px; }
+  .spread-label select { font-size: 16px; }
+  #table.dense { min-height: 560px; }
+  footer { align-items: center; }
+}
+@media (max-width: 380px) {
+  footer { grid-template-columns: 1fr; }
+  .actions { justify-content: flex-end; }
+}
