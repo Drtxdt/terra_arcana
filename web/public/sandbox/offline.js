@@ -1,5 +1,5 @@
 // The cache only contains the public-in-this-session deck artwork and static UI.
-const CACHE='terra-atelier-layout-v2';
+const CACHE='terra-atelier-editorial-v1';
 const url=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 self.addEventListener('message',event=>{
@@ -8,7 +8,7 @@ self.addEventListener('message',event=>{
   event.waitUntil((async()=>{
     try{
       const cache=await caches.open(CACHE);
-      const paths=['./','index.html','src/table.js','src/reading.js','src/session.js','src/spreads.js','src/table.css','data/deck.json','data/meanings.json','assets/felt.png','assets/cards/back.png'];
+      const paths=['./','index.html','src/table.js','src/reading.js','src/session.js','src/spreads.js','src/table.css','data/deck.json','data/meanings.json','data/copy.js','assets/felt.png','assets/cards/back.png'];
       const response=await fetch(url('data/deck.json'));
       if(!response.ok)throw Error();
       const deck=await response.json();

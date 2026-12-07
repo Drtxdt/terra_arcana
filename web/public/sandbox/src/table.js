@@ -1,5 +1,6 @@
 import {shuffle,takeCard} from './session.js';
-import {interpret} from './reading.js';
+import {copy} from '../data/copy.js';
+import {interpret,format} from './reading.js';
 import {spreads,layoutSlots} from './spreads.js';
 let spreadId='time';
 const $=id=>document.getElementById(id);
@@ -28,7 +29,7 @@ function move(el,{x,y,w,r=0},instant=false){
 }
 function make(card){
   const el=document.createElement('button');el.className='piece';el.type='button';el.tabIndex=-1;
-  el.dataset.card=card.id;el.setAttribute('aria-label','选择这张牌');
+  el.dataset.card=card.id;el.setAttribute('aria-label',copy.controls.select);
   el.innerHTML='<span class="lift"><span class="orientation"><span class="turn"><span class="back"></span><span class="front"></span></span></span></span>';
   pieces.append(el);nodes.set(card.id,el);return el;
 }
@@ -82,10 +83,10 @@ function layout(instant=false){
 }
 function ui(){
   const full=phase==='full'||phase==='reading';
-  $('phase').textContent=({idle:'备牌',shuffle:'洗牌中',choose:'选牌',placing:'落牌',full:'牌阵已就位',reading:'牌阵已揭示'})[phase];
+  $('phase').textContent=copy.states.phase[phase];
   $('count').textContent=placed.length+' / '+n;
-  $('hint').textContent=({idle:'选好牌阵，准备好时开始。',shuffle:'牌叠正在交错归拢。',placing:'牌正落入牌位。',choose:'左右拨动，轻点或向上拖出一张牌。',full:'轻点牌背翻开，点已揭示的牌可放大。',reading:'轻点牌面，细看这张牌。'})[phase];
-  act.textContent=({idle:'洗牌',shuffle:'跳过洗牌',placing:'落位中…',choose:'抽取中间牌',full:auto?'揭示中…':'依次揭示',reading:'再来一局'})[phase];
+  $('hint').textContent=copy.states.hint[phase];
+  act.textContent=copy.states.action[auto?"auto":phase];
   act.disabled=auto||phase==='placing'||!catalog.length;
   $('restart').hidden=phase!=='full'&&phase!=='choose';
   $('question').disabled=phase!=='idle';$('spread-select').disabled=phase!=='idle';$('rev').disabled=phase!=='idle';
@@ -134,7 +135,7 @@ function pick(el){
   stopScroll();lastPick=performance.now();const card=takeCard(remaining,i);
   journal.push({event:'draw',index:i,id:card.id,reversed:card.reversed,slot:placed.length});
   const v={card,el,shown:false};placed.push(v);el.dataset.placed=String(placed.length-1);el.style.opacity='1';
-  el.classList.remove('selectable');el.setAttribute('aria-label',spreads[spreadId].positions[placed.length-1].label+'，翻开');
+  el.classList.remove('selectable');el.setAttribute('aria-label',spreads[spreadId].positions[placed.length-1].label+copy.controls.reveal);
   const print=document.createElement('span');print.className='print';
   const img=new Image();img.alt='';img.src='assets/cards/'+card.id+'.webp';
   const mark=document.createElement('span');mark.className='mark';mark.textContent=card.mark;
@@ -149,11 +150,11 @@ async function reveal(v){
   if(!v||v.shown||v.loading||!['full','reading'].includes(phase))return;
   const id=epoch;v.loading=true;
   try{if(!v.img.complete||!v.img.naturalWidth){if(v.img.complete)v.img.src='assets/cards/'+v.card.id+'.webp';await v.img.decode();}}
-  catch{if(id===epoch)$('hint').textContent='牌面未加载，请再点一次重试。';return;}
+  catch{if(id===epoch)$('hint').textContent=copy.controls.imageFailure;return;}
   finally{v.loading=false;}
   if(id!==epoch)return;
   v.shown=true;v.el.classList.toggle('reverse',v.card.reversed);v.el.classList.add('revealed');
-  v.el.setAttribute('aria-label',v.card.title+'，'+(v.card.reversed?'逆位':'正位')+'，放大');
+  v.el.setAttribute('aria-label',v.card.title+'，'+(v.card.reversed?copy.reader.reversed:copy.reader.upright)+copy.controls.zoom);
   if(placed.every(x=>x.shown)){phase='reading';renderReading();}ui();
 }
 async function sequence(){
@@ -164,7 +165,7 @@ async function sequence(){
 function zoom(v){
   const im=new Image();im.src=v.img.src;im.alt=v.card.title;
   im.style.transform=v.card.reversed?'rotate(180deg)':'';
-  $('large').replaceChildren(im);$('caption').textContent=v.card.mark+' · '+v.card.title+' · '+v.card.operator+' · '+(v.card.reversed?'逆位':'正位')+' ｜ '+v.card.en;
+  $('large').replaceChildren(im);$('caption').textContent=v.card.mark+' · '+v.card.title+' · '+v.card.operator+' · '+(v.card.reversed?copy.reader.reversed:copy.reader.upright)+' ｜ '+v.card.en;
   $('zoom').showModal();
 }
 function primaryAction(){if(phase==='idle')begin();else if(phase==='shuffle')openFan();else if(phase==='choose')pick(nodes.get(remaining[Math.round(cursor)].id));else if(phase==='full')sequence();else if(phase==='reading')reset()}
@@ -183,7 +184,7 @@ selector.onchange=()=>{
 };
 $('offline').onclick=async()=>{
   const button=$('offline'),status=$('offline-status');button.disabled=true;
-  status.textContent='正在保存牌桌和 78 张牌面…';
+  status.textContent=copy.controls.offlineSaving;
   try{
     await navigator.serviceWorker.register('./offline.js');
     const reg=await navigator.serviceWorker.ready,channel=new MessageChannel();
@@ -193,8 +194,8 @@ $('offline').onclick=async()=>{
     });
     reg.active.postMessage('prepare',[channel.port2]);
     if(!await saved)throw Error();
-    status.textContent='已保存，可以在此浏览器离线打开牌桌。';
-  }catch{status.textContent='保存失败，请保持联网并重试。';}
+    status.textContent=copy.controls.offlineReady;
+  }catch{status.textContent=copy.controls.offlineFailure;}
   finally{button.disabled=false;}
 };
 $('help').onclick=()=>$('guide').showModal();
@@ -260,36 +261,75 @@ let meanings={},sources={};
 function paragraph(parent,tag,content){
   const el=document.createElement(tag);el.textContent=content;parent.append(el);return el;
 }
-function renderReading(){
+function sourceLink(parent,text,href){
+  const a=paragraph(parent,'a',text);
+  a.href=href;a.target='_blank';a.rel='noopener noreferrer';
+}
+function evidence(parent,row){
+  const panel=document.createElement('details');parent.append(panel);
+  paragraph(panel,'summary',copy.reader.evidence);
+  paragraph(panel,'h4',copy.reader.traditional);
+  paragraph(panel,'p',row.record.symbol+' · '+row.keywords.join('、'));
+  paragraph(panel,'h4',copy.reader.historical);
+  const quote=paragraph(panel,'blockquote',row.side.historical);quote.lang='en';
+  for(const source of [sources.waite,sources.starTarot]){
+    sourceLink(panel,source.label,source.url);paragraph(panel,'p',source.note);
+    if(source.license)sourceLink(panel,copy.reader.license,source.license);
+  }
+  paragraph(panel,'h4',copy.reader.modern);
+  paragraph(panel,'p',row.record.modern.core);
+  for(const sample of row.record.modern.contexts){
+    paragraph(panel,'h5',sample.heading);paragraph(panel,'p',sample.text);
+  }
+  sourceLink(panel,sources.tarovia.label,sources.tarovia.url);
+  sourceLink(panel,copy.reader.cardSource,row.record.modern.url);
+  sourceLink(panel,copy.reader.license,sources.tarovia.license);
+  paragraph(panel,'p',sources.tarovia.note);
+}
+function renderReading(mode=placed.length<=3?'deep':'short'){
   const target=$('reading');target.replaceChildren();target.hidden=false;
   const result=interpret($('question').value,placed.map(v=>v.card),spreads[spreadId],meanings);
-  paragraph(target,'h2','本次解读');
-  const {context}=result;
-  const intentText={advice:'可以尝试的行动',compare:'比较选择的条件',reflect:'值得观察的线索'};
-  paragraph(target,'p',context.label+' · '+intentText[context.intent]+(context.signal?' · '+context.signal:''));
-  paragraph(target,'p',context.prompt);
-  for(const row of result.rows){
-    const box=document.createElement('details');target.append(box);
-    paragraph(box,'summary',row.position.label+' · '+row.card.title+'（'+(row.card.reversed?'逆位':'正位')+'）');
-    paragraph(box,'p',row.position.meaning+'。'+row.text);
-    if(row.reflection)paragraph(box,'p',row.reflection);
-    paragraph(box,'p','牌义依据 · '+row.keywords.join('、'));
-    if(row.text!==row.side.core)paragraph(box,'p',row.side.core);
+  paragraph(target,'h2',copy.reader.title);
+  const controls=document.createElement('div');controls.className='reading-modes';target.append(controls);
+  for(const key of ['short','deep']){
+    const button=paragraph(controls,'button',copy.reader[key]);
+    button.type='button';button.dataset.mode=key;
+    button.setAttribute('aria-pressed',String(mode===key));
+    button.onclick=()=>{renderReading(key);target.querySelector('[data-mode="'+key+'"]').focus({preventScroll:true});};
   }
-  if(result.relations.length){paragraph(target,'h3','合起来看');for(const line of result.relations)paragraph(target,'p',line);}
-  else paragraph(target,'p',result.rows[0].side.advice);
-  const log=document.createElement('details');target.append(log);paragraph(log,'summary','查看本局抽牌记录');
-  for(const event of journal.slice(1))paragraph(log,'p',spreads[spreadId].positions[event.slot].label+' · 从剩余牌堆第 '+(event.index+1)+' 张抽出 · '+event.id+' · '+(event.reversed?'逆位':'正位'));
+  function together(){
+    if(!result.synthesis.length)return;
+    if(result.rows.length>1)paragraph(target,'h3',copy.reader.together);
+    for(const b of result.synthesis)paragraph(target,'p',b.text);
+  }
+  if(mode==='short')together();
+  for(const row of result.rows){
+    const section=document.createElement('article');target.append(section);
+    paragraph(section,'h3',row.position.label+' · '+row.card.title+' · '+row.card.operator+'｜'+copy.reader[row.dir]);
+    if(mode==='deep'){
+      for(const b of row.blocks){
+        paragraph(section,'p',b.text);
+        if(b.type==='scenario')sourceLink(section,sources.tarovia.label,row.record.modern.url);
+      }
+      evidence(section,row);
+    }else paragraph(section,'p',row.text);
+  }
+  if(mode==='deep')together();
+  const log=document.createElement('details');target.append(log);
+  paragraph(log,'summary',copy.reader.log);
+  for(const event of journal.slice(1))paragraph(log,'p',format(copy.reader.logLine,{
+    slot:spreads[spreadId].positions[event.slot].label,index:event.index+1,id:event.id,
+    direction:copy.reader[event.reversed?'reversed':'upright']}));
 }
 function showEntry(){
   const card=catalog.find(c=>c.id===$('catalog-list').value);
   if(!card)return;
   const entry=$('entry'),record=meanings[card.id];entry.replaceChildren();
-  paragraph(entry,'h3',card.title+' · '+card.operator);
-  for(const [dir,label] of [['upright','正位'],['reversed','逆位']]){
+  paragraph(entry,'h3',card.title+' · '+card.operator);paragraph(entry,'p',record.terra);
+  for(const [dir,label] of [['upright',copy.reader.upright],['reversed',copy.reader.reversed]]){
     paragraph(entry,'h4',label);
     paragraph(entry,'p',record[dir+'_keywords'].join(' · '));
-    for(const key of ['core','challenge','advice'])paragraph(entry,'p',record[dir][key]);
+    for(const key of ['essay','challenge','advice'])paragraph(entry,'p',record[dir][key]);
   }
 }
 $('catalog-list').onchange=showEntry;
@@ -301,5 +341,5 @@ try{
   for(const c of catalog)$('catalog-list').add(new Option(c.mark+' · '+c.title+' · '+c.operator,c.id));
   reset();
 }
-catch{$('hint').textContent='牌组加载失败，请刷新重试。';}
+catch{$('hint').textContent=copy.controls.loadFailure;}
 
