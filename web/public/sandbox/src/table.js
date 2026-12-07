@@ -256,7 +256,7 @@ document.addEventListener('keydown',e=>{
 });
 window.addEventListener('blur',()=>{if(gesture)endPointer({pointerId:gesture.id},true);stopScroll();});
 new ResizeObserver(()=>{layoutKey='';if(gesture)endPointer({pointerId:gesture.id},true);layout(true)}).observe(table);
-let meanings={};
+let meanings={},sources={};
 function paragraph(parent,tag,content){
   const el=document.createElement(tag);el.textContent=content;parent.append(el);return el;
 }
@@ -296,7 +296,8 @@ $('catalog-list').onchange=showEntry;
 $('atlas').onclick=()=>{showEntry();$('library').showModal();};
 async function readJSON(path){const r=await fetch(path);if(!r.ok)throw Error(path);return r.json();}
 try{
-  [catalog,meanings]=await Promise.all([readJSON('data/deck.json'),readJSON('data/meanings.json')]);
+  const [deck,book]=await Promise.all([readJSON('data/deck.json'),readJSON('data/meanings.json')]);
+  catalog=deck;meanings=book.cards;sources=book.sources;
   for(const c of catalog)$('catalog-list').add(new Option(c.mark+' · '+c.title+' · '+c.operator,c.id));
   reset();
 }

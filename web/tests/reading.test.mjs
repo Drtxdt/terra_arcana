@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {parseQuestion,interpret} from '../public/sandbox/src/reading.js';
 import {spreads} from '../public/sandbox/src/spreads.js';
 function data(name){return JSON.parse(readFileSync(new URL('../public/sandbox/data/'+name+'.json',import.meta.url)));}
-const catalog=data('deck'),meanings=data('meanings');
+const catalog=data('deck'),meanings=data('meanings').cards;
 test('recognizes topic, negative states, intent and ambiguous or unknown questions',()=>{
   const ctx=parseQuestion('最近找实习一直不顺利，我应该怎么调整？');
   assert.deepEqual([ctx.domain,ctx.intent,ctx.signal],['career','advice','受阻']);

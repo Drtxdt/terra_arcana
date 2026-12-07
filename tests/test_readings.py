@@ -13,10 +13,12 @@ class ReadingReleaseTest(unittest.TestCase):
             first = path.read_bytes()
             export(path)
             self.assertEqual(first, path.read_bytes())
-            rows = json.loads(first)
+            book = json.loads(first)
+            rows = book["cards"]
             self.assertEqual(len(rows), 78)
             for row in rows.values():
-                self.assertEqual(set(row), {"arcana", "upright_keywords", "reversed_keywords", "upright", "reversed"})
+                self.assertNotIn("composition",row)
+                self.assertIn("tarovia",row["sourceIds"])
                 for direction in ("upright", "reversed"):
                     self.assertTrue(row[direction]["themes"])
                     self.assertTrue(row[direction + "_keywords"])
