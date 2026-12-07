@@ -1,8 +1,3 @@
-export const spreads = {
-  1: {cols:1, labels:['单牌']}, 3: {cols:3, labels:['过去','现在','未来']},
-  8: {cols:4, labels:Array.from({length:8},(_,i)=>'牌位'+('一二三四五六七八'[i]))}
-};
-
 export function randomBelow(bound, nextWord = secureWord) {
   const range = 2 ** 32;
   if (!Number.isInteger(bound) || bound < 1 || bound > range) throw new RangeError('Invalid bound');

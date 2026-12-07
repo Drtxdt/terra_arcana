@@ -1,0 +1,960 @@
+{
+  "MA00": {
+    "arcana": "major",
+    "upright_keywords": [
+      "启程",
+      "自由",
+      "相信可能性"
+    ],
+    "reversed_keywords": [
+      "鲁莽",
+      "失去准备",
+      "逃避责任"
+    ]
+  },
+  "MA01": {
+    "arcana": "major",
+    "upright_keywords": [
+      "创造",
+      "意志",
+      "资源整合"
+    ],
+    "reversed_keywords": [
+      "操纵",
+      "才能闲置",
+      "目标分散"
+    ]
+  },
+  "MA02": {
+    "arcana": "major",
+    "upright_keywords": [
+      "直觉",
+      "静观",
+      "未说出的知识"
+    ],
+    "reversed_keywords": [
+      "忽略直觉",
+      "秘密困扰",
+      "内心隔绝"
+    ]
+  },
+  "MA03": {
+    "arcana": "major",
+    "upright_keywords": [
+      "丰饶",
+      "关怀",
+      "生命力"
+    ],
+    "reversed_keywords": [
+      "过度照料",
+      "创造受阻",
+      "耗竭"
+    ]
+  },
+  "MA04": {
+    "arcana": "major",
+    "upright_keywords": [
+      "结构",
+      "权威",
+      "担当"
+    ],
+    "reversed_keywords": [
+      "僵化",
+      "控制过度",
+      "逃避责任"
+    ]
+  },
+  "MA05": {
+    "arcana": "major",
+    "upright_keywords": [
+      "传统",
+      "传授",
+      "共同信仰"
+    ],
+    "reversed_keywords": [
+      "教条",
+      "质疑传统",
+      "价值冲突"
+    ]
+  },
+  "MA06": {
+    "arcana": "major",
+    "upright_keywords": [
+      "关系",
+      "选择",
+      "价值一致"
+    ],
+    "reversed_keywords": [
+      "疏离",
+      "失衡",
+      "回避选择"
+    ]
+  },
+  "MA07": {
+    "arcana": "major",
+    "upright_keywords": [
+      "方向",
+      "毅力",
+      "主动突破"
+    ],
+    "reversed_keywords": [
+      "失控",
+      "争强",
+      "目标偏航"
+    ]
+  },
+  "MA08": {
+    "arcana": "major",
+    "upright_keywords": [
+      "温柔的勇气",
+      "自持",
+      "韧性"
+    ],
+    "reversed_keywords": [
+      "自我怀疑",
+      "冲动",
+      "耗尽耐心"
+    ]
+  },
+  "MA09": {
+    "arcana": "major",
+    "upright_keywords": [
+      "独处",
+      "求索",
+      "内在指引"
+    ],
+    "reversed_keywords": [
+      "隔绝",
+      "停滞",
+      "拒绝倾听"
+    ]
+  },
+  "MA10": {
+    "arcana": "major",
+    "upright_keywords": [
+      "循环",
+      "机遇",
+      "局势变动"
+    ],
+    "reversed_keywords": [
+      "抗拒变化",
+      "不确定",
+      "旧模式重演"
+    ]
+  },
+  "MA11": {
+    "arcana": "major",
+    "upright_keywords": [
+      "公平",
+      "责任",
+      "因果"
+    ],
+    "reversed_keywords": [
+      "偏见",
+      "不公",
+      "回避后果"
+    ]
+  },
+  "MA12": {
+    "arcana": "major",
+    "upright_keywords": [
+      "暂停",
+      "换位思考",
+      "主动让渡"
+    ],
+    "reversed_keywords": [
+      "僵持",
+      "无谓牺牲",
+      "拒绝转变"
+    ]
+  },
+  "MA13": {
+    "arcana": "major",
+    "upright_keywords": [
+      "告别",
+      "转化",
+      "新的阶段"
+    ],
+    "reversed_keywords": [
+      "抵抗结束",
+      "停在过去",
+      "害怕改变"
+    ]
+  },
+  "MA14": {
+    "arcana": "major",
+    "upright_keywords": [
+      "调和",
+      "耐心",
+      "恢复平衡"
+    ],
+    "reversed_keywords": [
+      "失衡",
+      "节奏紊乱",
+      "走向极端"
+    ]
+  },
+  "MA15": {
+    "arcana": "major",
+    "upright_keywords": [
+      "束缚",
+      "诱惑",
+      "自我觉察"
+    ],
+    "reversed_keywords": [
+      "挣脱依赖",
+      "识破锁链",
+      "重新掌控"
+    ]
+  },
+  "MA16": {
+    "arcana": "major",
+    "upright_keywords": [
+      "突变",
+      "旧结构瓦解",
+      "真相暴露"
+    ],
+    "reversed_keywords": [
+      "延迟崩塌",
+      "抵抗真相",
+      "余波未平"
+    ]
+  },
+  "MA17": {
+    "arcana": "major",
+    "upright_keywords": [
+      "希望",
+      "疗愈",
+      "重新相信"
+    ],
+    "reversed_keywords": [
+      "信心动摇",
+      "失去方向",
+      "需要休息"
+    ]
+  },
+  "MA18": {
+    "arcana": "major",
+    "upright_keywords": [
+      "潜意识",
+      "迷雾",
+      "直觉"
+    ],
+    "reversed_keywords": [
+      "误读信号",
+      "恐惧放大",
+      "迷雾散去"
+    ]
+  },
+  "MA19": {
+    "arcana": "major",
+    "upright_keywords": [
+      "明朗",
+      "欢乐",
+      "生命力"
+    ],
+    "reversed_keywords": [
+      "喜悦迟到",
+      "乐观受阻",
+      "逐渐复原"
+    ]
+  },
+  "MA20": {
+    "arcana": "major",
+    "upright_keywords": [
+      "觉醒",
+      "召唤",
+      "重新评价"
+    ],
+    "reversed_keywords": [
+      "自我苛责",
+      "迟疑回应",
+      "拒绝转变"
+    ]
+  },
+  "MA21": {
+    "arcana": "major",
+    "upright_keywords": [
+      "整合",
+      "圆满",
+      "阶段完成"
+    ],
+    "reversed_keywords": [
+      "缺少闭环",
+      "目标未竟",
+      "需要收束"
+    ]
+  },
+  "WA01": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "新灵感",
+      "萌芽",
+      "行动力"
+    ],
+    "reversed_keywords": [
+      "热情受阻",
+      "方向不足"
+    ]
+  },
+  "WA02": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "远见",
+      "规划",
+      "等待时机"
+    ],
+    "reversed_keywords": [
+      "踌躇",
+      "视野受限"
+    ]
+  },
+  "WA03": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "扩张",
+      "远景",
+      "进展"
+    ],
+    "reversed_keywords": [
+      "受阻",
+      "期待落空"
+    ]
+  },
+  "WA04": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "庆祝",
+      "归属",
+      "稳定"
+    ],
+    "reversed_keywords": [
+      "庆典延迟",
+      "归属动摇"
+    ]
+  },
+  "WA05": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "较量",
+      "分歧",
+      "活力"
+    ],
+    "reversed_keywords": [
+      "无谓内耗",
+      "冲突回避"
+    ]
+  },
+  "WA06": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "胜利",
+      "认可",
+      "荣誉"
+    ],
+    "reversed_keywords": [
+      "虚荣",
+      "认可不足"
+    ]
+  },
+  "WA07": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "坚守",
+      "立场",
+      "捍卫"
+    ],
+    "reversed_keywords": [
+      "筋疲力尽",
+      "动摇"
+    ]
+  },
+  "WA08": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "迅速推进",
+      "消息",
+      "动能"
+    ],
+    "reversed_keywords": [
+      "延误",
+      "过快行动"
+    ]
+  },
+  "WA09": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "防备",
+      "韧性",
+      "坚毅"
+    ],
+    "reversed_keywords": [
+      "过度戒备",
+      "信任枯竭"
+    ]
+  },
+  "WA10": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "重负",
+      "责任",
+      "完成前夕"
+    ],
+    "reversed_keywords": [
+      "超载",
+      "分担责任"
+    ]
+  },
+  "WAP": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "好奇",
+      "热情",
+      "学习"
+    ],
+    "reversed_keywords": [
+      "冲动",
+      "热情消退"
+    ]
+  },
+  "WAK": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "果敢",
+      "探索",
+      "行动"
+    ],
+    "reversed_keywords": [
+      "鲁莽",
+      "急躁",
+      "三分钟热度"
+    ]
+  },
+  "WAQ": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "自信",
+      "感染力",
+      "独立"
+    ],
+    "reversed_keywords": [
+      "自我怀疑",
+      "强求认同"
+    ]
+  },
+  "WAG": {
+    "arcana": "wands",
+    "upright_keywords": [
+      "远见",
+      "领导",
+      "责任"
+    ],
+    "reversed_keywords": [
+      "控制欲",
+      "暴躁",
+      "独断"
+    ]
+  },
+  "CU01": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "情感开启",
+      "接纳",
+      "治愈"
+    ],
+    "reversed_keywords": [
+      "情感封闭",
+      "需要自我关怀"
+    ]
+  },
+  "CU02": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "互信",
+      "连结",
+      "合作"
+    ],
+    "reversed_keywords": [
+      "关系失衡",
+      "沟通不足"
+    ]
+  },
+  "CU03": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "友谊",
+      "庆祝",
+      "社群"
+    ],
+    "reversed_keywords": [
+      "孤立",
+      "人际摩擦"
+    ]
+  },
+  "CU04": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "内省",
+      "停顿",
+      "重新看见"
+    ],
+    "reversed_keywords": [
+      "倦怠",
+      "错过机会"
+    ]
+  },
+  "CU05": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "悲伤",
+      "失落",
+      "仍存希望"
+    ],
+    "reversed_keywords": [
+      "放下遗憾",
+      "恢复视野"
+    ]
+  },
+  "CU06": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "回忆",
+      "童真",
+      "善意"
+    ],
+    "reversed_keywords": [
+      "困于过去",
+      "成长"
+    ]
+  },
+  "CU07": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "想象",
+      "选择",
+      "不切实际的诱惑"
+    ],
+    "reversed_keywords": [
+      "看清幻象",
+      "明确优先级"
+    ]
+  },
+  "CU08": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "离开熟悉",
+      "追寻意义"
+    ],
+    "reversed_keywords": [
+      "舍不得告别",
+      "徘徊"
+    ]
+  },
+  "CU09": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "满足",
+      "愿望实现",
+      "享受成果"
+    ],
+    "reversed_keywords": [
+      "空虚",
+      "过度享乐"
+    ]
+  },
+  "CU10": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "情感圆满",
+      "家庭",
+      "共同体"
+    ],
+    "reversed_keywords": [
+      "关系张力",
+      "幸福的想象落差"
+    ]
+  },
+  "CUP": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "敏感",
+      "意外讯息",
+      "情感探索"
+    ],
+    "reversed_keywords": [
+      "逃避表达",
+      "想象失控"
+    ]
+  },
+  "CUK": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "浪漫",
+      "理想",
+      "邀请"
+    ],
+    "reversed_keywords": [
+      "空谈",
+      "理想化关系"
+    ]
+  },
+  "CUQ": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "同理",
+      "直觉",
+      "包容"
+    ],
+    "reversed_keywords": [
+      "情绪负担",
+      "失去边界"
+    ]
+  },
+  "CUG": {
+    "arcana": "cups",
+    "upright_keywords": [
+      "成熟",
+      "镇定",
+      "善用情感"
+    ],
+    "reversed_keywords": [
+      "压抑",
+      "情绪失控"
+    ]
+  },
+  "SW01": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "洞见",
+      "决断",
+      "真相"
+    ],
+    "reversed_keywords": [
+      "混乱",
+      "沟通伤害"
+    ]
+  },
+  "SW02": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "两难",
+      "平衡",
+      "暂缓判断"
+    ],
+    "reversed_keywords": [
+      "回避已久",
+      "信息过载"
+    ]
+  },
+  "SW03": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "伤痛",
+      "裂痕",
+      "需要面对"
+    ],
+    "reversed_keywords": [
+      "疗伤",
+      "释怀的开始"
+    ]
+  },
+  "SW04": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "休养",
+      "恢复",
+      "反思"
+    ],
+    "reversed_keywords": [
+      "疲惫",
+      "无法停下"
+    ]
+  },
+  "SW05": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "争执",
+      "胜利的代价",
+      "疏离"
+    ],
+    "reversed_keywords": [
+      "和解",
+      "放下胜负"
+    ]
+  },
+  "SW06": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "过渡",
+      "离开苦难",
+      "恢复"
+    ],
+    "reversed_keywords": [
+      "受困于旧事",
+      "行程受阻"
+    ]
+  },
+  "SW07": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "策略",
+      "保密",
+      "独立行动"
+    ],
+    "reversed_keywords": [
+      "隐瞒被揭穿",
+      "重新审视策略"
+    ]
+  },
+  "SW08": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "自我限制",
+      "困境",
+      "看不见出口"
+    ],
+    "reversed_keywords": [
+      "发现出路",
+      "重夺主动"
+    ]
+  },
+  "SW09": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "焦虑",
+      "夜思",
+      "忧虑"
+    ],
+    "reversed_keywords": [
+      "放松过度担忧",
+      "寻求支持"
+    ]
+  },
+  "SW10": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "告终",
+      "受挫",
+      "黎明前夕"
+    ],
+    "reversed_keywords": [
+      "余痛",
+      "拒绝终结"
+    ]
+  },
+  "SWP": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "求证",
+      "思考",
+      "警觉"
+    ],
+    "reversed_keywords": [
+      "草率结论",
+      "争辩"
+    ]
+  },
+  "SWK": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "决心",
+      "直言",
+      "疾进"
+    ],
+    "reversed_keywords": [
+      "鲁莽",
+      "伤人言语"
+    ]
+  },
+  "SWQ": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "清醒",
+      "边界",
+      "独立"
+    ],
+    "reversed_keywords": [
+      "严苛",
+      "误解他人"
+    ]
+  },
+  "SWG": {
+    "arcana": "swords",
+    "upright_keywords": [
+      "理性",
+      "原则",
+      "公正"
+    ],
+    "reversed_keywords": [
+      "冷酷",
+      "滥用权威"
+    ]
+  },
+  "PE01": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "资源萌芽",
+      "务实机会",
+      "成长"
+    ],
+    "reversed_keywords": [
+      "机会流失",
+      "缺乏投入"
+    ]
+  },
+  "PE02": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "收支平衡",
+      "灵活应对"
+    ],
+    "reversed_keywords": [
+      "顾此失彼",
+      "失衡"
+    ]
+  },
+  "PE03": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "协作",
+      "专业",
+      "精进"
+    ],
+    "reversed_keywords": [
+      "失去配合",
+      "手艺欠缺"
+    ]
+  },
+  "PE04": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "守护资源",
+      "安全感",
+      "边界"
+    ],
+    "reversed_keywords": [
+      "过度控制",
+      "害怕失去"
+    ]
+  },
+  "PE05": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "匮乏",
+      "现实压力",
+      "寻求援助"
+    ],
+    "reversed_keywords": [
+      "找到支持",
+      "恢复生活"
+    ]
+  },
+  "PE06": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "给予",
+      "公平交换",
+      "互助"
+    ],
+    "reversed_keywords": [
+      "施予失衡",
+      "附带条件"
+    ]
+  },
+  "PE07": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "耕耘",
+      "耐心",
+      "评估回报"
+    ],
+    "reversed_keywords": [
+      "急于求成",
+      "回报延迟"
+    ]
+  },
+  "PE08": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "专注",
+      "练习",
+      "工匠精神"
+    ],
+    "reversed_keywords": [
+      "敷衍",
+      "倦怠"
+    ]
+  },
+  "PE09": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "自立",
+      "收获",
+      "舒适"
+    ],
+    "reversed_keywords": [
+      "依赖",
+      "不安于所得"
+    ]
+  },
+  "PE10": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "家族",
+      "积累",
+      "传承"
+    ],
+    "reversed_keywords": [
+      "基础动摇",
+      "价值冲突"
+    ]
+  },
+  "PEP": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "学习",
+      "规划",
+      "务实梦想"
+    ],
+    "reversed_keywords": [
+      "分心",
+      "目标落空"
+    ]
+  },
+  "PEK": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "耐心",
+      "可靠",
+      "责任"
+    ],
+    "reversed_keywords": [
+      "墨守成规",
+      "停滞"
+    ]
+  },
+  "PEQ": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "照料",
+      "实际能力",
+      "丰足"
+    ],
+    "reversed_keywords": [
+      "忽视自身需求",
+      "失衡"
+    ]
+  },
+  "PEG": {
+    "arcana": "pentacles",
+    "upright_keywords": [
+      "稳固",
+      "经营",
+      "成熟"
+    ],
+    "reversed_keywords": [
+      "唯利是图",
+      "固执"
+    ]
+  }
+}

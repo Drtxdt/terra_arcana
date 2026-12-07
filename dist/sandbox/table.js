@@ -1,4 +1,6 @@
-import {shuffle,spreads,takeCard} from './session.js';
+import {shuffle,takeCard} from './session.js';
+import {spreads,layoutSlots} from './spreads.js';
+let spreadId='time';
 const $=id=>document.getElementById(id);
 const table=$('table'), pieces=$('pieces'), slots=$('slots'), act=$('act');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -14,12 +16,7 @@ function dimensions(){
   W=table.clientWidth;H=table.clientHeight;
   bw=Math.min(W<620?W*.31:W*.185,H*.235,164);bh=bw*1984/1152;
   step=Math.max(23,Math.min(bw*.36,W/14+7));
-  const done=['full','reading'].includes(phase), config=spreads[n], rows=Math.ceil(n/config.cols);
-  const availableHeight=H*(done?.91:.45), gap=W<620?8:18, label=24;
-  const sw=Math.min((W-32-(config.cols-1)*gap)/config.cols,(availableHeight/rows-label)*1152/1984,done?255:178);
-  const sh=sw*1984/1152;
-  const y0=done?(H-rows*(sh+label))/2:H*.04;
-  anchors=Array.from({length:n},(_,i)=>({x:W/2+(i%config.cols-(config.cols-1)/2)*(sw+gap),y:y0+sh/2+Math.floor(i/config.cols)*(sh+label),w:sw,h:sh,r:0}));
+  anchors=layoutSlots(spreads[spreadId],W,H,['full','reading'].includes(phase));
 }
 function move(el,{x,y,w,r=0},instant=false){
   const t='translate3d('+(x-bw/2)+'px,'+(y-bh/2)+'px,0) rotate('+r+'deg) scale('+w/bw+')';
@@ -41,7 +38,7 @@ function slotLayout(){
   while(slots.children.length>n)slots.lastChild.remove();
   anchors.forEach((p,i)=>{
     const el=slots.children[i];el.style.cssText='width:'+p.w+'px;height:'+p.h+'px;transform:translate('+(p.x-p.w/2)+'px,'+(p.y-p.h/2)+'px)';
-    el.classList.toggle('next',phase==='choose'&&placed.length===i);el.firstElementChild.textContent=spreads[n].labels[i];
+    el.classList.toggle('next',phase==='choose'&&placed.length===i);el.firstElementChild.textContent=spreads[spreadId].positions[i].label;
   });
 }
 function fanPose(d){
@@ -90,7 +87,7 @@ function ui(){
   act.textContent=({idle:'洗牌',shuffle:'跳过洗牌',placing:'落位中…',choose:'抽取中间牌',full:auto?'揭示中…':'依次揭示',reading:'再来一局'})[phase];
   act.disabled=auto||phase==='placing'||!catalog.length;
   $('restart').hidden=phase!=='full'&&phase!=='choose';
-  $('spread').disabled=phase!=='idle';$('rev').disabled=phase!=='idle';
+  $('spread-select').disabled=phase!=='idle';$('rev').disabled=phase!=='idle';
   for(const v of placed){v.el.disabled=!full;v.el.tabIndex=full?0:-1;}
 }
 function stopScroll(){cancelAnimationFrame(raf);raf=0;snapping=false;}
@@ -135,7 +132,7 @@ function pick(el){
   stopScroll();lastPick=performance.now();const card=takeCard(remaining,i);
   journal.push({event:'draw',index,id:card.id,reversed:card.reversed,slot:placed.length});
   const v={card,el,shown:false};placed.push(v);el.dataset.placed=String(placed.length-1);el.style.opacity='1';
-  el.classList.remove('selectable');el.setAttribute('aria-label',spreads[n].labels[placed.length-1]+'，翻开');
+  el.classList.remove('selectable');el.setAttribute('aria-label',spreads[spreadId].positions[placed.length-1].label+'，翻开');
   const print=document.createElement('span');print.className='print';
   const img=new Image();img.alt='';img.src='art/'+card.id+'.webp';
   const mark=document.createElement('span');mark.className='mark';mark.textContent=card.mark;
@@ -175,8 +172,13 @@ act.addEventListener('pointercancel',()=>touchAction=null);
 act.addEventListener('pointerup',e=>{if(touchAction?.id===e.pointerId&&Math.hypot(e.clientX-touchAction.x,e.clientY-touchAction.y)<9){lastTouchAction=performance.now();primaryAction();}touchAction=null;});
 act.onclick=e=>{const touchClick=e.pointerType==='touch'||e.sourceCapabilities?.firesTouchEvents;if(e.detail<2&&(!touchClick||performance.now()-lastTouchAction>700))primaryAction();};
 $('restart').onclick=reset;
-$('spread').onclick=e=>{const b=e.target.closest('[data-n]');if(!b||phase!=='idle')return;n=Number(b.dataset.n);
-  for(const item of $('spread').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));layout();ui();};
+const selector=$('spread-select');
+for(const [id,config] of Object.entries(spreads))selector.add(new Option(config.name,id));
+selector.value=spreadId;
+selector.onchange=()=>{
+  if(phase!=='idle')return;
+  spreadId=selector.value;n=spreads[spreadId].positions.length;layoutKey='';layout();ui();
+};
 $('help').onclick=()=>$('guide').showModal();
 table.addEventListener('click',e=>{
   const el=e.target.closest('.piece');if(!el)return;
@@ -236,6 +238,27 @@ document.addEventListener('keydown',e=>{
 });
 window.addEventListener('blur',()=>{if(gesture)endPointer({pointerId:gesture.id},true);stopScroll();});
 new ResizeObserver(()=>{layoutKey='';if(gesture)endPointer({pointerId:gesture.id},true);layout(true)}).observe(table);
-try{const r=await fetch('deck.json');if(!r.ok)throw Error();catalog=await r.json();reset();}
+let meanings={};
+function paragraph(parent,tag,content){
+  const el=document.createElement(tag);el.textContent=content;parent.append(el);return el;
+}
+function showEntry(){
+  const card=catalog.find(c=>c.id===$('catalog-list').value);
+  if(!card)return;
+  const entry=$('entry'),record=meanings[card.id];entry.replaceChildren();
+  paragraph(entry,'h3',card.title+' · '+card.operator);
+  for(const [dir,label] of [['upright','正位'],['reversed','逆位']]){
+    paragraph(entry,'h4',label);
+    paragraph(entry,'p',record[dir+'_keywords'].join(' · '));
+  }
+}
+$('catalog-list').onchange=showEntry;
+$('atlas').onclick=()=>{showEntry();$('library').showModal();};
+async function readJSON(path){const r=await fetch(path);if(!r.ok)throw Error(path);return r.json();}
+try{
+  [catalog,meanings]=await Promise.all([readJSON('deck.json'),readJSON('meanings.json')]);
+  for(const c of catalog)$('catalog-list').add(new Option(c.mark+' · '+c.title+' · '+c.operator,c.id));
+  reset();
+}
 catch{$('hint').textContent='牌组加载失败，请刷新重试。';}
 
