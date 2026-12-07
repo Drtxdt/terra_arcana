@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD MA03: The Empress / III 女皇. Featured operator: 黍. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 保留岁家族东方服饰、农作植物饰物、朴实温和气质
+
+RWS VISUAL / SYMBOLIC ANCHORS: 丰饶麦田、软垫王座、十二星冠、生命河流
+
+FRESH TERRA REINTERPRETATION AND STORY: 王座由梯田层层构成，十二星改成十二季节籽粒；一只手轻触禾穗，一只手捧土；溪流变灌溉渠
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 微俯视三角构图，人物融于万亩稻田；金绿、米白、云雾，不画西式女皇礼服
+
+SUIT PALETTE DIRECTION: the palette in the individual specification
+
+Follow any explicit count in the individual scene specification.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

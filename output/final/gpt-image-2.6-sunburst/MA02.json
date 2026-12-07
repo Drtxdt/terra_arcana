@@ -1,0 +1,27 @@
+{
+  "card_id": "MA02",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output\\draft\\gpt-image-2.6-flare\\MA02_ref-a.png",
+    "references\\characters\\MA02.png"
+  ],
+  "prompt": "Image 1 is the approved tarot illustration to refine at print resolution. Image 2 is the operator identity reference only. Preserve the first image composition, camera, silhouette, gesture, environment, object placement, color and lighting; keep recognizable face and costume of 初雪. Refine expressive anatomy, hands, fine edges, select copperplate hatching and transparent mineral watercolor washes. Keep faces clean and paper grain subtle at phone size. Retain the symmetrical two snow-stone pillars, seated figure with scroll, moon, bell and striped tail. Full-bleed artwork with space for the separate digital frame. No text, numbering, typography, lettering, logos or added frame.",
+  "usage": {
+    "input_tokens": 2193,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 161
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4731
+  },
+  "standard_usd_estimate": 0.0932,
+  "sha256": "26cb94c84ca626891f75d5ddb28cde6fde723d4c33ddb3488fec3855eaeb9144"
+}

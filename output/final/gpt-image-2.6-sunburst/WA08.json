@@ -1,0 +1,27 @@
+{
+  "card_id": "WA08",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WA08_ref-b.png",
+    "references/characters/WA08.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 8 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 8 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 八支高速投射的讯号长枪从天际平行划过，风笛站在下方冲锋，光尾像战场通信流",
+  "usage": {
+    "input_tokens": 2736,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 207
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5274
+  },
+  "standard_usd_estimate": 0.09741,
+  "sha256": "836fca2181d35340db2d5ecab3b574c002792597ccdcb962751c5226f7ad347a"
+}

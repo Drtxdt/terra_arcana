@@ -1,0 +1,27 @@
+{
+  "card_id": "MA10",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/MA10_ref-b.png",
+    "references/characters/MA10.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Follow any explicit count in the individual scene specification.  Maintain the specific Terra scene: 红热锻炉上悬一枚十二辐巨型金属轮；四角以岁、工坊、金属、岁时纹样组成守护象征；年不是驾驭命运之神，而是凝视无法停转的轮",
+  "usage": {
+    "input_tokens": 2722,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 193
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5260
+  },
+  "standard_usd_estimate": 0.09734,
+  "sha256": "434d072e63838ce37e85084b2791f591ef181dd20d57d064436b8651e9d54523"
+}

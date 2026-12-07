@@ -1,0 +1,28 @@
+{
+  "card_id": "CU02",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/deck-review/iteration-1/CU02.png",
+    "references/characters/CU02.png",
+    "output/deck-review/iteration-1/阿.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 2 clearly countable distinct vessels/cups represent the suit in the scene; no additional ambiguous duplicates. All 2 must be visible, separated, and individually countable at thumbnail size. Hung and Aak must retain the exact animal faces and costume details in image 1. Two mugs. Maintain the specific Terra scene: 吽与阿在简易食堂桌前互递杯子，杯间的双蛇纹换为两条发光医疗导管盘成共生纹；阿是陪衬不可取代主体",
+  "usage": {
+    "input_tokens": 3301,
+    "input_tokens_details": {
+      "image_tokens": 3056,
+      "text_tokens": 245
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5839
+  },
+  "standard_usd_estimate": 0.10181,
+  "sha256": "793666114eec3ec94fec048c723331c98b67bb4b82840714d939d1252c9efeab"
+}

@@ -1,0 +1,27 @@
+{
+  "card_id": "CU08",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/CU08_ref-a.png",
+    "references/characters/CU08.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 8 clearly countable distinct vessels/cups represent the suit in the scene; no additional ambiguous duplicates. All 8 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 水月离开人类营火走向潮间带的发光深海；岸上八只杯排成三二三的缺口图形，意味着主动放下",
+  "usage": {
+    "input_tokens": 2737,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 208
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5275
+  },
+  "standard_usd_estimate": 0.09741,
+  "sha256": "3d13cde59ae9a42e307e8d7ef2a45c400423b483c837af255e267b1b3f00ced3"
+}

@@ -1,0 +1,27 @@
+{
+  "card_id": "CU04",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/CU04_ref-a.png",
+    "references/characters/CU04.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 4 clearly countable distinct vessels/cups represent the suit in the scene; no additional ambiguous duplicates. All 4 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 无人海岸的灯塔基座，深靛低头看三只被潮水打湿的杯子；远处灯光在雾里投出第四只杯的虚像",
+  "usage": {
+    "input_tokens": 2244,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 212
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4782
+  },
+  "standard_usd_estimate": 0.09346,
+  "sha256": "3d976c73d3778e4f3fd3a9f9841b60535f8ee4cc90e0f5070bb499f24e07a837"
+}

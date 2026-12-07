@@ -1,0 +1,27 @@
+{
+  "card_id": "CU10",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/CU10_ref-a.png",
+    "references/characters/CU10.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 10 clearly countable distinct vessels/cups represent the suit in the scene; no additional ambiguous duplicates. All 10 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 阿卡胡拉雨林村落的临时宴会，嘉维尔与故乡伙伴在高处相视，雨后天际十只彩虹杯呈弧形",
+  "usage": {
+    "input_tokens": 2738,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 209
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5276
+  },
+  "standard_usd_estimate": 0.09742,
+  "sha256": "847374cbcb7f69d53e785c4d332e524dbec17a3bbeb47cdfda9dca34cb45c517"
+}

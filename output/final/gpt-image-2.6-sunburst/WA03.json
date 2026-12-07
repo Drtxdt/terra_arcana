@@ -1,0 +1,27 @@
+{
+  "card_id": "WA03",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WA03_ref-a.png",
+    "references/characters/WA03.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 3 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 3 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 三根练习用长矛埋于竞技城墙上；远牙举弓望向三条通往远方的商路车队",
+  "usage": {
+    "input_tokens": 2735,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 206
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5273
+  },
+  "standard_usd_estimate": 0.0974,
+  "sha256": "3e1b23792db867f16804744887b02ee731bdba2dcf0fa1241883cf0a620b8b81"
+}

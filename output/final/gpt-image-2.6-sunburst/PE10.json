@@ -1,0 +1,27 @@
+{
+  "card_id": "PE10",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PE10_ref-a.png",
+    "references/characters/PE10.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 10 clearly countable distinct coin/pentacle objects represent the suit in the scene; no additional ambiguous duplicates. All 10 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 锡兰站在汐斯塔家宅庭院拱门下，远处有家人及海滨小镇；十枚铜金星币组成贯穿树枝与屋檐的生命树纹章",
+  "usage": {
+    "input_tokens": 2252,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 220
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4790
+  },
+  "standard_usd_estimate": 0.0935,
+  "sha256": "68e38ceb9f85b675c10c816b7258250c454888503d90c8c1ea28f152bd266791"
+}

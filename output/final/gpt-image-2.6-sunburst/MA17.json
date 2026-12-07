@@ -1,0 +1,27 @@
+{
+  "card_id": "MA17",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/MA17_ref-b.png",
+    "references/characters/MA17.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Follow any explicit count in the individual scene specification.  Maintain the specific Terra scene: 鸟笼敞开，一只小鸟落在她掌心；两个透明医疗瓶中的光液分别倾入湖泊与干裂土地，八颗星由医疗灯和远天星组成",
+  "usage": {
+    "input_tokens": 2212,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 180
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4750
+  },
+  "standard_usd_estimate": 0.0933,
+  "sha256": "0fad62306a490524cb2d48c20d9c6fb2c0efd3ef5ac1e2026f2bb953c00082db"
+}

@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD CU03: Three of Cups / 圣杯三. Featured operator: 空. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 粉色系偶像装、兔耳和舞台配件
+
+RWS VISUAL / SYMBOLIC ANCHORS: 三人举杯环舞、丰收花果
+
+FRESH TERRA REINTERPRETATION AND STORY: 舞台谢幕后空与两位模糊的伙伴高举三只杯，舞台散落糖果和花瓣；仪式感小而真实
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 俯角环形，三杯在中央相碰；桃粉、柔紫、香槟金
+
+SUIT PALETTE DIRECTION: water / muted cobalt and pearl
+
+IMPORTANT TAROT COUNT: exactly 3 clearly countable distinct vessels/cups represent the suit in the scene; no additional ambiguous duplicates. All 3 must be visible, separated, and individually countable at thumbnail size.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

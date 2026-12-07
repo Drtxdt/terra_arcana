@@ -1,0 +1,27 @@
+{
+  "card_id": "WAQ",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WAQ_ref-a.png",
+    "references/characters/WAQ.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 她坐在战后塔拉临时救济所的石阶座上，手中火苗照亮新芽；脚边黑猫改为雨后靠近的黑色小兽影",
+  "usage": {
+    "input_tokens": 2717,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 188
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5255
+  },
+  "standard_usd_estimate": 0.09731,
+  "sha256": "55599d7df46f930a45ca847deaeb9246f4241e05d180c4e5ea8e84cab25edfcf"
+}

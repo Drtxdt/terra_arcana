@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD PE04: Four of Pentacles / 星币四. Featured operator: 诗怀雅. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 金发、菲林耳尾、龙门警服、珠宝与链锤
+
+RWS VISUAL / SYMBOLIC ANCHORS: 一币顶头、一币怀抱、双脚各踩一币，城市后景
+
+FRESH TERRA REINTERPRETATION AND STORY: 诗怀雅坐在龙门旧金融街石凳上，四枚金属龙门币位置严格对应头、怀、左右足；神情是对资源的戒备而非嘲弄富人
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 正面静态四点布局；贵金、海军蓝、深红
+
+SUIT PALETTE DIRECTION: earth / aged gold and moss green
+
+IMPORTANT TAROT COUNT: exactly 4 clearly countable distinct coin/pentacle objects represent the suit in the scene; no additional ambiguous duplicates. All 4 must be visible, separated, and individually countable at thumbnail size.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

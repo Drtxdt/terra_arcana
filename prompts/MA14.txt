@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD MA14: Temperance / XIV 节制. Featured operator: 塞雷娅. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 短白发、莱茵生命研究服、坚硬钙质护具、沉稳神情
+
+RWS VISUAL / SYMBOLIC ANCHORS: 两个容器间液体流动、一足陆地一足水、通向光的路径
+
+FRESH TERRA REINTERPRETATION AND STORY: 两只烧杯变成以钙质结晶固定的医用源石反应容器；一脚踏实验室一脚踏浅水；流体形成生命监测曲线
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 对角水流与中轴人物平衡；白、蓝灰、晶体金，不写神迹
+
+SUIT PALETTE DIRECTION: the palette in the individual specification
+
+Follow any explicit count in the individual scene specification.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

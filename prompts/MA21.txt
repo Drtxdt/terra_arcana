@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD MA21: The World / XXI 世界. Featured operator: 阿米娅. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 长兔耳、黑发、罗德岛制服、戒指与温柔坚定目光
+
+RWS VISUAL / SYMBOLIC ANCHORS: 椭圆花环、中央舞者、四角守护生物、旅程完成
+
+FRESH TERRA REINTERPRETATION AND STORY: 花环改为来自泰拉各地枝叶、源石晶体和航路连接成的环；四角刻四种地区纹章而非具体神灵；阿米娅握着来自不同族群的信物
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 完整全身居中，环外可见罗德岛航迹，不宣称剧情已完结；青绿、赤金、钴蓝
+
+SUIT PALETTE DIRECTION: the palette in the individual specification
+
+Follow any explicit count in the individual scene specification.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

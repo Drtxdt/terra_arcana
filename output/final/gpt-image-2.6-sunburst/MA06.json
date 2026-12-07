@@ -1,0 +1,27 @@
+{
+  "card_id": "MA06",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/MA06_ref-a.png",
+    "references/characters/MA06.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Follow any explicit count in the individual scene specification.  Maintain the specific Terra scene: 不硬造恋爱对象：真实的她与水中人形镜像隔开，中央一道细水接触指尖；上方是莱茵生命玻璃穹顶投射的光，左右树改为两种实验生态",
+  "usage": {
+    "input_tokens": 2718,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 189
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5256
+  },
+  "standard_usd_estimate": 0.09732,
+  "sha256": "7a9b575c5b23cdd5f3439f5133aa2352c9a78c06a9add5b7758356e92dcd1f00"
+}

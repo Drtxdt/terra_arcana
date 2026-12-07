@@ -1,0 +1,10 @@
+{
+  "file": "output/card-backs/final/A3-Sunburst.png",
+  "width": 1152,
+  "height": 1984,
+  "comparison": "Decoded PNG RGB vs. its 180-degree rotation",
+  "pixels_compared": 2285568,
+  "different_pixels": 0,
+  "max_channel_difference": 0,
+  "sha256": "0bf7ec833fbefde1a0a7d4e9ab1c41a6b9a5ee7ee808f4887f31ff058e7440ca"
+}

@@ -1,0 +1,27 @@
+{
+  "card_id": "WA02",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WA02_ref-b.png",
+    "references/characters/WA02.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 2 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 2 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 一面执行旗与一根备用旗杆分立高台，掌中的球体换成维多利亚地图投影；在两条救援路线间思考",
+  "usage": {
+    "input_tokens": 2739,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 210
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5277
+  },
+  "standard_usd_estimate": 0.09742,
+  "sha256": "b6f92858eb18a19dc87ae3e467b2716ea09d7c417dac722e34381b44ee025393"
+}

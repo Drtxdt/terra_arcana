@@ -1,0 +1,27 @@
+{
+  "card_id": "PE05",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PE05_ref-b.png",
+    "references/characters/PE05.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 5 clearly countable distinct coin/pentacle objects represent the suit in the scene; no additional ambiguous duplicates. All 5 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 切尔诺伯格雪夜，苦艾搀扶一位无名幸存者，走过五枚星币组成的临时救援站灯窗；窗口的光象征尚可得到的援助",
+  "usage": {
+    "input_tokens": 2252,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 220
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4790
+  },
+  "standard_usd_estimate": 0.0935,
+  "sha256": "0832a56106ae82839417df1764a1a9c3bdf3ded7c4d6b22582369b773c4bdf50"
+}

@@ -1,0 +1,27 @@
+{
+  "card_id": "SW08",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/SW08_ref-b.png",
+    "references/characters/SW08.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 8 clearly countable distinct sword-shaped objects represent the suit in the scene; no additional ambiguous duplicates. All 8 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 八块悬浮剑刃围成狭窄通道，少女双手因源石装置束缚而垂下；遮眼的是断裂记忆带，远处有出口",
+  "usage": {
+    "input_tokens": 2744,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 215
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5282
+  },
+  "standard_usd_estimate": 0.09745,
+  "sha256": "109cef05601724029d0f642056cd6784367f6ae5c213950ca41b3be4eae8498c"
+}

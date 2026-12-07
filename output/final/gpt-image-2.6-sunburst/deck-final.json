@@ -1,0 +1,782 @@
+[
+  {
+    "id": "MA00",
+    "title": "0 愚者 · 能天使",
+    "file": "output/final/gpt-image-2.6-sunburst/MA00.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA00_ref-b.png",
+    "reused": false,
+    "sha256": "726d206f474176520584eb4b1eae5861fa9192d1ef7deb79e2a31516cf718a73",
+    "standard_usd_estimate": 0.09328,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA01",
+    "title": "I 魔术师 · 逻各斯",
+    "file": "output/final/gpt-image-2.6-sunburst/MA01.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA01_ref-a.png",
+    "reused": false,
+    "sha256": "1886c29d816c1fad6b9bd78f5c9306de2771b313e8537bec76e739ddc92afe08",
+    "standard_usd_estimate": 0.09731,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA02",
+    "title": "II 女祭司 · 初雪",
+    "file": "output/final/gpt-image-2.6-sunburst/MA02.png",
+    "approved_source": "output/final/gpt-image-2.6-sunburst/MA02.png",
+    "reused": true,
+    "sha256": "26cb94c84ca626891f75d5ddb28cde6fde723d4c33ddb3488fec3855eaeb9144",
+    "standard_usd_estimate": 0.0932,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA03",
+    "title": "III 女皇 · 黍",
+    "file": "output/final/gpt-image-2.6-sunburst/MA03.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA03_ref-b2.png",
+    "reused": false,
+    "sha256": "9998cbfbc6c629b4fc219c639066fdd964c52f15360f92026d6cf86fdc6d04f8",
+    "standard_usd_estimate": 0.09732,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA04",
+    "title": "IV 皇帝 · 银灰",
+    "file": "output/final/gpt-image-2.6-sunburst/MA04.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA04_ref-a.png",
+    "reused": false,
+    "sha256": "77f2ae1cb41d08cfc62865aa3e66eb140352c19534da4e62eb4e311a130b634d",
+    "standard_usd_estimate": 0.09728,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA05",
+    "title": "V 教皇 · 帕拉斯",
+    "file": "output/final/gpt-image-2.6-sunburst/MA05.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA05_ref-a.png",
+    "reused": false,
+    "sha256": "5a02dfb26b028379bc68f872ec69340d03eab718eae7d6e26bfde6f23ce023bb",
+    "standard_usd_estimate": 0.09726,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA06",
+    "title": "VI 恋人 · 缪尔赛思",
+    "file": "output/final/gpt-image-2.6-sunburst/MA06.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA06_ref-a.png",
+    "reused": false,
+    "sha256": "7a9b575c5b23cdd5f3439f5133aa2352c9a78c06a9add5b7758356e92dcd1f00",
+    "standard_usd_estimate": 0.09732,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA07",
+    "title": "VII 战车 · 号角",
+    "file": "output/final/gpt-image-2.6-sunburst/MA07.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA07_ref-b.png",
+    "reused": false,
+    "sha256": "c3764ffdfdbb0936dd7ce1b05ad2b8fc752e4ea888fd2cd6aa529cb5d5ff88c0",
+    "standard_usd_estimate": 0.0973,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA08",
+    "title": "VIII 力量 · 山",
+    "file": "output/final/gpt-image-2.6-sunburst/MA08.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA08_ref-b.png",
+    "reused": false,
+    "sha256": "9612f3614daee8f447b535b3dfbbbd8f48692dd5d42b766e86824532ab9b83e3",
+    "standard_usd_estimate": 0.09327,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA09",
+    "title": "IX 隐者 · 夕",
+    "file": "output/final/gpt-image-2.6-sunburst/MA09.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA09_ref-b.png",
+    "reused": false,
+    "sha256": "33762cb7d8bd437d651e907bf2d6a23b7987481b7e19ea088b4fa2ae9db63e03",
+    "standard_usd_estimate": 0.09727,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA10",
+    "title": "X 命运之轮 · 年",
+    "file": "output/final/gpt-image-2.6-sunburst/MA10.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA10_ref-b.png",
+    "reused": false,
+    "sha256": "434d072e63838ce37e85084b2791f591ef181dd20d57d064436b8651e9d54523",
+    "standard_usd_estimate": 0.09734,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA11",
+    "title": "XI 正义 · 陈",
+    "file": "output/final/gpt-image-2.6-sunburst/MA11.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA11_ref-a.png",
+    "reused": false,
+    "sha256": "e6597da4a1a53dbddf0c8b70cd33eebc92766a3cef189078bf3dad49ed753d4e",
+    "standard_usd_estimate": 0.09326,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA12",
+    "title": "XII 倒吊人 · 玛恩纳",
+    "file": "output/final/gpt-image-2.6-sunburst/MA12.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA12_ref-b.png",
+    "reused": false,
+    "sha256": "6fbee9cd46de0fa8f7676cfd002b471156630c3cdbe396417757e599f86d10ac",
+    "standard_usd_estimate": 0.09729,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA13",
+    "title": "XIII 死神 · 归溟幽灵鲨",
+    "file": "output/final/gpt-image-2.6-sunburst/MA13.png",
+    "approved_source": "output/final/gpt-image-2.6-sunburst/MA13.png",
+    "reused": true,
+    "sha256": "a8a6b350f80cf7388095f5d7e58f2789d06b3c5376bf2685287532dd38ac888d",
+    "standard_usd_estimate": 0.09719,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA14",
+    "title": "XIV 节制 · 塞雷娅",
+    "file": "output/final/gpt-image-2.6-sunburst/MA14.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA14_ref-a.png",
+    "reused": false,
+    "sha256": "ae4ba9dfd21ef1e07f46f8ad21274b7d5d5030d4a52bb2c0e3866cf4b3dae79f",
+    "standard_usd_estimate": 0.09328,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA15",
+    "title": "XV 恶魔 · 傀影",
+    "file": "output/final/gpt-image-2.6-sunburst/MA15.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA15_ref-b.png",
+    "reused": false,
+    "sha256": "2a8e8ee8da0ca3dae6d989af5bc17609d0005b3ef084d614ac13bee494c71271",
+    "standard_usd_estimate": 0.0973,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA16",
+    "title": "XVI 高塔 · 维什戴尔",
+    "file": "output/final/gpt-image-2.6-sunburst/MA16.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA16_ref-b.png",
+    "reused": false,
+    "sha256": "defc7a5bca2e70c1be4a241fd07173c2b04bf74c79ed244d09ce3e17693abf14",
+    "standard_usd_estimate": 0.0973,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA17",
+    "title": "XVII 星星 · 夜莺",
+    "file": "output/final/gpt-image-2.6-sunburst/MA17.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA17_ref-b.png",
+    "reused": false,
+    "sha256": "0fad62306a490524cb2d48c20d9c6fb2c0efd3ef5ac1e2026f2bb953c00082db",
+    "standard_usd_estimate": 0.0933,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA18",
+    "title": "XVIII 月亮 · 浊心斯卡蒂",
+    "file": "output/final/gpt-image-2.6-sunburst/MA18.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA18_ref-b.png",
+    "reused": false,
+    "sha256": "fb965652dcea381d2adba4a86b8234a9b8faf9042b36dbf56b58f6fc53c90388",
+    "standard_usd_estimate": 0.09729,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA19",
+    "title": "XIX 太阳 · 铃兰",
+    "file": "output/final/gpt-image-2.6-sunburst/MA19.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA19_ref-b.png",
+    "reused": false,
+    "sha256": "f2c0f4c8c96c1aa44bff78ab82b3878950f5258c8bf3e49e9f352689c7f0c81f",
+    "standard_usd_estimate": 0.09333,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA20",
+    "title": "XX 审判 · 圣约送葬人",
+    "file": "output/final/gpt-image-2.6-sunburst/MA20.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA20_ref-b.png",
+    "reused": false,
+    "sha256": "a124da55e5dd64800e0708916be8b9f3738e816c9aefedc54a515a6b937fd96b",
+    "standard_usd_estimate": 0.09333,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "MA21",
+    "title": "XXI 世界 · 阿米娅",
+    "file": "output/final/gpt-image-2.6-sunburst/MA21.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/MA21_ref-a.png",
+    "reused": false,
+    "sha256": "520227cb84df058712989c31a057b78478924495c0a31d28930e206df8ab4122",
+    "standard_usd_estimate": 0.09333,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA01",
+    "title": "权杖王牌 · 伊芙利特",
+    "file": "output/final/gpt-image-2.6-sunburst/WA01.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA01_ref-b.png",
+    "reused": false,
+    "sha256": "825903fb91d74bc6721ec4fbecb090eff1395a30f9271295c72976811ad898a9",
+    "standard_usd_estimate": 0.09351,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA02",
+    "title": "权杖二 · 琴柳",
+    "file": "output/final/gpt-image-2.6-sunburst/WA02.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA02_ref-b.png",
+    "reused": false,
+    "sha256": "b6f92858eb18a19dc87ae3e467b2716ea09d7c417dac722e34381b44ee025393",
+    "standard_usd_estimate": 0.09742,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA03",
+    "title": "权杖三 · 远牙",
+    "file": "output/final/gpt-image-2.6-sunburst/WA03.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA03_ref-a.png",
+    "reused": false,
+    "sha256": "3e1b23792db867f16804744887b02ee731bdba2dcf0fa1241883cf0a620b8b81",
+    "standard_usd_estimate": 0.0974,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA04",
+    "title": "权杖四 · 焰尾",
+    "file": "output/final/gpt-image-2.6-sunburst/WA04.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA04_ref-a.png",
+    "reused": false,
+    "sha256": "319220e570bec5f0b916af801e77da34feb11279423ee0776d0dc0692e51d733",
+    "standard_usd_estimate": 0.09349,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA05",
+    "title": "权杖五 · 野鬃",
+    "file": "output/final/gpt-image-2.6-sunburst/WA05.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA05_ref-b.png",
+    "reused": false,
+    "sha256": "4fba3bff4fcaabc2a7e296a88301798e2fd627b6441b50d688d33bf4b599d3aa",
+    "standard_usd_estimate": 0.09741,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA06",
+    "title": "权杖六 · 耀骑士临光",
+    "file": "output/final/gpt-image-2.6-sunburst/WA06.png",
+    "approved_source": "output/final/gpt-image-2.6-sunburst/WA06.png",
+    "reused": true,
+    "sha256": "4dd1d1f566820704a35f344423b89e063bbe2c9fb026f8eb863470fdfa2375d4",
+    "standard_usd_estimate": 0.0973,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA07",
+    "title": "权杖七 · 史尔特尔",
+    "file": "output/final/gpt-image-2.6-sunburst/WA07.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA07_ref-b.png",
+    "reused": false,
+    "sha256": "fceedba06e1b350a0c74ee4ac460db569a44d2574fe964c0b1e268e51ad2c41a",
+    "standard_usd_estimate": 0.09745,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA08",
+    "title": "权杖八 · 风笛",
+    "file": "output/final/gpt-image-2.6-sunburst/WA08.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA08_ref-b.png",
+    "reused": false,
+    "sha256": "836fca2181d35340db2d5ecab3b574c002792597ccdcb962751c5226f7ad347a",
+    "standard_usd_estimate": 0.09741,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA09",
+    "title": "权杖九 · 炎客",
+    "file": "output/final/gpt-image-2.6-sunburst/WA09.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA09_ref-b.png",
+    "reused": false,
+    "sha256": "7b3941b9655c02bfb9cc330321fb2b51e8c0f19d2bb2b856e030f388c42092b4",
+    "standard_usd_estimate": 0.09346,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WA10",
+    "title": "权杖十 · 煌",
+    "file": "output/final/gpt-image-2.6-sunburst/WA10.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WA10_ref-b.png",
+    "reused": false,
+    "sha256": "43d1528d39b8e6c9ae2ddfe4e9d85b9b3ba17450b4caafe2305a9e3175ddf1e0",
+    "standard_usd_estimate": 0.2742,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WAP",
+    "title": "权杖侍从 · 红豆",
+    "file": "output/final/gpt-image-2.6-sunburst/WAP.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WAP_ref-a.png",
+    "reused": false,
+    "sha256": "721ee7af429cbb3afb4a8fc3ce734bad0a1e58436a3253b209b4f22d8062b7db",
+    "standard_usd_estimate": 0.18136000000000002,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WAK",
+    "title": "权杖骑士 · 燧石",
+    "file": "output/final/gpt-image-2.6-sunburst/WAK.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WAK_ref-a.png",
+    "reused": false,
+    "sha256": "2207ff56dc0985b463da01d392139c1bded1abb0fd7bf053b70d7fa8b5d2d680",
+    "standard_usd_estimate": 0.09728,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WAQ",
+    "title": "权杖王后 · 焰影苇草",
+    "file": "output/final/gpt-image-2.6-sunburst/WAQ.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WAQ_ref-a.png",
+    "reused": false,
+    "sha256": "55599d7df46f930a45ca847deaeb9246f4241e05d180c4e5ea8e84cab25edfcf",
+    "standard_usd_estimate": 0.09731,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "WAG",
+    "title": "权杖国王 · 赫德雷",
+    "file": "output/final/gpt-image-2.6-sunburst/WAG.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/WAG_ref-b.png",
+    "reused": false,
+    "sha256": "0ce485a387b4f4ffae8a202f43c2907b6ca4f9ca64c7f852b490b6f76f291e03",
+    "standard_usd_estimate": 0.09731,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU01",
+    "title": "圣杯王牌 · 流明",
+    "file": "output/final/gpt-image-2.6-sunburst/CU01.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CU01_ref-a.png",
+    "reused": false,
+    "sha256": "9360460ef2595065b0d7a7d7cee12c14c8504339a7e67dad00f85053044d0364",
+    "standard_usd_estimate": 0.0974,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU02",
+    "title": "圣杯二 · 吽",
+    "file": "output/final/gpt-image-2.6-sunburst/CU02.png",
+    "approved_source": "output/deck-review/iteration-1/CU02.png",
+    "reused": false,
+    "sha256": "793666114eec3ec94fec048c723331c98b67bb4b82840714d939d1252c9efeab",
+    "standard_usd_estimate": 0.10181,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU03",
+    "title": "圣杯三 · 空",
+    "file": "output/final/gpt-image-2.6-sunburst/CU03.png",
+    "approved_source": "output/deck-review/iteration-1/CU03-v2.png",
+    "reused": false,
+    "sha256": "ec359e850c1295f747afe54173f93db069f5d3d5fff22c4f6053cfa7aa634be6",
+    "standard_usd_estimate": 0.11397,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU04",
+    "title": "圣杯四 · 深靛",
+    "file": "output/final/gpt-image-2.6-sunburst/CU04.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CU04_ref-a.png",
+    "reused": false,
+    "sha256": "3d976c73d3778e4f3fd3a9f9841b60535f8ee4cc90e0f5070bb499f24e07a837",
+    "standard_usd_estimate": 0.09346,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU05",
+    "title": "圣杯五 · 早露",
+    "file": "output/final/gpt-image-2.6-sunburst/CU05.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CU05_ref-b.png",
+    "reused": false,
+    "sha256": "fda4468c5be16dd26eb6eadbd6ada1653043e181e25d1e37b0462170cc747956",
+    "standard_usd_estimate": 0.09744,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU06",
+    "title": "圣杯六 · 安洁莉娜",
+    "file": "output/final/gpt-image-2.6-sunburst/CU06.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CU06_ref-b.png",
+    "reused": false,
+    "sha256": "804ba1794ea66de4deaf12bd7fb8a61c00cc36e5d78aadc8501787e04bec43ab",
+    "standard_usd_estimate": 0.09343,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU07",
+    "title": "圣杯七 · 塑心",
+    "file": "output/final/gpt-image-2.6-sunburst/CU07.png",
+    "approved_source": "output/final/gpt-image-2.6-sunburst/CU07.png",
+    "reused": true,
+    "sha256": "8eb220d02c1a44be803b80a3e1ad92b771c849197a67de12fe35da37220d47c3",
+    "standard_usd_estimate": 0.09717,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU08",
+    "title": "圣杯八 · 水月",
+    "file": "output/final/gpt-image-2.6-sunburst/CU08.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CU08_ref-a.png",
+    "reused": false,
+    "sha256": "3d13cde59ae9a42e307e8d7ef2a45c400423b483c837af255e267b1b3f00ced3",
+    "standard_usd_estimate": 0.09741,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU09",
+    "title": "圣杯九 · 澄闪",
+    "file": "output/final/gpt-image-2.6-sunburst/CU09.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CU09_ref-a.png",
+    "reused": false,
+    "sha256": "99fc8b7d6fd880024f65d5d8b05d6b380c996799ebd3e629e5525c1a68c2e802",
+    "standard_usd_estimate": 0.09741,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CU10",
+    "title": "圣杯十 · 百炼嘉维尔",
+    "file": "output/final/gpt-image-2.6-sunburst/CU10.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CU10_ref-a.png",
+    "reused": false,
+    "sha256": "847374cbcb7f69d53e785c4d332e524dbec17a3bbeb47cdfda9dca34cb45c517",
+    "standard_usd_estimate": 0.09742,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CUP",
+    "title": "圣杯侍从 · 絮雨",
+    "file": "output/final/gpt-image-2.6-sunburst/CUP.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CUP_ref-b.png",
+    "reused": false,
+    "sha256": "246e12ef2a6d7487a8b2a12edc79b34361ee819d19a6bccee6f7b92cd24681d0",
+    "standard_usd_estimate": 0.09729,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CUK",
+    "title": "圣杯骑士 · 极境",
+    "file": "output/final/gpt-image-2.6-sunburst/CUK.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CUK_ref-b.png",
+    "reused": false,
+    "sha256": "907950f85d0e889fb00cbf02029b1fa0761c05f9490aa4dd2814f79ccc778699",
+    "standard_usd_estimate": 0.09332,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CUQ",
+    "title": "圣杯王后 · 闪灵",
+    "file": "output/final/gpt-image-2.6-sunburst/CUQ.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CUQ_ref-b.png",
+    "reused": false,
+    "sha256": "0a6d6c0cceeda119b09a89070297442a50cb5abf7b50396b03a7f92ecab8c01e",
+    "standard_usd_estimate": 0.18141000000000002,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "CUG",
+    "title": "圣杯国王 · 凯尔希",
+    "file": "output/final/gpt-image-2.6-sunburst/CUG.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/CUG_ref-b.png",
+    "reused": false,
+    "sha256": "aea93d953e0251a9999ad062eadb2bbda7fd6f73f5423e939456050b0b564247",
+    "standard_usd_estimate": 0.18538,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW01",
+    "title": "宝剑王牌 · 棘刺",
+    "file": "output/final/gpt-image-2.6-sunburst/SW01.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SW01_ref-a.png",
+    "reused": false,
+    "sha256": "bfa469fd5fcb5aa7d84c143c12bd1eb6467887f5e3ae5e08501b17322394e90d",
+    "standard_usd_estimate": 0.09742,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW02",
+    "title": "宝剑二 · 白金",
+    "file": "output/final/gpt-image-2.6-sunburst/SW02.png",
+    "approved_source": "output/deck-review/iteration-1/SW02.png",
+    "reused": false,
+    "sha256": "fffb71fd1376e0337e0bd1671fb5c8da5ee9bc7dde2c563f178bb6f5e5ca0080",
+    "standard_usd_estimate": 0.09355,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW03",
+    "title": "宝剑三 · 德克萨斯",
+    "file": "output/final/gpt-image-2.6-sunburst/SW03.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SW03_ref-b.png",
+    "reused": false,
+    "sha256": "74629bce3ae4803064c83d092e063e130849e79ad70c2eced0ea2ebba5294bf5",
+    "standard_usd_estimate": 0.09746,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW04",
+    "title": "宝剑四 · 赫默",
+    "file": "output/final/gpt-image-2.6-sunburst/SW04.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SW04_ref-b.png",
+    "reused": false,
+    "sha256": "1cefa0418d8c6d9bf29194339d800b71632d363283c6eadd071fe1bce3a31a08",
+    "standard_usd_estimate": 0.09346,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW05",
+    "title": "宝剑五 · 拉普兰德",
+    "file": "output/final/gpt-image-2.6-sunburst/SW05.png",
+    "approved_source": "output/deck-review/iteration-3/SW05.png",
+    "reused": false,
+    "sha256": "7d7f115e19cab58b98ac25ff6a4c3c01aa5cff21b16854b3fcfab07184290345",
+    "standard_usd_estimate": 0.10113,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW06",
+    "title": "宝剑六 · 真理",
+    "file": "output/final/gpt-image-2.6-sunburst/SW06.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SW06_ref-a.png",
+    "reused": false,
+    "sha256": "20a21b1e8f7ca222e8743adac50bd821488ffb2a21d36058b9345ef11dd939a1",
+    "standard_usd_estimate": 0.09346,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW07",
+    "title": "宝剑七 · 伊内丝",
+    "file": "output/final/gpt-image-2.6-sunburst/SW07.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SW07_ref-b.png",
+    "reused": false,
+    "sha256": "e26022f3e5bb8f50d90785ffa605d65be46ee5342e09f6ed91cf02f48aa036fa",
+    "standard_usd_estimate": 0.09742,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW08",
+    "title": "宝剑八 · 迷迭香",
+    "file": "output/final/gpt-image-2.6-sunburst/SW08.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SW08_ref-b.png",
+    "reused": false,
+    "sha256": "109cef05601724029d0f642056cd6784367f6ae5c213950ca41b3be4eae8498c",
+    "standard_usd_estimate": 0.09745,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW09",
+    "title": "宝剑九 · 菲亚梅塔",
+    "file": "output/final/gpt-image-2.6-sunburst/SW09.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SW09_ref-b.png",
+    "reused": false,
+    "sha256": "0e5f26df0ff0ef81fc8696b2df079f2dc9afc3624d163b208a5b7862214a7686",
+    "standard_usd_estimate": 0.09746,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SW10",
+    "title": "宝剑十 · 黑键",
+    "file": "output/final/gpt-image-2.6-sunburst/SW10.png",
+    "approved_source": "output/final/gpt-image-2.6-sunburst/SW10.png",
+    "reused": true,
+    "sha256": "1ae6f781e5143a51d925d16bd60d5ae153afb5c8519c8899010fef9d60efba4e",
+    "standard_usd_estimate": 0.09724,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SWP",
+    "title": "宝剑侍从 · 艾丽妮",
+    "file": "output/final/gpt-image-2.6-sunburst/SWP.png",
+    "approved_source": "output/deck-review/iteration-1/SWP.png",
+    "reused": false,
+    "sha256": "e6476bf96f2b96fed52f3211973b14e86d9e1bd8a58b7557864697e7a2d118eb",
+    "standard_usd_estimate": 0.09734,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SWK",
+    "title": "宝剑骑士 · 锏",
+    "file": "output/final/gpt-image-2.6-sunburst/SWK.png",
+    "approved_source": "output/deck-review/iteration-2/SWK-detail.png",
+    "reused": false,
+    "sha256": "55c21e5d6d8dfb288516fc763a0ecdcdf0187125eae26ffc47e564d40cb2a30f",
+    "standard_usd_estimate": 0.19008,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SWQ",
+    "title": "宝剑王后 · 斥罪",
+    "file": "output/final/gpt-image-2.6-sunburst/SWQ.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SWQ_ref-a.png",
+    "reused": false,
+    "sha256": "9bf32d0646d89a68deea647de50b2141ae83842bfd55ca539355ff9869606a8f",
+    "standard_usd_estimate": 0.18546,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "SWG",
+    "title": "宝剑国王 · 灵知",
+    "file": "output/final/gpt-image-2.6-sunburst/SWG.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/SWG_ref-b.png",
+    "reused": false,
+    "sha256": "abe868181e7d2c80b8b6c707cdbfeebc477e313323eb4dd9313e902d262e6f0f",
+    "standard_usd_estimate": 0.0973,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE01",
+    "title": "星币王牌 · 艾雅法拉",
+    "file": "output/final/gpt-image-2.6-sunburst/PE01.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE01_ref-b.png",
+    "reused": false,
+    "sha256": "15b9acb7eca6aa882df7856a6c2d49b7c3a2aa47507e4e8d1bef58323237863c",
+    "standard_usd_estimate": 0.09348,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE02",
+    "title": "星币二 · 乌有",
+    "file": "output/final/gpt-image-2.6-sunburst/PE02.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE02_ref-b.png",
+    "reused": false,
+    "sha256": "1635494771d44ecfbd4973741e97910b95d3cfaefcd09af5015ab1fe2e606467",
+    "standard_usd_estimate": 0.09745,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE03",
+    "title": "星币三 · 白铁",
+    "file": "output/final/gpt-image-2.6-sunburst/PE03.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE03_ref-a.png",
+    "reused": false,
+    "sha256": "6acc0ec8182278394572e33dee8f6f081cab38d9629668de94d1049d64b3198b",
+    "standard_usd_estimate": 0.09744,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE04",
+    "title": "星币四 · 诗怀雅",
+    "file": "output/final/gpt-image-2.6-sunburst/PE04.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE04_ref-b.png",
+    "reused": false,
+    "sha256": "f46e91c9e2142a7a0cfe532a83b1969d4a8f8f94400e8470b549f1cc31062b02",
+    "standard_usd_estimate": 0.09349,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE05",
+    "title": "星币五 · 苦艾",
+    "file": "output/final/gpt-image-2.6-sunburst/PE05.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE05_ref-b.png",
+    "reused": false,
+    "sha256": "0832a56106ae82839417df1764a1a9c3bdf3ded7c4d6b22582369b773c4bdf50",
+    "standard_usd_estimate": 0.0935,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE06",
+    "title": "星币六 · 涤火杰西卡",
+    "file": "output/final/gpt-image-2.6-sunburst/PE06.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE06_ref-b3.png",
+    "reused": false,
+    "sha256": "8ef2621ce81bafc8ec38ddadc2ab10385ec5695159a7e0fa6e3819ff874c26ed",
+    "standard_usd_estimate": 0.0975,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE07",
+    "title": "星币七 · 调香师",
+    "file": "output/final/gpt-image-2.6-sunburst/PE07.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE07_ref-b.png",
+    "reused": false,
+    "sha256": "7d52c4fcee99acac918eb11f775310d5887adae21ee42eae9376191468f4d430",
+    "standard_usd_estimate": 0.09345,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE08",
+    "title": "星币八 · 森蚺",
+    "file": "output/final/gpt-image-2.6-sunburst/PE08.png",
+    "approved_source": "output/final/gpt-image-2.6-sunburst/PE08.png",
+    "reused": true,
+    "sha256": "7c3ed10cbcb7577f4e95325f36a9ad485e9a8fc38350b4c78a72ac69bcc19164",
+    "standard_usd_estimate": 0.09727,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE09",
+    "title": "星币九 · 鸿雪",
+    "file": "output/final/gpt-image-2.6-sunburst/PE09.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE09_ref-a.png",
+    "reused": false,
+    "sha256": "c7747d08ff1b3bab6e5b3fe23ac2775b3cb16923c4206e1e7155a1cda52fd802",
+    "standard_usd_estimate": 0.09744,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PE10",
+    "title": "星币十 · 锡兰",
+    "file": "output/final/gpt-image-2.6-sunburst/PE10.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PE10_ref-a.png",
+    "reused": false,
+    "sha256": "68e38ceb9f85b675c10c816b7258250c454888503d90c8c1ea28f152bd266791",
+    "standard_usd_estimate": 0.0935,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PEP",
+    "title": "星币侍从 · 至简",
+    "file": "output/final/gpt-image-2.6-sunburst/PEP.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PEP_ref-a.png",
+    "reused": false,
+    "sha256": "1d5a61c11b577af9f1c9f614a723d6520af0c935db89ec7ab2eb5cb998789da3",
+    "standard_usd_estimate": 0.09727,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PEK",
+    "title": "星币骑士 · 拜松",
+    "file": "output/final/gpt-image-2.6-sunburst/PEK.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PEK_ref-b.png",
+    "reused": false,
+    "sha256": "6c8e8bffb5f54f870ea173d0ca37ad6c20204f5c64cf0674b15d7358e0698e8d",
+    "standard_usd_estimate": 0.09335,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PEQ",
+    "title": "星币王后 · 瑕光",
+    "file": "output/final/gpt-image-2.6-sunburst/PEQ.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PEQ_ref-a.png",
+    "reused": false,
+    "sha256": "9b0748fb203c0f7c2587429b67c77e0575bee3919ba83015d5dba51aeb3ef101",
+    "standard_usd_estimate": 0.09734,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  },
+  {
+    "id": "PEG",
+    "title": "星币国王 · 老鲤",
+    "file": "output/final/gpt-image-2.6-sunburst/PEG.png",
+    "approved_source": "output/draft/gpt-image-2.6-flare/PEG_ref-a.png",
+    "reused": false,
+    "sha256": "c668501ccec7c083cc8610615413d45043b17f9b10ff45eb280f27352dcf6663",
+    "standard_usd_estimate": 0.09736,
+    "back_file": "output/card-backs/final/A3-Sunburst.png"
+  }
+]

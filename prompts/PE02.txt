@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD PE02: Two of Pentacles / 星币二. Featured operator: 乌有. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 炎国长袍、纸扇、游侠装束、轻巧眼神
+
+RWS VISUAL / SYMBOLIC ANCHORS: 抛接两枚星币形成∞，背后有颠簸船只
+
+FRESH TERRA REINTERPRETATION AND STORY: 乌有在河港货栈间灵巧抛接两枚古铜钱，∞轨迹由墨线及源石电弧构成；背后两艘货船起伏
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 全身姿态有动势，两钱币必须完整清晰；铜金、黛青、烟白
+
+SUIT PALETTE DIRECTION: earth / aged gold and moss green
+
+IMPORTANT TAROT COUNT: exactly 2 clearly countable distinct coin/pentacle objects represent the suit in the scene; no additional ambiguous duplicates. All 2 must be visible, separated, and individually countable at thumbnail size.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

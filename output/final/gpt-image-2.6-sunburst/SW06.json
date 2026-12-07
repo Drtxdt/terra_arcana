@@ -1,0 +1,27 @@
+{
+  "card_id": "SW06",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/SW06_ref-a.png",
+    "references/characters/SW06.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 6 clearly countable distinct sword-shaped objects represent the suit in the scene; no additional ambiguous duplicates. All 6 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 真理握着书坐在逃离旧城的简易冰河船上，船头六把剑形钢片立成挡风板；对岸是温暖的罗德岛导航灯",
+  "usage": {
+    "input_tokens": 2245,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 213
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4783
+  },
+  "standard_usd_estimate": 0.09346,
+  "sha256": "20a21b1e8f7ca222e8743adac50bd821488ffb2a21d36058b9345ef11dd939a1"
+}

@@ -1,0 +1,27 @@
+{
+  "card_id": "PE08",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output\\draft\\gpt-image-2.6-flare\\PE08_ref-b.png",
+    "references\\characters\\PE08.png"
+  ],
+  "prompt": "Image 1 is the approved tarot illustration to refine at print resolution. Image 2 is the operator identity reference only. Preserve the first image composition, camera, silhouette, gesture, environment, object placement, color and lighting; keep recognizable face and costume of 森蚺. Refine expressive anatomy, hands, fine edges, select copperplate hatching and transparent mineral watercolor washes. Keep faces clean and paper grain subtle at phone size. Exactly seven completed medallions on the wall (three, three, one) plus the eighth visible medallion being finished on the workbench. Retain the workshop lighting and tool gesture. Full-bleed artwork with space for the separate digital frame. No text, numbering, typography, lettering, logos or added frame.",
+  "usage": {
+    "input_tokens": 2709,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 180
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5247
+  },
+  "standard_usd_estimate": 0.09727,
+  "sha256": "7c3ed10cbcb7577f4e95325f36a9ad485e9a8fc38350b4c78a72ac69bcc19164"
+}

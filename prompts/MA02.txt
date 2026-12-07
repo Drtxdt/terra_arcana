@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD MA02: The High Priestess / II 女祭司. Featured operator: 初雪. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 银白长发、兽耳、谢拉格圣女黑白服饰、圣铃和珠饰
+
+RWS VISUAL / SYMBOLIC ANCHORS: 黑白双柱、隐秘卷轴、月牙、帷幕与水
+
+FRESH TERRA REINTERPRETATION AND STORY: 黑白柱变成喀兰圣殿的两座雪岩碑；卷轴刻雪境古文字；圣铃藏在袍袖，帷幕后是一面冰湖
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 正面端坐，透过冰柱的冷月形成对称光轴；冰白、石青、深墨，恬静而不可接近
+
+SUIT PALETTE DIRECTION: the palette in the individual specification
+
+Follow any explicit count in the individual scene specification.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

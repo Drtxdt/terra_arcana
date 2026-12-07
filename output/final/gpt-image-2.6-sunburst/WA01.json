@@ -1,0 +1,27 @@
+{
+  "card_id": "WA01",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WA01_ref-b.png",
+    "references/characters/WA01.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 1 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 1 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 一只戴着实验手套的小手从源石灰烬中握住有活芽的炽热管杖，伊芙利特在后景好奇地注视；火苗不是成片轰炸",
+  "usage": {
+    "input_tokens": 2255,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 223
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4793
+  },
+  "standard_usd_estimate": 0.09351,
+  "sha256": "825903fb91d74bc6721ec4fbecb090eff1395a30f9271295c72976811ad898a9"
+}

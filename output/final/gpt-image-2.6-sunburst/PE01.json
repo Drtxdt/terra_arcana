@@ -1,0 +1,27 @@
+{
+  "card_id": "PE01",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PE01_ref-b.png",
+    "references/characters/PE01.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 1 clearly countable distinct coin/pentacle objects represent the suit in the scene; no additional ambiguous duplicates. All 1 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 地质采样手套托起一枚有五角矿脉切面的金属化石；艾雅法拉透过地质观测门凝望远处火山，脚边是幼芽",
+  "usage": {
+    "input_tokens": 2249,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 217
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4787
+  },
+  "standard_usd_estimate": 0.09348,
+  "sha256": "15b9acb7eca6aa882df7856a6c2d49b7c3a2aa47507e4e8d1bef58323237863c"
+}

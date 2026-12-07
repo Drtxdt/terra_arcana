@@ -1,0 +1,29 @@
+{
+  "card_id": "CU03",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/deck-review/iteration-1/CU03-v2.png",
+    "references/characters/CU03.png",
+    "references/characters/SW03.png",
+    "references/characters/MA00.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 3 clearly countable distinct vessels/cups represent the suit in the scene; no additional ambiguous duplicates. All 3 must be visible, separated, and individually countable at thumbnail size. Keep Sora, Texas and Exusiai with their distinct faces and exactly one cup each. Maintain the specific Terra scene: 舞台谢幕后空与两位模糊的伙伴高举三只杯，舞台散落糖果和花瓣；仪式感小而真实",
+  "usage": {
+    "input_tokens": 4819,
+    "input_tokens_details": {
+      "image_tokens": 4577,
+      "text_tokens": 242
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 7357
+  },
+  "standard_usd_estimate": 0.11397,
+  "sha256": "ec359e850c1295f747afe54173f93db069f5d3d5fff22c4f6053cfa7aa634be6"
+}

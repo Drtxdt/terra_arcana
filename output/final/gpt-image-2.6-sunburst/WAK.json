@@ -1,0 +1,27 @@
+{
+  "card_id": "WAK",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WAK_ref-a.png",
+    "references/characters/WAK.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 野性战士跃过草原断木，拳刃拉出的火焰轨迹组成疾驰坐骑外轮廓；她的行动替代战马",
+  "usage": {
+    "input_tokens": 2711,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 182
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5249
+  },
+  "standard_usd_estimate": 0.09728,
+  "sha256": "2207ff56dc0985b463da01d392139c1bded1abb0fd7bf053b70d7fa8b5d2d680"
+}

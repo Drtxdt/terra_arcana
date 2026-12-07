@@ -1,0 +1,27 @@
+{
+  "card_id": "WA07",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WA07_ref-b.png",
+    "references/characters/WA07.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 7 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 7 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 燃烧的遗迹台阶上，史尔特尔将一把剑化作第七根灼热杖，下方六根残破旌旗枪向上逼近",
+  "usage": {
+    "input_tokens": 2744,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 215
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5282
+  },
+  "standard_usd_estimate": 0.09745,
+  "sha256": "fceedba06e1b350a0c74ee4ac460db569a44d2574fe964c0b1e268e51ad2c41a"
+}

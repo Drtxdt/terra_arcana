@@ -1,0 +1,27 @@
+{
+  "card_id": "MA09",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/MA09_ref-b.png",
+    "references/characters/MA09.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Follow any explicit count in the individual scene specification.  Maintain the specific Terra scene: 山峰为画卷中墨色孤峰，提灯是一盏被墨线框住的小星灯，画笔作手杖；山下的人间世界只能看见淡淡烟火",
+  "usage": {
+    "input_tokens": 2708,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 179
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5246
+  },
+  "standard_usd_estimate": 0.09727,
+  "sha256": "33762cb7d8bd437d651e907bf2d6a23b7987481b7e19ea088b4fa2ae9db63e03"
+}

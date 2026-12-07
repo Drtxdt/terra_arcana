@@ -1,0 +1,27 @@
+{
+  "card_id": "PEQ",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PEQ_ref-a.png",
+    "references/characters/PEQ.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 修复后的卡西米尔工坊花园，玛莉娅坐在用旧机械和花枝组成的椅子上，怀抱圆形维修铭牌，脚边是一只小兽形机械玩具",
+  "usage": {
+    "input_tokens": 2722,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 193
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5260
+  },
+  "standard_usd_estimate": 0.09734,
+  "sha256": "9b0748fb203c0f7c2587429b67c77e0575bee3919ba83015d5dba51aeb3ef101"
+}

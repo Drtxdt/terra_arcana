@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD PEQ: Queen of Pentacles / 星币王后. Featured operator: 瑕光. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 金发、骑士铠甲、机械修理工具、柔和神情
+
+RWS VISUAL / SYMBOLIC ANCHORS: 藤蔓王座、怀中大星币、兔子与花园
+
+FRESH TERRA REINTERPRETATION AND STORY: 修复后的卡西米尔工坊花园，玛莉娅坐在用旧机械和花枝组成的椅子上，怀抱圆形维修铭牌，脚边是一只小兽形机械玩具
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 将盔甲与花卉自然融合，币中心清楚；蜂蜜金、苔绿、象牙白
+
+SUIT PALETTE DIRECTION: earth / aged gold and moss green
+
+Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

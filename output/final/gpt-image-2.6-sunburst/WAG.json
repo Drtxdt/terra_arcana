@@ -1,0 +1,27 @@
+{
+  "card_id": "WAG",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WAG_ref-b.png",
+    "references/characters/WAG.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 卡兹戴尔废城中一张粗糙指挥椅；他将大剑竖作权杖，椅背刻有火蜥蜴状的旧旗纹",
+  "usage": {
+    "input_tokens": 2717,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 188
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5255
+  },
+  "standard_usd_estimate": 0.09731,
+  "sha256": "0ce485a387b4f4ffae8a202f43c2907b6ca4f9ca64c7f852b490b6f76f291e03"
+}

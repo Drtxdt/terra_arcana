@@ -1,0 +1,63 @@
+{
+  "card_id": "WA10",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WA10_ref-b.png",
+    "references/characters/WA10.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 10 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 10 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 煌扛着十根受损的救援支撑梁攀过废墟，每根梁都绑有红布，远处是安全撤离点",
+  "usage": {
+    "input_tokens": 2739,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 210
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5277
+  },
+  "standard_usd_estimate": 0.2742,
+  "sha256": "43d1528d39b8e6c9ae2ddfe4e9d85b9b3ba17450b4caafe2305a9e3175ddf1e0",
+  "finishing_edit": {
+    "input_sha256": "0c52a8ab1735b6df3c089b2318c37e9122045caf423f3c88142ff07d8792e757",
+    "prompt": "Precisely correct the number of rescue beams being carried by Blaze without changing her or the composition. Show exactly TEN individual dark steel beams tied with red cloth. Make the TEN exposed ends against clean sky individually readable, in two slightly offset groups of FIVE. Retain the original fan silhouette and direction over her shoulder. No extras or merged ends. Keep the code of the card readable at phone size. Precision retouch: preserve everything else in the painting including all hands, props, character, etching and lighting. No lettering or other emblems.",
+    "usage": {
+      "input_tokens": 1575,
+      "input_tokens_details": {
+        "image_tokens": 1450,
+        "text_tokens": 125
+      },
+      "output_tokens": 2538,
+      "output_tokens_details": {
+        "image_tokens": 2538,
+        "text_tokens": 0
+      },
+      "total_tokens": 4113
+    },
+    "estimate": 0.08836
+  },
+  "count_edit": {
+    "input_sha256": "6cc6e4501fa9270d0f4a71f144f92f12c68cf97e01aec3d3e31be212358cec7f",
+    "prompt": "Precisely erase the TWO outermost short steel bars on the extreme RIGHT side of the fan and the red strips attached to them. Fill their former silhouettes with the pale sky and rubble. There are currently twelve separate visible metal tips. Retain the left six and just the first four of the right-hand subgroup, ten total. Do not reposition or add any of the other bars. Keep Blaze, her load, every other detail and the camera fixed. Precision retouch: preserve everything else in the painting including all hands, props, character, etching and lighting. No lettering or other emblems.",
+    "usage": {
+      "input_tokens": 1586,
+      "input_tokens_details": {
+        "image_tokens": 1450,
+        "text_tokens": 136
+      },
+      "output_tokens": 2538,
+      "output_tokens_details": {
+        "image_tokens": 2538,
+        "text_tokens": 0
+      },
+      "total_tokens": 4124
+    },
+    "estimate": 0.08842
+  }
+}

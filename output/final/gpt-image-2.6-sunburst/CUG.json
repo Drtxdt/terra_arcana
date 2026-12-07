@@ -1,0 +1,45 @@
+{
+  "card_id": "CUG",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/CUG_ref-b.png",
+    "references/characters/CUG.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 凯尔希坐在移动医疗舰的舷窗前，舷外惊涛，桌上玻璃杯水面水平；Mon3tr仅做侧墙上的淡影",
+  "usage": {
+    "input_tokens": 2712,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 183
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5250
+  },
+  "standard_usd_estimate": 0.18538,
+  "sha256": "aea93d953e0251a9999ad062eadb2bbda7fd6f73f5423e939456050b0b564247",
+  "finishing_edit": {
+    "input_sha256": "fbb63d914fdcca967b9ff9da438389ea17fe5a62b5e44fcee3242c54690a390d",
+    "prompt": "Erase the small club-shaped playing-card pip in the upper RIGHT sky. Restore natural ocean sky and cloud at that spot. Precision retouch: preserve everything else in the painting including all hands, props, character, etching and lighting. No lettering or other emblems.",
+    "usage": {
+      "input_tokens": 1520,
+      "input_tokens_details": {
+        "image_tokens": 1450,
+        "text_tokens": 70
+      },
+      "output_tokens": 2538,
+      "output_tokens_details": {
+        "image_tokens": 2538,
+        "text_tokens": 0
+      },
+      "total_tokens": 4058
+    },
+    "estimate": 0.08809
+  }
+}

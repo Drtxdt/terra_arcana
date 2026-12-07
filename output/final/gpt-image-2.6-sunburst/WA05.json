@@ -1,0 +1,27 @@
+{
+  "card_id": "WA05",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WA05_ref-b.png",
+    "references/characters/WA05.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 5 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 5 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 训练场里野鬃与四道模糊队友轮廓各举一杆训练长矛，相互交错；不得出现致命伤",
+  "usage": {
+    "input_tokens": 2737,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 208
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5275
+  },
+  "standard_usd_estimate": 0.09741,
+  "sha256": "4fba3bff4fcaabc2a7e296a88301798e2fd627b6441b50d688d33bf4b599d3aa"
+}

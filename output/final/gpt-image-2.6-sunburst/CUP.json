@@ -1,0 +1,27 @@
+{
+  "card_id": "CUP",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/CUP_ref-b.png",
+    "references/characters/CUP.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 雨中旅行医师把一只盛雨水的小杯举到眼前，一尾由水滴构成的小鱼探头；车站海报暗示未知来信",
+  "usage": {
+    "input_tokens": 2712,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 183
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5250
+  },
+  "standard_usd_estimate": 0.09729,
+  "sha256": "246e12ef2a6d7487a8b2a12edc79b34361ee819d19a6bccee6f7b92cd24681d0"
+}

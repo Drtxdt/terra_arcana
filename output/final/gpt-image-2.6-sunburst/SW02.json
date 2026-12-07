@@ -1,0 +1,27 @@
+{
+  "card_id": "SW02",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/deck-review/iteration-1/SW02.png",
+    "references/characters/SW02.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 2 clearly countable distinct sword-shaped objects represent the suit in the scene; no additional ambiguous duplicates. All 2 must be visible, separated, and individually countable at thumbnail size. Retain the crossed silver bow-blades, recurved edges and strings. Maintain the specific Terra scene: 白金坐在无胄盟训练场的月光中，蒙眼带改为黑色身份束带；两支发光剑形弓箭交叉胸前，身后是分岔的道路",
+  "usage": {
+    "input_tokens": 2263,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 231
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4801
+  },
+  "standard_usd_estimate": 0.09355,
+  "sha256": "fffb71fd1376e0337e0bd1671fb5c8da5ee9bc7dde2c563f178bb6f5e5ca0080"
+}

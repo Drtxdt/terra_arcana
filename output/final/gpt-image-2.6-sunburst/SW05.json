@@ -1,0 +1,28 @@
+{
+  "card_id": "SW05",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/deck-review/iteration-3/SW05.png",
+    "references/characters/SW05.png",
+    "output/deck-review/iteration-2/references/SW05-detail.jpg"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 5 clearly countable distinct sword-shaped objects represent the suit in the scene; no additional ambiguous duplicates. All 5 must be visible, separated, and individually countable at thumbnail size. Absolutely lock both straight swords and their open semicircular protractor guards, one in each hand; exactly three separate swords on wet ground. Do not fuse any guard, finger or blade. Maintain the specific Terra scene: 叙拉古街巷打斗结束，拉普兰德肩上带三柄缴获的剑，湿地上留两柄；远处两人离开，笑容中带孤独",
+  "usage": {
+    "input_tokens": 3221,
+    "input_tokens_details": {
+      "image_tokens": 2960,
+      "text_tokens": 261
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5759
+  },
+  "standard_usd_estimate": 0.10113,
+  "sha256": "7d7f115e19cab58b98ac25ff6a4c3c01aa5cff21b16854b3fcfab07184290345"
+}

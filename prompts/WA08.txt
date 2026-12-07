@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD WA08: Eight of Wands / 权杖八. Featured operator: 风笛. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 红发、维多利亚军装、长枪、开朗果敢
+
+RWS VISUAL / SYMBOLIC ANCHORS: 八根权杖齐飞过晴空，迅疾到达
+
+FRESH TERRA REINTERPRETATION AND STORY: 八支高速投射的讯号长枪从天际平行划过，风笛站在下方冲锋，光尾像战场通信流
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 天空占七成，八道飞行轨迹独立清楚；草绿、亮橙、蓝灰
+
+SUIT PALETTE DIRECTION: fire / russet red and brass
+
+IMPORTANT TAROT COUNT: exactly 8 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 8 must be visible, separated, and individually countable at thumbnail size.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

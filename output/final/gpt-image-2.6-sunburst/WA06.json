@@ -1,0 +1,27 @@
+{
+  "card_id": "WA06",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output\\draft\\gpt-image-2.6-flare\\WA06_ref-d.png",
+    "references\\characters\\WA06.png"
+  ],
+  "prompt": "Image 1 is the approved tarot illustration to refine at print resolution. Image 2 is the operator identity reference only. Preserve the first image composition, camera, silhouette, gesture, environment, object placement, color and lighting; keep recognizable face and costume of 耀骑士临光. Refine expressive anatomy, hands, fine edges, select copperplate hatching and transparent mineral watercolor washes. Keep faces clean and paper grain subtle at phone size. Exactly six flagpoles in their approved locations: one light laurel banner in her hand, five spaced red banners to the right. Preserve the full unobstructed negative space between them and the mechanical horse profile. Full-bleed artwork with space for the separate digital frame. No text, numbering, typography, lettering, logos or added frame.",
+  "usage": {
+    "input_tokens": 2715,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 186
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5253
+  },
+  "standard_usd_estimate": 0.0973,
+  "sha256": "4dd1d1f566820704a35f344423b89e063bbe2c9fb026f8eb863470fdfa2375d4"
+}

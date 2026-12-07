@@ -1,0 +1,27 @@
+{
+  "card_id": "SW03",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/SW03_ref-b.png",
+    "references/characters/SW03.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 3 clearly countable distinct sword-shaped objects represent the suit in the scene; no additional ambiguous duplicates. All 3 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 雨中叙拉古屋顶悬一颗由家族纹章拼成的破碎玻璃心，三柄短剑刺穿；德克萨斯站在画面下沿背身远去",
+  "usage": {
+    "input_tokens": 2746,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 217
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5284
+  },
+  "standard_usd_estimate": 0.09746,
+  "sha256": "74629bce3ae4803064c83d092e063e130849e79ad70c2eced0ea2ebba5294bf5"
+}

@@ -1,0 +1,27 @@
+{
+  "card_id": "MA08",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/MA08_ref-b.png",
+    "references/characters/MA08.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Follow any explicit count in the individual scene specification.  Maintain the specific Terra scene: 让山与自己的猛虎形态投影面对面，他轻按猛虎额头而不挥拳；花环变成从废墙裂缝生长的白花",
+  "usage": {
+    "input_tokens": 2207,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 175
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4745
+  },
+  "standard_usd_estimate": 0.09327,
+  "sha256": "9612f3614daee8f447b535b3dfbbbd8f48692dd5d42b766e86824532ab9b83e3"
+}

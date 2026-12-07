@@ -1,0 +1,27 @@
+{
+  "card_id": "CU07",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output\\draft\\gpt-image-2.6-flare\\CU07_ref-b.png",
+    "references\\characters\\CU07.png"
+  ],
+  "prompt": "Image 1 is the approved tarot illustration to refine at print resolution. Image 2 is the operator identity reference only. Preserve the first image composition, camera, silhouette, gesture, environment, object placement, color and lighting; keep recognizable face and costume of 塑心. Refine expressive anatomy, hands, fine edges, select copperplate hatching and transparent mineral watercolor washes. Keep faces clean and paper grain subtle at phone size. Exactly seven individually silhouetted cups, each in its original position around the arc above the cellist. Full-bleed artwork with space for the separate digital frame. No text, numbering, typography, lettering, logos or added frame.",
+  "usage": {
+    "input_tokens": 2689,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 160
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5227
+  },
+  "standard_usd_estimate": 0.09717,
+  "sha256": "8eb220d02c1a44be803b80a3e1ad92b771c849197a67de12fe35da37220d47c3"
+}

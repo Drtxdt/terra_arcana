@@ -1,0 +1,27 @@
+{
+  "card_id": "PEP",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PEP_ref-a.png",
+    "references/characters/PEP.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 至简站在测绘中的杜林工地，双手托一枚悬浮的建筑模块圆盘，脚边模型逐层展开为未来的建筑",
+  "usage": {
+    "input_tokens": 2709,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 180
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5247
+  },
+  "standard_usd_estimate": 0.09727,
+  "sha256": "1d5a61c11b577af9f1c9f614a723d6520af0c935db89ec7ab2eb5cb998789da3"
+}

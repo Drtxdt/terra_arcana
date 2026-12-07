@@ -1,0 +1,27 @@
+# Local API credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Local development files
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.pytest_cache/
+Thumbs.db
+.DS_Store
+
+# The deployed website has its own Git repository.
+/sites/terra-six/
+
+# Keep the source manifest, leave downloaded character artwork local.
+/references/characters/
+
+# Keep approved artwork and its metadata. Omit drafts, builds and release archives.
+/output/*
+!/output/final/
+!/output/card-backs/
+/output/card-backs/*
+!/output/card-backs/final/

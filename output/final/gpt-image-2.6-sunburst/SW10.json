@@ -1,0 +1,27 @@
+{
+  "card_id": "SW10",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output\\draft\\gpt-image-2.6-flare\\SW10_ref-d-final.png",
+    "references\\characters\\SW10.png"
+  ],
+  "prompt": "Image 1 is the approved tarot illustration to refine at print resolution. Image 2 is the operator identity reference only. Preserve the first image composition, camera, silhouette, gesture, environment, object placement, color and lighting; keep recognizable face and costume of 黑键. Refine expressive anatomy, hands, fine edges, select copperplate hatching and transparent mineral watercolor washes. Keep faces clean and paper grain subtle at phone size. Exactly ten identical sword-shaped music stands: upper row of five, lower row of five. Preserve every position and clear gap; musician kneels below them on the left. Full-bleed artwork with space for the separate digital frame. No text, numbering, typography, lettering, logos or added frame.",
+  "usage": {
+    "input_tokens": 2702,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 173
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5240
+  },
+  "standard_usd_estimate": 0.09724,
+  "sha256": "1ae6f781e5143a51d925d16bd60d5ae153afb5c8519c8899010fef9d60efba4e"
+}

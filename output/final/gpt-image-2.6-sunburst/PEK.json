@@ -1,0 +1,27 @@
+{
+  "card_id": "PEK",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PEK_ref-b.png",
+    "references/characters/PEK.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 拜松乘慢速载货机械驮兽沿龙门郊外物流通道前进，双手稳托封蜡的商贸币，地面有整齐行车轮辙",
+  "usage": {
+    "input_tokens": 2222,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 190
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4760
+  },
+  "standard_usd_estimate": 0.09335,
+  "sha256": "6c8e8bffb5f54f870ea173d0ca37ad6c20204f5c64cf0674b15d7358e0698e8d"
+}

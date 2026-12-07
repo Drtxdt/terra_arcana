@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD SW06: Six of Swords / 宝剑六. Featured operator: 真理. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 金棕发、乌萨斯学生装、书本、眼镜
+
+RWS VISUAL / SYMBOLIC ANCHORS: 一船载人渡水、六剑插在船首、前方平静
+
+FRESH TERRA REINTERPRETATION AND STORY: 真理握着书坐在逃离旧城的简易冰河船上，船头六把剑形钢片立成挡风板；对岸是温暖的罗德岛导航灯
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 远景大留白，六剑清晰在船头；冷蓝、银灰、远岸暖金
+
+SUIT PALETTE DIRECTION: air / cold silver and storm blue
+
+IMPORTANT TAROT COUNT: exactly 6 clearly countable distinct sword-shaped objects represent the suit in the scene; no additional ambiguous duplicates. All 6 must be visible, separated, and individually countable at thumbnail size.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

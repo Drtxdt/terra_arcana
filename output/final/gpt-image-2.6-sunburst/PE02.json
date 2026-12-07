@@ -1,0 +1,27 @@
+{
+  "card_id": "PE02",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PE02_ref-b.png",
+    "references/characters/PE02.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 2 clearly countable distinct coin/pentacle objects represent the suit in the scene; no additional ambiguous duplicates. All 2 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 乌有在河港货栈间灵巧抛接两枚古铜钱，∞轨迹由墨线及源石电弧构成；背后两艘货船起伏",
+  "usage": {
+    "input_tokens": 2744,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 215
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5282
+  },
+  "standard_usd_estimate": 0.09745,
+  "sha256": "1635494771d44ecfbd4973741e97910b95d3cfaefcd09af5015ab1fe2e606467"
+}

@@ -1,0 +1,45 @@
+{
+  "card_id": "CUQ",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/CUQ_ref-b.png",
+    "references/characters/CUQ.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 剑收在背后，双手护住由白瓷与金属组成的封口医疗杯；王座由修道院残片与细潮纹组成",
+  "usage": {
+    "input_tokens": 2214,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 182
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4752
+  },
+  "standard_usd_estimate": 0.18141000000000002,
+  "sha256": "0a6d6c0cceeda119b09a89070297442a50cb5abf7b50396b03a7f92ecab8c01e",
+  "finishing_edit": {
+    "input_sha256": "e7257fde7608b3440190c6067aeed43a2fb63b7450087bc60f948bba98fb1d88",
+    "prompt": "Erase the small spade-shaped playing-card pip near the upper LEFT corner only. Reconstruct the natural sky and cloud behind it. Precision retouch: preserve everything else in the painting including all hands, props, character, etching and lighting. No lettering or other emblems.",
+    "usage": {
+      "input_tokens": 1522,
+      "input_tokens_details": {
+        "image_tokens": 1450,
+        "text_tokens": 72
+      },
+      "output_tokens": 2538,
+      "output_tokens_details": {
+        "image_tokens": 2538,
+        "text_tokens": 0
+      },
+      "total_tokens": 4060
+    },
+    "estimate": 0.0881
+  }
+}

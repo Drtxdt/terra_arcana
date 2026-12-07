@@ -1,0 +1,27 @@
+{
+  "card_id": "PE04",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PE04_ref-b.png",
+    "references/characters/PE04.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 4 clearly countable distinct coin/pentacle objects represent the suit in the scene; no additional ambiguous duplicates. All 4 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 诗怀雅坐在龙门旧金融街石凳上，四枚金属龙门币位置严格对应头、怀、左右足；神情是对资源的戒备而非嘲弄富人",
+  "usage": {
+    "input_tokens": 2251,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 219
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4789
+  },
+  "standard_usd_estimate": 0.09349,
+  "sha256": "f46e91c9e2142a7a0cfe532a83b1969d4a8f8f94400e8470b549f1cc31062b02"
+}

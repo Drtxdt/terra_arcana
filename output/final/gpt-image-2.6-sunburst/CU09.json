@@ -1,0 +1,27 @@
+{
+  "card_id": "CU09",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/CU09_ref-a.png",
+    "references/characters/CU09.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 9 clearly countable distinct vessels/cups represent the suit in the scene; no additional ambiguous duplicates. All 9 must be visible, separated, and individually countable at thumbnail size.  Maintain the specific Terra scene: 小理发店关门后，她坐在自己的柜台前喝茶，背后九只茶杯在架子上排成半圆，每只与生活小成就相关",
+  "usage": {
+    "input_tokens": 2737,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 208
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5275
+  },
+  "standard_usd_estimate": 0.09741,
+  "sha256": "99fc8b7d6fd880024f65d5d8b05d6b380c996799ebd3e629e5525c1a68c2e802"
+}

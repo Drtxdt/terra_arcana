@@ -1,0 +1,27 @@
+{
+  "card_id": "SWP",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/deck-review/iteration-1/SWP.png",
+    "references/characters/SWP.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects. Keep the slender Iberian fencing sword and separate lantern. Maintain the specific Terra scene: 艾丽妮在海崖举剑抵风，另一手提灯照向远处的未知海雾，脚边有一页未写完的审判记录",
+  "usage": {
+    "input_tokens": 2722,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 193
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5260
+  },
+  "standard_usd_estimate": 0.09734,
+  "sha256": "e6476bf96f2b96fed52f3211973b14e86d9e1bd8a58b7557864697e7a2d118eb"
+}

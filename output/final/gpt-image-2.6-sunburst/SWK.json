@@ -1,0 +1,46 @@
+{
+  "card_id": "SWK",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/deck-review/iteration-2/SWK-detail.png",
+    "references/characters/SWK.png",
+    "output/deck-review/iteration-2/references/SWK-detail.jpg"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects. Lock the approved slim faceted swordbreakers, short grips, two hands and separate complete outlines. Maintain the specific Terra scene: 锏在卡西米尔风暴赛场里疾冲，双锏交叉的光轨变成一柄巨大剑形气流；抽象装甲马影只作为速度残像",
+  "usage": {
+    "input_tokens": 3286,
+    "input_tokens_details": {
+      "image_tokens": 3069,
+      "text_tokens": 217
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5824
+  },
+  "standard_usd_estimate": 0.19008,
+  "sha256": "55c21e5d6d8dfb288516fc763a0ecdcdf0187125eae26ffc47e564d40cb2a30f",
+  "finishing_edit": {
+    "input_sha256": "426f0cca906043af50ff78faa17d95ad537a210e2db3b3f3bc7db29b5d217b3d",
+    "prompt": "Remove the little gold spade glyph floating above the knight in the middle of the upper sky. Also dial the large added white-gold energy swirls back to subdued short wind strokes, so the two original narrow faceted jian (one per hand) stay visible and physically unambiguous; preserve their existing positions and proportions. Precision retouch: preserve everything else in the painting including all hands, props, character, etching and lighting. No lettering or other emblems.",
+    "usage": {
+      "input_tokens": 1562,
+      "input_tokens_details": {
+        "image_tokens": 1450,
+        "text_tokens": 112
+      },
+      "output_tokens": 2538,
+      "output_tokens_details": {
+        "image_tokens": 2538,
+        "text_tokens": 0
+      },
+      "total_tokens": 4100
+    },
+    "estimate": 0.0883
+  }
+}

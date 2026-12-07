@@ -1,0 +1,21 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "xhigh",
+  "complexity": "high",
+  "prompt": "Final production retouch of the supplied APPROVED A3 fused astrolabe BACK. Treat the layout as locked. Keep the ancient survey instrument, opposed diamond migration rails and contour strata, EXACTLY eight suit sockets and their positions and recognizable symbols, ore facet geometry, slim brass double rings, inset border, full bleed, indigo/aged brass/oxidized teal inks. Tighten fine etching very subtly. Make just two or three existing main facet edges of the center ore slightly lighter, like finely cut muted grey-green mineral catching soft ambient light. Use an antipodal pair of short accent edges; stop within the stone. At phone size the mineral reads a little more clearly, remains dark and solid. No halo, glow, glitter, new facets, directional light, added ornament, writing or numbers. Precisely center the instrument on the geometric center of this exact canvas. Maintain flat artwork and half-turn rotational symmetry including texture. No resizing of the dial or framing. Reproduce all surrounding areas with the approved visual hierarchy.",
+  "input": "output/card-backs/astrolabe-drafts/A3.png",
+  "usage": {
+    "input_tokens": 1672,
+    "input_tokens_details": {
+      "image_tokens": 1450,
+      "text_tokens": 222
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4210
+  },
+  "standard_usd_estimate": 0.08885
+}

@@ -1,0 +1,45 @@
+{
+  "card_id": "SWQ",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/SWQ_ref-a.png",
+    "references/characters/SWQ.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 她坐在叙拉古旧法院破碎石座，右手直剑，左手摊开法典邀请申辩；王座雕刻破裂的家族誓约",
+  "usage": {
+    "input_tokens": 2717,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 188
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5255
+  },
+  "standard_usd_estimate": 0.18546,
+  "sha256": "9bf32d0646d89a68deea647de50b2141ae83842bfd55ca539355ff9869606a8f",
+  "finishing_edit": {
+    "input_sha256": "d0d4d951fe7e07dc0f2f3d9c27d45665c8af59a9c0f9914a7da518a8bbefaba0",
+    "prompt": "Erase the club-shaped playing-card pip on the book held in her left hand (right side of picture). Retain a plain leather law book with a discreet rectangular blind-tooled frame. Precision retouch: preserve everything else in the painting including all hands, props, character, etching and lighting. No lettering or other emblems.",
+    "usage": {
+      "input_tokens": 1533,
+      "input_tokens_details": {
+        "image_tokens": 1450,
+        "text_tokens": 83
+      },
+      "output_tokens": 2538,
+      "output_tokens_details": {
+        "image_tokens": 2538,
+        "text_tokens": 0
+      },
+      "total_tokens": 4071
+    },
+    "estimate": 0.08815
+  }
+}

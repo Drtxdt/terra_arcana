@@ -1,0 +1,27 @@
+{
+  "card_id": "MA15",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/MA15_ref-b.png",
+    "references/characters/MA15.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Follow any explicit count in the individual scene specification.  Maintain the specific Terra scene: 把恶魔换成悬在剧院顶端的巨大空面具；傀影与自身的影子各被丝线牵引，丝线看似锁链却可挣脱；黑猫旁观",
+  "usage": {
+    "input_tokens": 2714,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 185
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5252
+  },
+  "standard_usd_estimate": 0.0973,
+  "sha256": "2a8e8ee8da0ca3dae6d989af5bc17609d0005b3ef084d614ac13bee494c71271"
+}

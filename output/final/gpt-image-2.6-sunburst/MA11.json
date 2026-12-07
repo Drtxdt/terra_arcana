@@ -1,0 +1,27 @@
+{
+  "card_id": "MA11",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/MA11_ref-a.png",
+    "references/characters/MA11.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Follow any explicit count in the individual scene specification.  Maintain the specific Terra scene: 天平两盘分别放法律卷宗和市民求助信，刀刃直指天空；两侧柱子由龙门法庭与街区标识组成",
+  "usage": {
+    "input_tokens": 2205,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 173
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4743
+  },
+  "standard_usd_estimate": 0.09326,
+  "sha256": "e6597da4a1a53dbddf0c8b70cd33eebc92766a3cef189078bf3dad49ed753d4e"
+}

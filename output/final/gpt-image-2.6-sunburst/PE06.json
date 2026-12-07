@@ -1,0 +1,27 @@
+{
+  "card_id": "PE06",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/PE06_ref-b3.png",
+    "references/characters/PE06.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. IMPORTANT TAROT COUNT: exactly 6 clearly countable distinct coin/pentacle objects represent the suit in the scene; no additional ambiguous duplicates. All 6 must be visible, separated, and individually countable at thumbnail size. Preserve exactly six gold allocation plaques and their spacing. Maintain the specific Terra scene: 拓荒地救济点，杰西卡亲手分发医疗和粮食筹码；天平两盘承不同需求，六枚星币是挂在台面上方的资源配额牌",
+  "usage": {
+    "input_tokens": 2755,
+    "input_tokens_details": {
+      "image_tokens": 2529,
+      "text_tokens": 226
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 5293
+  },
+  "standard_usd_estimate": 0.0975,
+  "sha256": "8ef2621ce81bafc8ec38ddadc2ab10385ec5695159a7e0fa6e3819ff874c26ed"
+}

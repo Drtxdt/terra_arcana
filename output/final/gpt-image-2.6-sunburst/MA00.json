@@ -1,0 +1,27 @@
+{
+  "card_id": "MA00",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/MA00_ref-b.png",
+    "references/characters/MA00.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Follow any explicit count in the individual scene specification.  Maintain the specific Terra scene: 货运高架的尽头就是未知荒原；白犬改为跳跃的白色配送无人机；枪械用布套收好，寓意自信而非战斗",
+  "usage": {
+    "input_tokens": 2209,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 177
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4747
+  },
+  "standard_usd_estimate": 0.09328,
+  "sha256": "726d206f474176520584eb4b1eae5861fa9192d1ef7deb79e2a31516cf718a73"
+}

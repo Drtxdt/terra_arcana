@@ -1,0 +1,27 @@
+Create an ORIGINAL high-quality vertical tarot illustration set in the fictional world of Terra.
+Art direction: fine copperplate etching lines + restrained mineral watercolor + highly legible modern Japanese fantasy character anatomy. Weathered paper pigments and sophisticated cinematic staging. Not photorealistic, not 3D, not a generic anime splash illustration.
+The art is a meaningful illustration with foreground, middle ground, and background; the environments and objects narrate the symbolic meaning. Different cards should have varied camera placements. No decorative clutter, no random magical crystals, no unnecessary bloom.
+
+REFERENCE CONTROL:
+When the first source image is supplied, it is the CHARACTER IDENTITY reference. Preserve recognizable face, ears/horns/tail, hairstyle and palette, clothing silhouette, and signature equipment. The source illustration is ONLY an identity reference: DO NOT copy its pose, background, exact illustration layout, or existing special effects.
+When the second source image is supplied, it is a CHARACTER-FREE printing/material reference; inherit only texture and finishing, never add any subject from it.
+A classic Rider–Waite–Smith tarot structure is encoded in the design specification, but this must be a new composition built from Terra's places, technology, and human drama, NOT an existing tarot picture with a swapped face.
+
+OUTPUT:
+Single finished scene. Leave an uncluttered 5% inner safety margin on the left/right, 7% on the top, and 13% at the bottom for later programmatic card text and framing. No written text, numbers, labels, logos, UI, watermarks, borders, or typography inside the generated image. No multiple card panels. Full-body characters when the composition calls for them; anatomically correct hands and accessories.
+
+CARD WA06: Six of Wands / 权杖六. Featured operator: 耀骑士临光. Tarot system Rider–Waite–Smith.
+
+CHARACTER MUST-KEEP FEATURES (in Chinese): 金发、耀骑士金白铠甲、骑枪、庄严气质
+
+RWS VISUAL / SYMBOLIC ANCHORS: 凯旋骑士头戴桂冠，六根长杖与群众
+
+FRESH TERRA REINTERPRETATION AND STORY: 她骑一匹抽象金光机械战马穿过骑士竞技场，手持月桂旗杖，观众五根高旗迎接，总数六
+
+CAMERA / SPATIAL CONSTRAINTS / LIGHTING: 低角度凯旋，留出前景六杆旗帜全部可数；日金、白、墨蓝
+
+SUIT PALETTE DIRECTION: fire / russet red and brass
+
+IMPORTANT TAROT COUNT: exactly 6 clearly countable wand/flag/pole-like objects represent the suit in the scene; no additional ambiguous duplicates. All 6 must be visible, separated, and individually countable at thumbnail size.
+
+NEVER do a head swap into the classical tarot image. Every meaningful physical object must have a believable reason to be present, and the art must remain readable in a small phone screen. Allegorical invented scenes are allowed; do not suggest these events are canon.

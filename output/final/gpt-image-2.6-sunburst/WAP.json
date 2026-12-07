@@ -1,0 +1,45 @@
+{
+  "card_id": "WAP",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1152x1984",
+  "quality": "xhigh",
+  "complexity": "high",
+  "inputs": [
+    "output/draft/gpt-image-2.6-flare/WAP_ref-a.png",
+    "references/characters/WAP.png"
+  ],
+  "prompt": "Production finish of image 1, the user-approved composition. Preserve its visual identity, camera, crop, clothing, facial expression, limb placement, palette, symbolic objects and their positions. The remaining inputs are appearance or prop references only. Refine selectively: precise hands, clean facial features, delicate copperplate strokes, smooth mineral watercolor washes, restrained grain, readable at phone size. Preserve foreground and background separation. No lettering, number, border or added symbols. Court card: display ONE unmistakable suit emblem, but do not artificially add numbered suit objects.  Maintain the specific Terra scene: 她举着带发光音频线的改装权杖，尚未启动的荒野露天舞台在远方",
+  "usage": {
+    "input_tokens": 2206,
+    "input_tokens_details": {
+      "image_tokens": 2032,
+      "text_tokens": 174
+    },
+    "output_tokens": 2538,
+    "output_tokens_details": {
+      "image_tokens": 2538,
+      "text_tokens": 0
+    },
+    "total_tokens": 4744
+  },
+  "standard_usd_estimate": 0.18136000000000002,
+  "sha256": "721ee7af429cbb3afb4a8fc3ce734bad0a1e58436a3253b209b4f22d8062b7db",
+  "finishing_edit": {
+    "input_sha256": "375a5f3085132e4501cc75ac94b48d0762b0562482b49875030fbab6c9dccc37",
+    "prompt": "Erase the extraneous little red graphic in the upper LEFT sky only; restore clean naturally painted clouds at that exact location. Precision retouch: preserve everything else in the painting including all hands, props, character, etching and lighting. No lettering or other emblems.",
+    "usage": {
+      "input_tokens": 1520,
+      "input_tokens_details": {
+        "image_tokens": 1450,
+        "text_tokens": 70
+      },
+      "output_tokens": 2538,
+      "output_tokens_details": {
+        "image_tokens": 2538,
+        "text_tokens": 0
+      },
+      "total_tokens": 4058
+    },
+    "estimate": 0.08809
+  }
+}
