@@ -3,6 +3,7 @@ const $=id=>document.getElementById(id);
 const table=$('table'), pieces=$('pieces'), slots=$('slots'), act=$('act');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let catalog=[], remaining=[], placed=[], phase='idle', n=3, cursor=0;
+let journal=[];
 let epoch=0, timer=0, raf=0, snapping=false, gesture=null, auto=false, opening=[];
 let W=0,H=0,bw=0,bh=0,step=0, anchors=[], lastPick=0;
 const nodes=new Map(), poses=new WeakMap();
@@ -30,7 +31,7 @@ function move(el,{x,y,w,r=0},instant=false){
 function make(card){
   const el=document.createElement('button');el.className='piece';el.type='button';el.tabIndex=-1;
   el.dataset.card=card.id;el.setAttribute('aria-label','选择这张牌');
-  el.innerHTML='<span class="lift"><span class="turn"><span class="back"></span><span class="front"></span></span></span>';
+  el.innerHTML='<span class="lift"><span class="orientation"><span class="turn"><span class="back"></span><span class="front"></span></span></span></span>';
   pieces.append(el);nodes.set(card.id,el);return el;
 }
 function slotLayout(){
@@ -54,7 +55,7 @@ let layoutKey='';
 function layout(instant=false){
   const key=[W,H,n,phase,placed.length].join('/');
   if(key!==layoutKey){dimensions();slotLayout();layoutKey=[W,H,n,phase,placed.length].join('/');}
-  const picking=phase==='choose', stack=phase==='idle'||phase==='shuffle';
+  const picking=phase==='choose'||phase==='placing', stack=phase==='idle'||phase==='shuffle';
   const focus=clamp(Math.round(cursor),0,remaining.length-1);
   const radius=stack?4:(W<620?6:8);
   const shown=new Set(placed.map(v=>v.card.id));
@@ -63,7 +64,7 @@ function layout(instant=false){
       const card=remaining[i],d=i-cursor;
       const el=nodes.get(card.id)||make(card);shown.add(card.id);
       if(gesture?.mode==='lift'&&gesture.el===el)continue;
-      el.disabled=!picking;el.tabIndex=picking&&i===focus?0:-1;
+      el.disabled=phase!=='choose';el.tabIndex=picking&&i===focus?0:-1;
       el.classList.toggle('selectable',picking);el.style.zIndex=String(120-Math.round(Math.abs(d)*4)+(d>0?1:0));
       el.style.opacity=picking?String(clamp(radius+.45-Math.abs(d),0,1)):'1';
       move(el,stack?stackPose(d):fanPose(d),instant);
@@ -83,11 +84,11 @@ function layout(instant=false){
 }
 function ui(){
   const full=phase==='full'||phase==='reading';
-  $('phase').textContent=({idle:'备牌',shuffle:'洗牌中',choose:'选牌',full:'牌阵已就位',reading:'牌阵已揭示'})[phase];
+  $('phase').textContent=({idle:'备牌',shuffle:'洗牌中',choose:'选牌',placing:'落牌',full:'牌阵已就位',reading:'牌阵已揭示'})[phase];
   $('count').textContent=placed.length+' / '+n;
-  $('hint').textContent=({idle:'选好牌阵，准备好时开始。',shuffle:'牌叠正在交错归拢。',choose:'左右拨动，轻点或向上拖出一张牌。',full:'轻点牌背翻开，点已揭示的牌可放大。',reading:'轻点牌面，细看这张牌。'})[phase];
-  act.textContent=({idle:'洗牌',shuffle:'跳过洗牌',choose:'抽取中间牌',full:auto?'揭示中…':'依次揭示',reading:'再来一局'})[phase];
-  act.disabled=auto||!catalog.length;
+  $('hint').textContent=({idle:'选好牌阵，准备好时开始。',shuffle:'牌叠正在交错归拢。',placing:'牌正落入牌位。',choose:'左右拨动，轻点或向上拖出一张牌。',full:'轻点牌背翻开，点已揭示的牌可放大。',reading:'轻点牌面，细看这张牌。'})[phase];
+  act.textContent=({idle:'洗牌',shuffle:'跳过洗牌',placing:'落位中…',choose:'抽取中间牌',full:auto?'揭示中…':'依次揭示',reading:'再来一局'})[phase];
+  act.disabled=auto||phase==='placing'||!catalog.length;
   $('restart').hidden=phase!=='full'&&phase!=='choose';
   $('spread').disabled=phase!=='idle';$('rev').disabled=phase!=='idle';
   for(const v of placed){v.el.disabled=!full;v.el.tabIndex=full?0:-1;}
@@ -95,16 +96,17 @@ function ui(){
 function stopScroll(){cancelAnimationFrame(raf);raf=0;snapping=false;}
 function reset(){
   epoch++;clearTimeout(timer);stopScroll();for(const a of opening)a.cancel();opening=[];
-  gesture=null;auto=false;phase='idle';placed=[];nodes.clear();pieces.replaceChildren();
+  gesture=null;auto=false;phase='idle';journal=[];placed=[];nodes.clear();pieces.replaceChildren();
   remaining=catalog;cursor=Math.floor(remaining.length/2);layout(true);ui();
 }
 function begin(){
-  if(!catalog.length)return;
-  remaining=shuffle(catalog,$('rev').checked);cursor=Math.floor(remaining.length/2);phase='shuffle';layout(true);ui();
+  if(phase!=='idle'||!catalog.length)return;
+  remaining=shuffle(catalog,$('rev').checked);cursor=Math.floor(remaining.length/2);phase='shuffle';journal=[{event:'shuffle',order:remaining.map(({id,reversed})=>({id,reversed}))}];layout(true);ui();
   if(reduced.matches){openFan();return;}
   opening=[...nodes.values()].map((el,i)=>{
-    const t=el.style.transform,dir=i%2?-1:1;
-    return el.animate([{transform:t},{transform:t+' translateX('+dir*bw*.6+'px) rotate('+dir*9+'deg)',offset:.43},{transform:t}],{duration:645,easing:'cubic-bezier(.3,.05,.25,1)'});
+    const t=el.style.transform,index=remaining.findIndex(c=>c.id===el.dataset.card),dir=index%2?-1:1;
+    el.style.zIndex=String(100+index);
+    return el.animate([{transform:t},{transform:t+' translate('+dir*bw*.72+'px,-6px) rotate('+dir*7+'deg)',offset:.32},{transform:t+' translate('+dir*bw*.13+'px,'+(-4-i%3*2)+'px)',offset:.56+i%4*.035},{transform:t}],{duration:645,easing:'cubic-bezier(.3,.05,.25,1)'});
   });
   timer=setTimeout(openFan,650);
 }
@@ -129,8 +131,9 @@ function centerOn(target,ms=220){
 }
 function pick(el){
   if(phase!=='choose'||!el||el.dataset.placed!==undefined)return;
-  const i=remaining.findIndex(c=>c.id===el.dataset.card);if(i<0)return;el.style.transitionDelay='';
+  const i=remaining.findIndex(c=>c.id===el.dataset.card);if(i<0)return;neighborShift(el,false);el.style.removeProperty('--neighbor-shift');el.style.transitionDelay='';
   stopScroll();lastPick=performance.now();const card=takeCard(remaining,i);
+  journal.push({event:'draw',index,id:card.id,reversed:card.reversed,slot:placed.length});
   const v={card,el,shown:false};placed.push(v);el.dataset.placed=String(placed.length-1);el.style.opacity='1';
   el.classList.remove('selectable');el.setAttribute('aria-label',spreads[n].labels[placed.length-1]+'，翻开');
   const print=document.createElement('span');print.className='print';
@@ -139,7 +142,9 @@ function pick(el){
   const title=document.createElement('small');title.textContent=card.title;
   print.append(img,mark,title);el.querySelector('.front').append(print);v.img=img;
   cursor=clamp(Math.round(cursor)-(i<cursor?1:0),0,remaining.length-1);
-  if(placed.length===n)phase='full';layout();ui();
+  phase='placing';layout();ui();
+  const finish=()=>{phase=placed.length===n?'full':'choose';layout();ui();};
+  if(reduced.matches)finish();else timer=setTimeout(finish,340);
 }
 async function reveal(v){
   if(!v||v.shown||v.loading||!['full','reading'].includes(phase))return;
@@ -163,12 +168,12 @@ function zoom(v){
   $('large').replaceChildren(im);$('caption').textContent=v.card.mark+' · '+v.card.title+' · '+v.card.operator+' · '+(v.card.reversed?'逆位':'正位')+' ｜ '+v.card.en;
   $('zoom').showModal();
 }
-function primaryAction(){if(phase==='idle')begin();else if(phase==='shuffle')openFan();else if(phase==='choose')pick(nodes.get(remaining[Math.round(cursor)].id));else if(phase==='full')sequence();else reset()}
+function primaryAction(){if(phase==='idle')begin();else if(phase==='shuffle')openFan();else if(phase==='choose')pick(nodes.get(remaining[Math.round(cursor)].id));else if(phase==='full')sequence();else if(phase==='reading')reset()}
 let touchAction=null,lastTouchAction=-Infinity;
 act.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')touchAction={id:e.pointerId,x:e.clientX,y:e.clientY};});
 act.addEventListener('pointercancel',()=>touchAction=null);
 act.addEventListener('pointerup',e=>{if(touchAction?.id===e.pointerId&&Math.hypot(e.clientX-touchAction.x,e.clientY-touchAction.y)<9){lastTouchAction=performance.now();primaryAction();}touchAction=null;});
-act.onclick=e=>{const touchClick=e.pointerType==='touch'||e.sourceCapabilities?.firesTouchEvents;if(!touchClick||performance.now()-lastTouchAction>700)primaryAction();};
+act.onclick=e=>{const touchClick=e.pointerType==='touch'||e.sourceCapabilities?.firesTouchEvents;if(e.detail<2&&(!touchClick||performance.now()-lastTouchAction>700))primaryAction();};
 $('restart').onclick=reset;
 $('spread').onclick=e=>{const b=e.target.closest('[data-n]');if(!b||phase!=='idle')return;n=Number(b.dataset.n);
   for(const item of $('spread').querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));layout();ui();};
@@ -180,6 +185,16 @@ table.addEventListener('click',e=>{
     const v=placed[Number(el.dataset.placed)];if(v.shown)zoom(v);else reveal(v);
   }else if(e.detail===0)pick(el);
 });
+function neighborShift(el, active){
+  const i=remaining.findIndex(c=>c.id===el?.dataset.card);
+  if(i<0)return;
+  for(const direction of [-1,1]){
+    const neighbor=nodes.get(remaining[i+direction]?.id);
+    neighbor?.style.setProperty('--neighbor-shift',active?direction*3+'px':'0px');
+  }
+}
+table.addEventListener('pointerover',e=>{if(phase==='choose'&&e.pointerType==='mouse')neighborShift(e.target.closest('.piece'),true);});
+table.addEventListener('pointerout',e=>neighborShift(e.target.closest('.piece'),false));
 table.addEventListener('pointerdown',e=>{
   if(phase!=='choose'||gesture||e.button!==0)return;
   const el=e.target.closest('.piece');if(!el||el.dataset.placed!==undefined)return;
@@ -219,6 +234,7 @@ document.addEventListener('keydown',e=>{
   e.preventDefault();stopScroll();cursor=clamp(Math.round(cursor)+(e.key==='ArrowRight'?1:-1),0,remaining.length-1);layout(reduced.matches);
   nodes.get(remaining[cursor].id)?.focus({preventScroll:true});
 });
+window.addEventListener('blur',()=>{if(gesture)endPointer({pointerId:gesture.id},true);stopScroll();});
 new ResizeObserver(()=>{layoutKey='';if(gesture)endPointer({pointerId:gesture.id},true);layout(true)}).observe(table);
 try{const r=await fetch('deck.json');if(!r.ok)throw Error();catalog=await r.json();reset();}
 catch{$('hint').textContent='牌组加载失败，请刷新重试。';}
