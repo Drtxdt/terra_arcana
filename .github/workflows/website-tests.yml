@@ -2,7 +2,7 @@ name: Verify card table
 on: [push, pull_request]
 defaults:
   run:
-    working-directory: sites/terra-six
+    working-directory: web
 jobs:
   test:
     runs-on: ubuntu-latest

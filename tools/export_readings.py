@@ -3,14 +3,14 @@ import argparse
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 
 def export(target):
-    cards = json.loads((ROOT / "cards.json").read_text(encoding="utf-8"))
+    cards = json.loads((ROOT / "catalog/cards.json").read_text(encoding="utf-8"))
     rows = {c["id"]: {key: c[key] for key in ("arcana", "upright_keywords", "reversed_keywords")} for c in cards}
     if len(cards) != 78 or len(rows) != 78:
         raise ValueError("Expected 78 unique cards")
-    stories = json.loads((ROOT / "meanings.json").read_text(encoding="utf-8"))
+    stories = json.loads((ROOT / "catalog/meanings.json").read_text(encoding="utf-8"))
     if rows.keys() != stories.keys():
         raise ValueError("Card and meaning IDs differ")
     for card_id, row in rows.items():

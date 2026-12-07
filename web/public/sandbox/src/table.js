@@ -136,7 +136,7 @@ function pick(el){
   const v={card,el,shown:false};placed.push(v);el.dataset.placed=String(placed.length-1);el.style.opacity='1';
   el.classList.remove('selectable');el.setAttribute('aria-label',spreads[spreadId].positions[placed.length-1].label+'，翻开');
   const print=document.createElement('span');print.className='print';
-  const img=new Image();img.alt='';img.src='art/'+card.id+'.webp';
+  const img=new Image();img.alt='';img.src='assets/cards/'+card.id+'.webp';
   const mark=document.createElement('span');mark.className='mark';mark.textContent=card.mark;
   const title=document.createElement('small');title.textContent=card.title;
   print.append(img,mark,title);el.querySelector('.front').append(print);v.img=img;
@@ -148,7 +148,7 @@ function pick(el){
 async function reveal(v){
   if(!v||v.shown||v.loading||!['full','reading'].includes(phase))return;
   const id=epoch;v.loading=true;
-  try{if(!v.img.complete||!v.img.naturalWidth){if(v.img.complete)v.img.src='art/'+v.card.id+'.webp';await v.img.decode();}}
+  try{if(!v.img.complete||!v.img.naturalWidth){if(v.img.complete)v.img.src='assets/cards/'+v.card.id+'.webp';await v.img.decode();}}
   catch{if(id===epoch)$('hint').textContent='牌面未加载，请再点一次重试。';return;}
   finally{v.loading=false;}
   if(id!==epoch)return;
@@ -296,7 +296,7 @@ $('catalog-list').onchange=showEntry;
 $('atlas').onclick=()=>{showEntry();$('library').showModal();};
 async function readJSON(path){const r=await fetch(path);if(!r.ok)throw Error(path);return r.json();}
 try{
-  [catalog,meanings]=await Promise.all([readJSON('deck.json'),readJSON('meanings.json')]);
+  [catalog,meanings]=await Promise.all([readJSON('data/deck.json'),readJSON('data/meanings.json')]);
   for(const c of catalog)$('catalog-list').add(new Option(c.mark+' · '+c.title+' · '+c.operator,c.id));
   reset();
 }

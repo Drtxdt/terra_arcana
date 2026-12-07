@@ -1,5 +1,5 @@
 // The cache only contains the public-in-this-session deck artwork and static UI.
-const CACHE='terra-atelier-20261207-v1';
+const CACHE='terra-atelier-layout-v2';
 const url=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 self.addEventListener('message',event=>{
@@ -8,12 +8,12 @@ self.addEventListener('message',event=>{
   event.waitUntil((async()=>{
     try{
       const cache=await caches.open(CACHE);
-      const paths=['./','index.html','table.js','reading.js','session.js','spreads.js','table.css','deck.json','meanings.json','felt.png','art/back.png'];
-      const response=await fetch(url('deck.json'));
+      const paths=['./','index.html','src/table.js','src/reading.js','src/session.js','src/spreads.js','src/table.css','data/deck.json','data/meanings.json','assets/felt.png','assets/cards/back.png'];
+      const response=await fetch(url('data/deck.json'));
       if(!response.ok)throw Error();
       const deck=await response.json();
       if(deck.length!==78)throw Error();
-      paths.push(...deck.map(card=>'art/'+card.id+'.webp'));
+      paths.push(...deck.map(card=>'assets/cards/'+card.id+'.webp'));
       for(let i=0;i<paths.length;i+=6){
         const batch=paths.slice(i,i+6);
         await Promise.all(batch.map(async path=>{

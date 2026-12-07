@@ -5,10 +5,10 @@ Arcana of Terra / 泰拉秘仪 production CLI (Python 3.10+, stdlib only).
 NO NETWORK CALLS unless --execute is explicitly supplied.
 
 Usage:
-  python produce.py --ids MA02,MA13,CU07                     # only export prompts
-  python produce.py --all                                     # only export 78 prompts
-  python produce.py --ids MA02,MA13 --stage draft --execute   # paid API requests
-  python produce.py --ids MA02 --stage final --execute        # requires references/characters/MA02.png
+  python tools/produce.py --ids MA02,MA13,CU07                     # only export prompts
+  python tools/produce.py --all                                     # only export 78 prompts
+  python tools/produce.py --ids MA02,MA13 --stage draft --execute   # paid API requests
+  python tools/produce.py --ids MA02 --stage final --execute        # requires references/characters/MA02.png
 
 Place licensed/authorized input art in references/characters/<CARD_ID>.png.
 Optionally place a *character-free* style sheet in references/style/<arcana>.png.
@@ -20,8 +20,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-BASE=Path(__file__).resolve().parent
-CARDS=json.loads((BASE/'cards.json').read_text(encoding='utf-8'))
+BASE=Path(__file__).resolve().parents[1]
+CARDS=json.loads((BASE/'catalog/cards.json').read_text(encoding='utf-8'))
 BYID={c['id']:c for c in CARDS}
 SUITS={'wands':'fire / russet red and brass', 'cups':'water / muted cobalt and pearl',
        'swords':'air / cold silver and storm blue', 'pentacles':'earth / aged gold and moss green',
@@ -165,11 +165,11 @@ def main():
         (promptdir/(card['id']+'.txt')).write_text(p,encoding='utf8')
         rows.append({'id':card['id'],'operator':card['operator'],'title':card['title'],
                      'prompt':str(Path('prompts')/(card['id']+'.txt'))})
-    with (BASE/'prompt_index.csv').open('w',newline='',encoding='utf-8-sig') as f:
+    with (BASE/'catalog/prompt_index.csv').open('w',newline='',encoding='utf-8-sig') as f:
         w=csv.DictWriter(f,fieldnames=['id','operator','title','prompt']);w.writeheader();w.writerows(rows)
     print(f'Prepared {len(selected)} prompts. API calls: {"ENABLED" if args.execute else "NONE"}')
     if not args.execute:
-        print('Inspect prompts/ and prompt_index.csv. Add --execute only after reviewing the prompts and references.')
+        print('Inspect prompts/ and catalog/prompt_index.csv. Add --execute only after reviewing the prompts and references.')
         return
     if not os.getenv('OPENAI_API_KEY'):
         parser.error('OPENAI_API_KEY environment variable required for --execute')

@@ -2,15 +2,30 @@
 
 **非官方同人占卜网站用卡面企划 · 78 张 Rider–Waite–Smith 塔罗牌 · 初版设计与生产资料**
 
+## 本地启动
+
+在仓库根目录运行 `python -m http.server 8765 --bind 127.0.0.1 --directory web/public`，打开 <http://127.0.0.1:8765/sandbox/>。
+
+## 代码审查入口
+
+| 范围 | 路径 |
+| --- | --- |
+| 洗牌、牌阵、解读和交互 | [web/public/sandbox/src](web/public/sandbox/src/) |
+| 浏览器发布用数据 | [web/public/sandbox/data](web/public/sandbox/data/) |
+| 正逆位原稿与生产牌库 | [catalog](catalog/) |
+| 导出与美术生产工具 | [tools](tools/) |
+| 网站单测、浏览器回归与美术数据测试 | [web/tests](web/tests/) · [tests](tests/) |
+| 离线缓存与早期六牌原型 | [offline.js](web/public/sandbox/offline.js) · [legacy](web/public/legacy/) |
+
 ## 已交付内容
 
-- `art_bible.md`：全部 78 张的独立美术提案，每张均包含角色身份锁定、原始韦特象征、泰拉化改造、镜头与色彩、PRTS 链接。
-- `cards.json`：78 条结构化数据，含角色与塔罗的配对、正/逆位关键词等，可用于网站牌库。
+- `docs/art_bible.md`：全部 78 张的独立美术提案，每张均包含角色身份锁定、原始韦特象征、泰拉化改造、镜头与色彩、PRTS 链接。
+- `catalog/cards.json`：78 条结构化数据，含角色与塔罗的配对、正/逆位关键词等，可用于网站牌库。
 - `prompts/*.txt`：**78 份已导出的**完整双语图像生成提示词；可直接复制使用，也可批量使用。
-- `prompt_index.csv`：提示词索引。
-- `produce.py`：纯 Python 标准库的图像生产 CLI，**默认只导出文本，不会联网或产生 API 费用**。只有增加 `--execute` 才会发起付费图像 API 请求。
-- `qa_template.csv`：为 78 张卡设定的人物、韦特象征、创新程度、构图、缩略图效果、数字正确性的人工审查表。
-- `build_catalog.py`、`enrich_cards.py`：设定生成与数据增强的源脚本。现有 `cards.json`、设定集和 prompt 均已生成，无需先运行这些脚本。
+- `catalog/prompt_index.csv`：提示词索引。
+- `tools/produce.py`：纯 Python 标准库的图像生产 CLI，**默认只导出文本，不会联网或产生 API 费用**。只有增加 `--execute` 才会发起付费图像 API 请求。
+- `catalog/qa_template.csv`：为 78 张卡设定的人物、韦特象征、创新程度、构图、缩略图效果、数字正确性的人工审查表。
+- `tools/build_catalog.py`、`tools/enrich_cards.py`：设定生成与数据增强的源脚本。现有 `catalog/cards.json`、设定集和 prompt 均已生成，无需先运行这些脚本。
 
 所有 78 个主角互不重复。大阿尔卡那 Strength=VIII，Justice=XI。大阿尔卡那 22 张，权杖/圣杯/宝剑/星币各 14 张。
 
@@ -35,7 +50,7 @@
 
 **第3步·正式成品**：审核候选构图后，使用 GPT Image 2.6 Sunburst 与身份参考进行高质量生成或定向编辑。不要把已有精二卡面整幅重绘当成终稿；卡图必须具有原创叙事。
 
-**第4步·半自动审查与人工终审**：审查 `qa_template.csv`。注意**视觉模型数物件不一定可靠**，尤其「7根杖、9只杯、10把剑、十枚星币」建议在矢量覆层或分区遮罩中补齐正确数量。对每张图片记录版本、模型、输入参考、费用与错误类型，单张最多尝试固定次数后转人工修图。
+**第4步·半自动审查与人工终审**：审查 `catalog/qa_template.csv`。注意**视觉模型数物件不一定可靠**，尤其「7根杖、9只杯、10把剑、十枚星币」建议在矢量覆层或分区遮罩中补齐正确数量。对每张图片记录版本、模型、输入参考、费用与错误类型，单张最多尝试固定次数后转人工修图。
 
 **第5步·统一装帧**：利用单独的 SVG 模板后期叠加英文/中文名、罗马数字、花色图案与框线。网页端用 webp/avif 缩略图+高质量原图；如有实体卡需求，再按印厂出血、安全区、CMYK、300dpi 的实际规格输出。
 
@@ -43,8 +58,8 @@
 
 ```bash
 cd terra_arcana
-python produce.py --all
-python produce.py --ids MA02,MA13,CU07
+python tools/produce.py --all
+python tools/produce.py --ids MA02,MA13,CU07
 ```
 
 默认只写入 `prompts/*.txt` 和索引。生成 API 调用只在明确加入 `--execute` 后进行。
@@ -55,16 +70,16 @@ Linux / macOS / WSL:
 
 ```bash
 export OPENAI_API_KEY="YOUR_API_KEY"   # 不要提交至 git，不要放进前端
-python produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6-flare --jobs 2 --execute
-python produce.py --ids MA02 --stage final --model gpt-image-2.6-sunburst --jobs 1 --execute
+python tools/produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6-flare --jobs 2 --execute
+python tools/produce.py --ids MA02 --stage final --model gpt-image-2.6-sunburst --jobs 1 --execute
 ```
 
 Windows PowerShell:
 
 ```powershell
 $env:OPENAI_API_KEY = "YOUR_API_KEY"
-python .\produce.py --all                         # 不收费
-python .\produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6-flare --jobs 2 --execute
+python tools/produce.py --all                         # 不收费
+python tools/produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6-flare --jobs 2 --execute
 ```
 
 **注意**：`--stage final` 默认**必须**有 `references/characters/<卡牌ID>.png` 的授权人物身份参考，避免角色走形。无参考的草稿也会调用 `/v1/images/generations`，但通常只能用来试构图。带参考的生成会使用 `/v1/images/edits`。脚本只作生产初版示范，第一次小额调用必须核对你的组织模型权限、API 请求格式、返回 usage、实际费用和官方最新文档。部分组织还需完成 Organization Verification。
@@ -91,11 +106,11 @@ python .\produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6-fla
 
 ## 绒面牌桌与离线解读
 
-网站源码与测试由本仓库统一管理，位于 `sites/terra-six`。入口是 `dist/sandbox/index.html`。在该目录运行 `python -m http.server --directory dist` 后，可以在本地浏览器打开 `/sandbox/`。
+网站源码与测试由本仓库统一管理，位于 `web`。入口是 `public/sandbox/index.html`。在该目录运行 `python -m http.server --directory public` 后，可以在本地浏览器打开 `/sandbox/`。
 
 牌桌以浏览器安全随机源洗牌，每张牌独立掷一次正逆位。选中的牌从剩余牌堆移除。九种牌阵共用配置、桌面和移动端布局。用户主动保存离线资源后，可在该浏览器离线打开牌桌。问题和本局结果仅保留在页面内存中。
 
-`meanings.json` 保存 78 张牌的双向解读。修改内容后，在美术仓库执行 `python export_readings.py sites/terra-six/dist/sandbox/meanings.json`，将牌义、关键词与花色导出至站点。根仓库检查运行 `python -m unittest discover -s tests`，站点单测运行 `npm test`，浏览器回归运行 `python tests/browser.py`（需 Playwright 和 Chromium）。
+`catalog/meanings.json` 保存 78 张牌的双向解读。修改内容后，在美术仓库执行 `python tools/export_readings.py web/public/sandbox/data/meanings.json`，将牌义、关键词与花色导出至站点。根仓库检查运行 `python -m unittest discover -s tests`，站点单测运行 `npm test`，浏览器回归运行 `python tests/browser.py`（需 Playwright 和 Chromium）。
 
 ## 权利与公开发布的现实问题
 

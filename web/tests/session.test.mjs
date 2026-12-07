@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {randomBelow,shuffle,takeCard} from '../dist/sandbox/session.js';
-const catalog=JSON.parse(readFileSync(new URL('../dist/sandbox/deck.json',import.meta.url)));
+import {randomBelow,shuffle,takeCard} from '../public/sandbox/src/session.js';
+const catalog=JSON.parse(readFileSync(new URL('../public/sandbox/data/deck.json',import.meta.url)));
 test('78 real positions, independent flags, input unchanged',()=>{
   for(const bit of [0,1]){
     const bounds=[];

@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import quote
 from enrich_cards import enrich, save_catalog
 
-DIR = Path(__file__).resolve().parent
+DIR = Path(__file__).resolve().parents[1]
 
 def parse(group: str, raw: str):
     cards=[]
@@ -173,13 +173,13 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Build the complete production catalog and art bible.')
     parser.add_argument('--check', action='store_true', help='Check committed outputs without writing files')
     args = parser.parse_args()
-    bible_path = DIR / 'art_bible.md'
+    bible_path = DIR / 'docs/art_bible.md'
     bible = '\n'.join(md)
     if args.check:
-        if json.loads((DIR / 'cards.json').read_text(encoding='utf-8')) != cards:
-            parser.exit(1, 'cards.json is stale; run python build_catalog.py\n')
+        if json.loads((DIR / 'catalog/cards.json').read_text(encoding='utf-8')) != cards:
+            parser.exit(1, 'cards.json is stale; run python tools/build_catalog.py\n')
         if bible_path.read_text(encoding='utf-8') != bible:
-            parser.exit(1, 'art_bible.md is stale; run python build_catalog.py\n')
+            parser.exit(1, 'art_bible.md is stale; run python tools/build_catalog.py\n')
     else:
         save_catalog(cards)
         bible_path.write_text(bible, encoding='utf-8', newline='\n')

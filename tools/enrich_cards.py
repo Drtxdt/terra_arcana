@@ -2,7 +2,7 @@
 import json
 from tempfile import NamedTemporaryFile
 from pathlib import Path
-P=Path(__file__).resolve().parent/'cards.json'
+P=Path(__file__).resolve().parents[1]/'catalog/cards.json'
 major=[
  ('启程,自由,相信可能性','鲁莽,失去准备,逃避责任'),
  ('创造,意志,资源整合','操纵,才能闲置,目标分散'),

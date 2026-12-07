@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {spreads,layoutSlots} from '../dist/sandbox/spreads.js';
+import {spreads,layoutSlots} from '../public/sandbox/src/spreads.js';
 test('every spread has unique semantic positions fitting the table',()=>{
  for(const config of Object.values(spreads)){
    assert.equal(new Set(config.positions.map(p=>p.id)).size,config.positions.length);

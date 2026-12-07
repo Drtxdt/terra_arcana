@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {parseQuestion,interpret} from '../dist/sandbox/reading.js';
-import {spreads} from '../dist/sandbox/spreads.js';
-function data(name){return JSON.parse(readFileSync(new URL('../dist/sandbox/'+name+'.json',import.meta.url)));}
+import {parseQuestion,interpret} from '../public/sandbox/src/reading.js';
+import {spreads} from '../public/sandbox/src/spreads.js';
+function data(name){return JSON.parse(readFileSync(new URL('../public/sandbox/data/'+name+'.json',import.meta.url)));}
 const catalog=data('deck'),meanings=data('meanings');
 test('recognizes topic, negative states, intent and ambiguous or unknown questions',()=>{
   const ctx=parseQuestion('最近找实习一直不顺利，我应该怎么调整？');
