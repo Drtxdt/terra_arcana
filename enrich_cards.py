@@ -1,8 +1,8 @@
 """Add tarot interpretation metadata to cards.json without changing the visual art bible."""
 import json
+from tempfile import NamedTemporaryFile
 from pathlib import Path
 P=Path(__file__).resolve().parent/'cards.json'
-cards=json.loads(P.read_text(encoding='utf-8'))
 major=[
  ('启程,自由,相信可能性','鲁莽,失去准备,逃避责任'),
  ('创造,意志,资源整合','操纵,才能闲置,目标分散'),
@@ -65,17 +65,39 @@ minor={
 ('照料,实际能力,丰足','忽视自身需求,失衡'),('稳固,经营,成熟','唯利是图,固执'),
 ]
 }
-groups={x:[c for c in cards if c['arcana']==x] for x in ['major','wands','cups','swords','pentacles']}
-for i,c in enumerate(groups['major']):
- u,r=major[i];c['upright_keywords']=u.split(',');c['reversed_keywords']=r.split(',')
-for suit, terms in minor.items():
- for i,c in enumerate(groups[suit]):
-  u,r=terms[i];c['upright_keywords']=u.split(',');c['reversed_keywords']=r.split(',')
-for c in cards:
- c['is_fan_design']=True
- c['canonical_scene']=False
- c['credit']='《明日方舟》角色相关权利归原权利方；非官方同人企划'
- c['needs_human_review']=True
-assert all(c.get('upright_keywords') and c.get('reversed_keywords') for c in cards)
-P.write_text(json.dumps(cards,ensure_ascii=False,indent=2),encoding='utf-8')
-print('Enhanced',len(cards),'cards')
+def enrich(cards):
+    terms = {f'MA{i:02}': pair for i, pair in enumerate(major)}
+    ranks = [f'{i:02}' for i in range(1, 11)] + list('PKQG')
+    for suit, prefix in [('wands', 'WA'), ('cups', 'CU'), ('swords', 'SW'), ('pentacles', 'PE')]:
+        for rank, pair in zip(ranks, minor[suit], strict=True):
+            terms[prefix + rank] = pair
+    if {c['id'] for c in cards} != terms.keys() or len(cards) != len(terms):
+        raise ValueError('Expected one catalog entry for each of the 78 card IDs')
+    for card in cards:
+        upright, reversed_ = terms[card['id']]
+        card['upright_keywords'] = upright.split(',')
+        card['reversed_keywords'] = reversed_.split(',')
+        card['is_fan_design'] = True
+        card['canonical_scene'] = False
+        card['credit'] = '《明日方舟》角色相关权利归原权利方；非官方同人企划'
+        card['needs_human_review'] = card.get('production_status') != 'final'
+
+
+def save_catalog(cards, path=P):
+    data = json.dumps(cards, ensure_ascii=False, indent=2)
+    tmp = None
+    try:
+        with NamedTemporaryFile('w', dir=path.parent, encoding='utf-8', newline='\n', delete=False) as f:
+            tmp = Path(f.name)
+            f.write(data)
+        tmp.replace(path)
+    finally:
+        if tmp is not None:
+            tmp.unlink(missing_ok=True)
+
+
+if __name__ == '__main__':
+    cards = json.loads(P.read_text(encoding='utf-8'))
+    enrich(cards)
+    save_catalog(cards)
+    print('Enhanced', len(cards), 'cards')

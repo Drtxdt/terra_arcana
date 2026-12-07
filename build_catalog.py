@@ -1,8 +1,10 @@
 from __future__ import annotations
 import json
+import argparse
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
+from enrich_cards import enrich, save_catalog
 
 DIR = Path(__file__).resolve().parent
 
@@ -126,14 +128,25 @@ palette={
  'swords':'风暴蓝 / 冷银 / 紫黑 / 霜白',
  'pentacles':'古铜金 / 苔绿 / 岩灰 / 羊皮白',
 }
+final_folder = DIR / 'output/final/gpt-image-2.6-sunburst'
+finals = json.loads((final_folder / 'deck-final.json').read_text(encoding='utf-8'))
+sources = json.loads((DIR / 'references/prts-sources.json').read_text(encoding='utf-8'))
+references = {source['id']: source['source'] for source in sources}
+if len(finals) != len(cards) or {entry['id'] for entry in finals} != {c['id'] for c in cards}:
+    raise ValueError('Final deck manifest must contain all 78 unique card IDs')
+for entry in finals:
+    expected = final_folder / (entry['id'] + '.png')
+    if DIR / entry['file'] != expected or not expected.is_file():
+        raise ValueError(f"Missing or mismatched final artwork for {entry['id']}")
+
 for c in cards:
  c['palette_family']=palette[c['arcana']]
- c['production_status']='planned'
+ c['production_status']='final'
  c['tarot_system']='Rider–Waite–Smith; Strength VIII; Justice XI'
- c['character_reference']='Needed: authorized reference image, preferably original operator illustration'
- c['reference_status']='not_attached'
+ c['character_reference']=references[c['id']]
+ c['reference_status']='source_documented'
 
-(DIR/'cards.json').write_text(json.dumps(cards,ensure_ascii=False,indent=2),encoding='utf-8')
+enrich(cards)
 
 suit_names={'major':'大阿尔卡那','wands':'权杖组','cups':'圣杯组','swords':'宝剑组','pentacles':'星币组'}
 md=['# 泰拉秘仪：78 张牌美术设定集（v1）', '',
@@ -156,5 +169,18 @@ for group in ['major','wands','cups','swords','pentacles']:
          f"- **泰拉化场景**：{c['terra_reinterpretation']}",
          f"- **镜头 / 色彩**：{c['composition']}",
          f"- **PRTS**：{c['prts']}", '']
-(DIR/'art_bible.md').write_text('\n'.join(md),encoding='utf-8')
-print('Wrote',len(cards),'cards:',(DIR/'cards.json').stat().st_size,(DIR/'art_bible.md').stat().st_size)
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description='Build the complete production catalog and art bible.')
+    parser.add_argument('--check', action='store_true', help='Check committed outputs without writing files')
+    args = parser.parse_args()
+    bible_path = DIR / 'art_bible.md'
+    bible = '\n'.join(md)
+    if args.check:
+        if json.loads((DIR / 'cards.json').read_text(encoding='utf-8')) != cards:
+            parser.exit(1, 'cards.json is stale; run python build_catalog.py\n')
+        if bible_path.read_text(encoding='utf-8') != bible:
+            parser.exit(1, 'art_bible.md is stale; run python build_catalog.py\n')
+    else:
+        save_catalog(cards)
+        bible_path.write_text(bible, encoding='utf-8', newline='\n')
+    print('Verified', len(cards), 'cards')

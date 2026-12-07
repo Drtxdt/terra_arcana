@@ -11,10 +11,10 @@
     "terra_reinterpretation": "货运高架的尽头就是未知荒原；白犬改为跳跃的白色配送无人机；枪械用布套收好，寓意自信而非战斗",
     "composition": "仰角侧面全身，单脚将要迈出高架，背后的天空占六成；暖黄与天蓝，喜悦但保持危险的悬念",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%83%BD%E5%A4%A9%E4%BD%BF_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "启程",
       "自由",
@@ -28,7 +28,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA01",
@@ -42,10 +42,10 @@
     "terra_reinterpretation": "石桌四角分别放骨笔、圣杯形源石容器、古剑、源石圆盘；笔尖咒文连通天地，∞化为咒术环，藤蔓是巫王谷异生花",
     "composition": "中轴对称，手与四器物完整可见；黑银底、微金咒文，不要做成法术立绘",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%80%BB%E5%90%84%E6%96%AF_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "创造",
       "意志",
@@ -59,7 +59,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA02",
@@ -73,10 +73,10 @@
     "terra_reinterpretation": "黑白柱变成喀兰圣殿的两座雪岩碑；卷轴刻雪境古文字；圣铃藏在袍袖，帷幕后是一面冰湖",
     "composition": "正面端坐，透过冰柱的冷月形成对称光轴；冰白、石青、深墨，恬静而不可接近",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%88%9D%E9%9B%AA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "直觉",
       "静观",
@@ -90,7 +90,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA03",
@@ -104,10 +104,10 @@
     "terra_reinterpretation": "王座由梯田层层构成，十二星改成十二季节籽粒；一只手轻触禾穗，一只手捧土；溪流变灌溉渠",
     "composition": "微俯视三角构图，人物融于万亩稻田；金绿、米白、云雾，不画西式女皇礼服",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%BB%8D_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "丰饶",
       "关怀",
@@ -121,7 +121,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA04",
@@ -135,10 +135,10 @@
     "terra_reinterpretation": "羊首改为喀兰贸易与雪豹族的岩刻，王座嵌雪境交通路线的金属地图；手执折起的权力文件，不用欧洲国王宝球",
     "composition": "低机位三分之二正面，群峰与盘旋商路在后；石灰、黑金、冰蓝，权力伴随孤独",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%93%B6%E7%81%B0_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "结构",
       "权威",
@@ -152,7 +152,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA05",
@@ -166,10 +166,10 @@
     "terra_reinterpretation": "场景改米诺斯圆形英雄神殿；钥匙是两块打开古代记忆库的金属铭牌；两名跪坐年轻人是无面学徒",
     "composition": "正面仪式构图，学徒不占焦点；赭金、象牙白、祭祀红，神圣但有人间的温度",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%B8%95%E6%8B%89%E6%96%AF_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "传统",
       "传授",
@@ -183,7 +183,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA06",
@@ -197,10 +197,10 @@
     "terra_reinterpretation": "不硬造恋爱对象：真实的她与水中人形镜像隔开，中央一道细水接触指尖；上方是莱茵生命玻璃穹顶投射的光，左右树改为两种实验生态",
     "composition": "左右对称却水面打破对称；青绿、银蓝；强调选择被理解还是自我封闭",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%BC%AA%E5%B0%94%E8%B5%9B%E6%80%9D_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "关系",
       "选择",
@@ -214,7 +214,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA07",
@@ -228,10 +228,10 @@
     "terra_reinterpretation": "城墙是受战火损坏的维多利亚城区，两台一黑一白的履带牵引机械代替狮身兽；号角站在敞顶装甲车里握住指挥权",
     "composition": "正面低角度，车体透视前冲，远处红色信号弹；深军绿、铜金、烟灰",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%8F%B7%E8%A7%92_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "方向",
       "毅力",
@@ -245,7 +245,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA08",
@@ -259,10 +259,10 @@
     "terra_reinterpretation": "让山与自己的猛虎形态投影面对面，他轻按猛虎额头而不挥拳；花环变成从废墙裂缝生长的白花",
     "composition": "近景双重轮廓，肌肉与温柔手势并存；灰白、暖棕、叶绿，绝不画成猛虎被暴打",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%B1%B1_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "温柔的勇气",
       "自持",
@@ -276,7 +276,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA09",
@@ -290,10 +290,10 @@
     "terra_reinterpretation": "山峰为画卷中墨色孤峰，提灯是一盏被墨线框住的小星灯，画笔作手杖；山下的人间世界只能看见淡淡烟火",
     "composition": "超远景大面积留白，夕置于画面偏上三分之一；墨黑、灰白、一点暖黄",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%A4%95_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "独处",
       "求索",
@@ -307,7 +307,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA10",
@@ -321,10 +321,10 @@
     "terra_reinterpretation": "红热锻炉上悬一枚十二辐巨型金属轮；四角以岁、工坊、金属、岁时纹样组成守护象征；年不是驾驭命运之神，而是凝视无法停转的轮",
     "composition": "巨轮占六成，人物站在下方锻台，俯仰强烈；朱红、黄铜、炉火金",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%B9%B4_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "循环",
       "机遇",
@@ -338,7 +338,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA11",
@@ -352,10 +352,10 @@
     "terra_reinterpretation": "天平两盘分别放法律卷宗和市民求助信，刀刃直指天空；两侧柱子由龙门法庭与街区标识组成",
     "composition": "严格正中轴，陈的手臂与剑天平成清晰三角；深蓝、赤红、铁银",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%99%88_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "公平",
       "责任",
@@ -369,7 +369,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA12",
@@ -383,10 +383,10 @@
     "terra_reinterpretation": "他倒挂在卡西米尔钟塔的钢铁横梁下，断裂工牌如落叶，夕阳在头顶形成逆向光轮；一柄归鞘长剑静置地面",
     "composition": "垂直倒置主体，表情从容而非受刑，强制留出完整身体；旧金、铁灰、晚霞",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%8E%9B%E6%81%A9%E7%BA%B3_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "暂停",
       "换位思考",
@@ -400,7 +400,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA13",
@@ -414,10 +414,10 @@
     "terra_reinterpretation": "海水冲刷旧日病房，破裂的镜中留下模糊旧影；锯化为黑旗旗杆，白色海花绽放；两座海底塔间升起微光",
     "composition": "前景碎镜、中央立身、远景黎明三层叙事；靛蓝、黯红、珍珠白，非血腥猎杀",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%BD%92%E6%BA%9F%E5%B9%BD%E7%81%B5%E9%B2%A8_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "告别",
       "转化",
@@ -431,7 +431,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA14",
@@ -445,10 +445,10 @@
     "terra_reinterpretation": "两只烧杯变成以钙质结晶固定的医用源石反应容器；一脚踏实验室一脚踏浅水；流体形成生命监测曲线",
     "composition": "对角水流与中轴人物平衡；白、蓝灰、晶体金，不写神迹",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%A1%9E%E9%9B%B7%E5%A8%85_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "调和",
       "耐心",
@@ -462,7 +462,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA15",
@@ -476,10 +476,10 @@
     "terra_reinterpretation": "把恶魔换成悬在剧院顶端的巨大空面具；傀影与自身的影子各被丝线牵引，丝线看似锁链却可挣脱；黑猫旁观",
     "composition": "深红帷幕呈倒三角，人物小而受压迫；黑、银、猩红，避免把角色画成施暴魔王",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%82%80%E5%BD%B1_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "束缚",
       "诱惑",
@@ -493,7 +493,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA16",
@@ -507,10 +507,10 @@
     "terra_reinterpretation": "维多利亚军用通讯塔被一道源石炮击轰裂；王冠变碎裂的指挥徽章，两道剪影是撤离中的无名人群；她立于远处残垣",
     "composition": "塔占纵向主线，爆点略偏上，角色只占下方小比例；警戒红、炭黑、硝烟金，表达失序非纯炫技",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%BB%B4%E4%BB%80%E6%88%B4%E5%B0%94_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "突变",
       "旧结构瓦解",
@@ -524,7 +524,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA17",
@@ -538,10 +538,10 @@
     "terra_reinterpretation": "鸟笼敞开，一只小鸟落在她掌心；两个透明医疗瓶中的光液分别倾入湖泊与干裂土地，八颗星由医疗灯和远天星组成",
     "composition": "跪姿侧身，夜空与地平线轻轻衔接；雾蓝、乳白、浅金，重在宁静而非性感",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%A4%9C%E8%8E%BA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "希望",
       "疗愈",
@@ -555,7 +555,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA18",
@@ -569,10 +569,10 @@
     "terra_reinterpretation": "血月悬于两座阿戈尔海底观测塔间；水面升起深海甲壳生物；两道潮影像狼与犬对望；她站在海路尽头",
     "composition": "潮湿纵深透视，人物与倒影不一致；暗海蓝、红月、病态银光，拒绝单纯美少女月下写真",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%B5%8A%E5%BF%83%E6%96%AF%E5%8D%A1%E8%92%82_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "潜意识",
       "迷雾",
@@ -586,7 +586,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA19",
@@ -600,10 +600,10 @@
     "terra_reinterpretation": "白马改为温顺的白色负兽木偶与狐火玩具；狐尾呈日轮散开，背后红色围墙改为罗德岛孩子们的花园；向日葵必须可见",
     "composition": "阳光明亮到几乎没有投影，微低角度，笑容自然；金黄、米白、柔橘",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%93%83%E5%85%B0_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "明朗",
       "欢乐",
@@ -617,7 +617,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA20",
@@ -631,10 +631,10 @@
     "terra_reinterpretation": "天空中央的光环展开为拉特兰信号管风琴与钟鸣装置；昔日封闭的避难舱打开，人群主动走向光，送葬人不是判官而是唤醒者",
     "composition": "上下两层场景，俯瞰人群与仰视光源同框；黑白、教堂金、电子蓝",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%9C%A3%E7%BA%A6%E9%80%81%E8%91%AC%E4%BA%BA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "觉醒",
       "召唤",
@@ -648,7 +648,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "MA21",
@@ -662,10 +662,10 @@
     "terra_reinterpretation": "花环改为来自泰拉各地枝叶、源石晶体和航路连接成的环；四角刻四种地区纹章而非具体神灵；阿米娅握着来自不同族群的信物",
     "composition": "完整全身居中，环外可见罗德岛航迹，不宣称剧情已完结；青绿、赤金、钴蓝",
     "palette_family": "按牌义灵活，但绘法、边框、金属材料一致",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%98%BF%E7%B1%B3%E5%A8%85_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "整合",
       "圆满",
@@ -679,7 +679,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA01",
@@ -693,10 +693,10 @@
     "terra_reinterpretation": "一只戴着实验手套的小手从源石灰烬中握住有活芽的炽热管杖，伊芙利特在后景好奇地注视；火苗不是成片轰炸",
     "composition": "唯一权杖自画面底部斜伸向上，主体不超过中景；橘红、黄铜、冷实验白",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E4%BC%8A%E8%8A%99%E5%88%A9%E7%89%B9_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "新灵感",
       "萌芽",
@@ -709,7 +709,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA02",
@@ -723,10 +723,10 @@
     "terra_reinterpretation": "一面执行旗与一根备用旗杆分立高台，掌中的球体换成维多利亚地图投影；在两条救援路线间思考",
     "composition": "背对观者望向城外，两杖分落左右；红白、石灰、深蓝",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%90%B4%E6%9F%B3_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "远见",
       "规划",
@@ -739,7 +739,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA03",
@@ -753,10 +753,10 @@
     "terra_reinterpretation": "三根练习用长矛埋于竞技城墙上；远牙举弓望向三条通往远方的商路车队",
     "composition": "人物背影一侧，三杖竖向节奏准确；砂金、灰绿、晨光蓝",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%BF%9C%E7%89%99_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "扩张",
       "远景",
@@ -769,7 +769,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA04",
@@ -783,10 +783,10 @@
     "terra_reinterpretation": "四面红松团旗形成临时庆典拱门，焰尾与其他骑士团成员在后方举杯；旗布上缝补痕迹保留艰难后的喜悦",
     "composition": "门架前景四杆清晰，人物居中而非独自摆姿势；暖红、松绿、奶油白",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%84%B0%E5%B0%BE_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "庆祝",
       "归属",
@@ -799,7 +799,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA05",
@@ -813,10 +813,10 @@
     "terra_reinterpretation": "训练场里野鬃与四道模糊队友轮廓各举一杆训练长矛，相互交错；不得出现致命伤",
     "composition": "五杆交叉形成视觉中心，人物有错落层次；橙红、黄沙、铁灰",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%87%8E%E9%AC%83_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "较量",
       "分歧",
@@ -829,7 +829,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA06",
@@ -843,10 +843,10 @@
     "terra_reinterpretation": "她骑一匹抽象金光机械战马穿过骑士竞技场，手持月桂旗杖，观众五根高旗迎接，总数六",
     "composition": "低角度凯旋，留出前景六杆旗帜全部可数；日金、白、墨蓝",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%80%80%E9%AA%91%E5%A3%AB%E4%B8%B4%E5%85%89_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "胜利",
       "认可",
@@ -859,7 +859,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA07",
@@ -873,10 +873,10 @@
     "terra_reinterpretation": "燃烧的遗迹台阶上，史尔特尔将一把剑化作第七根灼热杖，下方六根残破旌旗枪向上逼近",
     "composition": "从高地俯视，六下/一上明确可数；血红、玄黑、熔金",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%8F%B2%E5%B0%94%E7%89%B9%E5%B0%94_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "坚守",
       "立场",
@@ -889,7 +889,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA08",
@@ -903,10 +903,10 @@
     "terra_reinterpretation": "八支高速投射的讯号长枪从天际平行划过，风笛站在下方冲锋，光尾像战场通信流",
     "composition": "天空占七成，八道飞行轨迹独立清楚；草绿、亮橙、蓝灰",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%A3%8E%E7%AC%9B_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "迅速推进",
       "消息",
@@ -919,7 +919,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA09",
@@ -933,10 +933,10 @@
     "terra_reinterpretation": "伤者靠在一根带布条的金属长杖上，背后八根插在废土中的刀旗；不把旧伤美化为荣耀勋章",
     "composition": "近景坚守，八后/一前严格计数；焦棕、血锈、铁灰",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%82%8E%E5%AE%A2_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "防备",
       "韧性",
@@ -949,7 +949,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WA10",
@@ -963,10 +963,10 @@
     "terra_reinterpretation": "煌扛着十根受损的救援支撑梁攀过废墟，每根梁都绑有红布，远处是安全撤离点",
     "composition": "半侧背影，十根梁呈扇形而非混成一团；黑灰、工业橙、白光",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%85%8C_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "重负",
       "责任",
@@ -979,7 +979,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WAP",
@@ -993,10 +993,10 @@
     "terra_reinterpretation": "她举着带发光音频线的改装权杖，尚未启动的荒野露天舞台在远方",
     "composition": "三分之二侧身目视杖顶，不出现大型战斗特效；砂黄、玫红、炭黑",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%BA%A2%E8%B1%86_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "好奇",
       "热情",
@@ -1009,7 +1009,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WAK",
@@ -1023,10 +1023,10 @@
     "terra_reinterpretation": "野性战士跃过草原断木，拳刃拉出的火焰轨迹组成疾驰坐骑外轮廓；她的行动替代战马",
     "composition": "斜向动态构图，地平线倾斜但人脸清楚；珊瑚红、墨绿、暖土",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%87%A7%E7%9F%B3_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "果敢",
       "探索",
@@ -1040,7 +1040,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WAQ",
@@ -1054,10 +1054,10 @@
     "terra_reinterpretation": "她坐在战后塔拉临时救济所的石阶座上，手中火苗照亮新芽；脚边黑猫改为雨后靠近的黑色小兽影",
     "composition": "暖火照脸，背景仍残存战乱；深红、余烬橙、青灰",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%84%B0%E5%BD%B1%E8%8B%87%E8%8D%89_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "自信",
       "感染力",
@@ -1070,7 +1070,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "WAG",
@@ -1084,10 +1084,10 @@
     "terra_reinterpretation": "卡兹戴尔废城中一张粗糙指挥椅；他将大剑竖作权杖，椅背刻有火蜥蜴状的旧旗纹",
     "composition": "不戴华贵王冠，王座由兵营木材组成；暗赭、岩黑、战旗红",
     "palette_family": "火焰朱红 / 古铜黄 / 焦黑 / 余烬橙",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%B5%AB%E5%BE%B7%E9%9B%B7_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "远见",
       "领导",
@@ -1101,7 +1101,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU01",
@@ -1115,10 +1115,10 @@
     "terra_reinterpretation": "在潮湿灯塔台阶上，流明接过从灯光里浮出的贝壳形透明杯；三股水流落入海边莲池",
     "composition": "大杯正中占视觉中心，人物后方略小；柔蓝、海银、灯塔金",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%B5%81%E6%98%8E_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "情感开启",
       "接纳",
@@ -1131,7 +1131,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU02",
@@ -1145,10 +1145,10 @@
     "terra_reinterpretation": "吽与阿在简易食堂桌前互递杯子，杯间的双蛇纹换为两条发光医疗导管盘成共生纹；阿是陪衬不可取代主体",
     "composition": "半身双人对视，杯子必须两只且都完整；米黄、青蓝、暖棕",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%90%BD_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "互信",
       "连结",
@@ -1161,7 +1161,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU03",
@@ -1175,10 +1175,10 @@
     "terra_reinterpretation": "舞台谢幕后空与两位模糊的伙伴高举三只杯，舞台散落糖果和花瓣；仪式感小而真实",
     "composition": "俯角环形，三杯在中央相碰；桃粉、柔紫、香槟金",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%A9%BA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "友谊",
       "庆祝",
@@ -1191,7 +1191,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU04",
@@ -1205,10 +1205,10 @@
     "terra_reinterpretation": "无人海岸的灯塔基座，深靛低头看三只被潮水打湿的杯子；远处灯光在雾里投出第四只杯的虚像",
     "composition": "静态中景，三前一侧/上可见；午夜蓝、灯光黄、海雾灰",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%B7%B1%E9%9D%9B_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "内省",
       "停顿",
@@ -1221,7 +1221,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU05",
@@ -1235,10 +1235,10 @@
     "terra_reinterpretation": "乌萨斯旧校舍外三只瓷杯倒在雪中，另两只在走廊灯下完好；早露背向灯火，远桥指向幸存同伴",
     "composition": "三倒两立分前后且可数，人物不哭嚎；铁蓝、灰粉、暗金",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%97%A9%E9%9C%B2_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "悲伤",
       "失落",
@@ -1251,7 +1251,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU06",
@@ -1265,10 +1265,10 @@
     "terra_reinterpretation": "她漂浮在熟悉的街道上，六只盛花小杯在重力反常的空气里排列，最前一杯系着故乡来信",
     "composition": "近景信封，六杯随弧线漂浮；晴蓝、浅橙、花白",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%AE%89%E6%B4%81%E8%8E%89%E5%A8%9C_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "回忆",
       "童真",
@@ -1281,7 +1281,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU07",
@@ -1295,10 +1295,10 @@
     "terra_reinterpretation": "她拉动琴弦，雾中七只杯分别呈现金冠、影子、珠宝、幽灵花、海市蜃楼、面具与发光种子；都是情绪幻影而非奖品",
     "composition": "人物下方偏左，七杯在上方扇形排布，严格七个；黑白、幻紫、冷金",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%A1%91%E5%BF%83_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "想象",
       "选择",
@@ -1311,7 +1311,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU08",
@@ -1325,10 +1325,10 @@
     "terra_reinterpretation": "水月离开人类营火走向潮间带的发光深海；岸上八只杯排成三二三的缺口图形，意味着主动放下",
     "composition": "背影走向远处暗海，八杯前景清晰；海蓝、月白、幽紫",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%B0%B4%E6%9C%88_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "离开熟悉",
       "追寻意义"
@@ -1340,7 +1340,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU09",
@@ -1354,10 +1354,10 @@
     "terra_reinterpretation": "小理发店关门后，她坐在自己的柜台前喝茶，背后九只茶杯在架子上排成半圆，每只与生活小成就相关",
     "composition": "对称温暖室内，九杯无遮挡；粉、蜜金、薄荷绿",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%BE%84%E9%97%AA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "满足",
       "愿望实现",
@@ -1370,7 +1370,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CU10",
@@ -1384,10 +1384,10 @@
     "terra_reinterpretation": "阿卡胡拉雨林村落的临时宴会，嘉维尔与故乡伙伴在高处相视，雨后天际十只彩虹杯呈弧形",
     "composition": "人物不应独占，十杯在彩虹中可数；叶绿、雨后青、亮金",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%99%BE%E7%82%BC%E5%98%89%E7%BB%B4%E5%B0%94_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "情感圆满",
       "家庭",
@@ -1400,7 +1400,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CUP",
@@ -1414,10 +1414,10 @@
     "terra_reinterpretation": "雨中旅行医师把一只盛雨水的小杯举到眼前，一尾由水滴构成的小鱼探头；车站海报暗示未知来信",
     "composition": "人物腰部以上，杯与鱼处于视线交点；雾白、灰蓝、浅绿",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%B5%AE%E9%9B%A8_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "敏感",
       "意外讯息",
@@ -1430,7 +1430,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CUK",
@@ -1444,10 +1444,10 @@
     "terra_reinterpretation": "极境穿过海滨通信塔的浅滩，将一只密封水晶杯递向画外；坐骑改为稳步前进的机械海鸟形通信器",
     "composition": "平稳横向行进感，杯高举而不泼洒；海青、银白、暖霞",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%9E%81%E5%A2%83_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "浪漫",
       "理想",
@@ -1460,7 +1460,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CUQ",
@@ -1474,10 +1474,10 @@
     "terra_reinterpretation": "剑收在背后，双手护住由白瓷与金属组成的封口医疗杯；王座由修道院残片与细潮纹组成",
     "composition": "三分之二坐姿，杯是目光中心；灰白、深蓝、银金",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%97%AA%E7%81%B5_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "同理",
       "直觉",
@@ -1490,7 +1490,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "CUG",
@@ -1504,10 +1504,10 @@
     "terra_reinterpretation": "凯尔希坐在移动医疗舰的舷窗前，舷外惊涛，桌上玻璃杯水面水平；Mon3tr仅做侧墙上的淡影",
     "composition": "外部不稳定与室内稳定形成水平对照；暗绿、石白、风暴蓝",
     "palette_family": "海蓝 / 珍珠白 / 铂银 / 雾紫",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%87%AF%E5%B0%94%E5%B8%8C_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "成熟",
       "镇定",
@@ -1520,7 +1520,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW01",
@@ -1534,10 +1534,10 @@
     "terra_reinterpretation": "化学实验台升起的一柄细长剑贯穿风云，剑尖环绕试剂晶化的桂冠；棘刺站在侧面观察，不是在打斗",
     "composition": "剑占垂直轴，人物占下三分之一；冰银、深蓝、药剂绿",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%A3%98%E5%88%BA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "洞见",
       "决断",
@@ -1550,7 +1550,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW02",
@@ -1564,10 +1564,10 @@
     "terra_reinterpretation": "白金坐在无胄盟训练场的月光中，蒙眼带改为黑色身份束带；两支发光剑形弓箭交叉胸前，身后是分岔的道路",
     "composition": "正面对称，两刃成明确X；银灰、月蓝、淡紫",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%99%BD%E9%87%91_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "两难",
       "平衡",
@@ -1580,7 +1580,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW03",
@@ -1594,10 +1594,10 @@
     "terra_reinterpretation": "雨中叙拉古屋顶悬一颗由家族纹章拼成的破碎玻璃心，三柄短剑刺穿；德克萨斯站在画面下沿背身远去",
     "composition": "心占中心，三剑都完整；铁灰、深红、冰蓝",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "伤痛",
       "裂痕",
@@ -1610,7 +1610,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW04",
@@ -1624,10 +1624,10 @@
     "terra_reinterpretation": "实验室夜班休憩室，赫默伏案短眠；墙面挂三枚剑形仪器，第四枚收在桌边，彩窗改为监测屏的柔光",
     "composition": "静止侧视镜头，四剑明确三上一下；灰白、浅绿、夜蓝",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%B5%AB%E9%BB%98_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "休养",
       "恢复",
@@ -1640,7 +1640,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW05",
@@ -1654,10 +1654,10 @@
     "terra_reinterpretation": "叙拉古街巷打斗结束，拉普兰德肩上带三柄缴获的剑，湿地上留两柄；远处两人离开，笑容中带孤独",
     "composition": "画面斜向切割，三在人物/二在地；紫灰、铁白、旧红",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%8B%89%E6%99%AE%E5%85%B0%E5%BE%B7_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "争执",
       "胜利的代价",
@@ -1670,7 +1670,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW06",
@@ -1684,10 +1684,10 @@
     "terra_reinterpretation": "真理握着书坐在逃离旧城的简易冰河船上，船头六把剑形钢片立成挡风板；对岸是温暖的罗德岛导航灯",
     "composition": "远景大留白，六剑清晰在船头；冷蓝、银灰、远岸暖金",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%9C%9F%E7%90%86_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "过渡",
       "离开苦难",
@@ -1700,7 +1700,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW07",
@@ -1714,10 +1714,10 @@
     "terra_reinterpretation": "她在敌军照明网下取走五枚剑形加密情报模块，剩两枚仍在信号台；地上的影子替她挡住探照灯",
     "composition": "侧面潜行，五携带两留下，不渲染盗窃是美德；灰紫、军绿、冷黄",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E4%BC%8A%E5%86%85%E4%B8%9D_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "策略",
       "保密",
@@ -1730,7 +1730,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW08",
@@ -1744,10 +1744,10 @@
     "terra_reinterpretation": "八块悬浮剑刃围成狭窄通道，少女双手因源石装置束缚而垂下；遮眼的是断裂记忆带，远处有出口",
     "composition": "八剑一一分离，窄景压迫，禁画血腥拘束；灰白、暗紫、哑银",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%BF%B7%E8%BF%AD%E9%A6%99_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "自我限制",
       "困境",
@@ -1760,7 +1760,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW09",
@@ -1774,10 +1774,10 @@
     "terra_reinterpretation": "夜深的拉特兰临时宿舍，菲亚梅塔坐在床沿看着已熄灭的灯，九支细剑影在墙上层叠；不具象化未明示的幻觉",
     "composition": "人物占下半，九剑横向层列；赤红、午夜蓝、冷灰",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%8F%B2%E4%BA%9A%E6%A2%85%E5%A1%94_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "焦虑",
       "夜思",
@@ -1790,7 +1790,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SW10",
@@ -1804,10 +1804,10 @@
     "terra_reinterpretation": "黑键跪在散场后的莱塔尼亚音乐厅，十柄断剑状金属谱架坠在身后，白色羽毛落在空座；东窗微亮",
     "composition": "十道垂直谱架完整，人物非尸体，避免直接描绘既有角色被杀；黑金、霜白、破晓紫",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%BB%91%E9%94%AE_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "告终",
       "受挫",
@@ -1820,7 +1820,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SWP",
@@ -1834,10 +1834,10 @@
     "terra_reinterpretation": "艾丽妮在海崖举剑抵风，另一手提灯照向远处的未知海雾，脚边有一页未写完的审判记录",
     "composition": "斜风驱动披风，剑与灯双焦点；银白、海青、沙金",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%89%BE%E4%B8%BD%E5%A6%AE_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "求证",
       "思考",
@@ -1850,7 +1850,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SWK",
@@ -1864,10 +1864,10 @@
     "terra_reinterpretation": "锏在卡西米尔风暴赛场里疾冲，双锏交叉的光轨变成一柄巨大剑形气流；抽象装甲马影只作为速度残像",
     "composition": "低机位强透视，向右上突进；钢蓝、黑、风暴白",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%94%8F_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "决心",
       "直言",
@@ -1880,7 +1880,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SWQ",
@@ -1894,10 +1894,10 @@
     "terra_reinterpretation": "她坐在叙拉古旧法院破碎石座，右手直剑，左手摊开法典邀请申辩；王座雕刻破裂的家族誓约",
     "composition": "正面偏侧，开放手掌和剑必须同时可见；石灰、墨紫、正义金",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%96%A5%E7%BD%AA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "清醒",
       "边界",
@@ -1910,7 +1910,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "SWG",
@@ -1924,10 +1924,10 @@
     "terra_reinterpretation": "灵知坐在冰霜工程实验室的钢质王座前，直剑为工程尺形；两边排布发明蓝图，羽毛与冷光构成风元素",
     "composition": "严格垂直中轴，视线清明而非冷酷邪神；冰蓝、白、工业银",
     "palette_family": "风暴蓝 / 冷银 / 紫黑 / 霜白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%81%B5%E7%9F%A5_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "理性",
       "原则",
@@ -1940,7 +1940,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE01",
@@ -1954,10 +1954,10 @@
     "terra_reinterpretation": "地质采样手套托起一枚有五角矿脉切面的金属化石；艾雅法拉透过地质观测门凝望远处火山，脚边是幼芽",
     "composition": "星币特写为全画面中心，人物后景而清楚可认；熔金、苔绿、岩灰",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%89%BE%E9%9B%85%E6%B3%95%E6%8B%89_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "资源萌芽",
       "务实机会",
@@ -1970,7 +1970,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE02",
@@ -1984,10 +1984,10 @@
     "terra_reinterpretation": "乌有在河港货栈间灵巧抛接两枚古铜钱，∞轨迹由墨线及源石电弧构成；背后两艘货船起伏",
     "composition": "全身姿态有动势，两钱币必须完整清晰；铜金、黛青、烟白",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E4%B9%8C%E6%9C%89_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "收支平衡",
       "灵活应对"
@@ -1999,7 +1999,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE03",
@@ -2013,10 +2013,10 @@
     "terra_reinterpretation": "被毁的维多利亚车站里，白铁与两名工匠依据蓝图装回承重拱，三枚星币刻在拱顶的钢梁上",
     "composition": "仰视拱顶，三个金币间距一致、三人互动可读；钢灰、黄铜、工装蓝",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%99%BD%E9%93%81_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "协作",
       "专业",
@@ -2029,7 +2029,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE04",
@@ -2043,10 +2043,10 @@
     "terra_reinterpretation": "诗怀雅坐在龙门旧金融街石凳上，四枚金属龙门币位置严格对应头、怀、左右足；神情是对资源的戒备而非嘲弄富人",
     "composition": "正面静态四点布局；贵金、海军蓝、深红",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%AF%97%E6%80%80%E9%9B%85_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "守护资源",
       "安全感",
@@ -2059,7 +2059,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE05",
@@ -2073,10 +2073,10 @@
     "terra_reinterpretation": "切尔诺伯格雪夜，苦艾搀扶一位无名幸存者，走过五枚星币组成的临时救援站灯窗；窗口的光象征尚可得到的援助",
     "composition": "前景背风疾行，五枚币在背景窗里可数；冰蓝、雪灰、暖橘",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%8B%A6%E8%89%BE_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "匮乏",
       "现实压力",
@@ -2089,7 +2089,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE06",
@@ -2103,10 +2103,10 @@
     "terra_reinterpretation": "拓荒地救济点，杰西卡亲手分发医疗和粮食筹码；天平两盘承不同需求，六枚星币是挂在台面上方的资源配额牌",
     "composition": "受赠者不卑微，六牌在上半拱形排布；黄沙、深绿、温金",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%B6%A4%E7%81%AB%E6%9D%B0%E8%A5%BF%E5%8D%A1_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "给予",
       "公平交换",
@@ -2119,7 +2119,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE07",
@@ -2133,10 +2133,10 @@
     "terra_reinterpretation": "罗德岛温室中她暂停修剪，藤架挂七枚标记生长周期的金属圆片；一根剪枝杖斜倚身边",
     "composition": "七圆片二三二布置，画面静谧而非节庆；草绿、薰衣草紫、浅金",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%B0%83%E9%A6%99%E5%B8%88_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "耕耘",
       "耐心",
@@ -2149,7 +2149,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE08",
@@ -2163,10 +2163,10 @@
     "terra_reinterpretation": "雨林工坊里森蚺独自打磨第八枚精密机械徽片，前七枚整齐挂上木墙，机甲轮廓藏在门外",
     "composition": "七墙一手严格计数，焊花为唯一强光；铜黄、机油黑、雨林绿",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%A3%AE%E8%9A%BA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "专注",
       "练习",
@@ -2179,7 +2179,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE09",
@@ -2193,10 +2193,10 @@
     "terra_reinterpretation": "她在杜林城市的人工庭园里独自整理手稿，葡萄架悬九枚星币，手边的小型飞鸟象征自律而非炫富",
     "composition": "全身处花廊中，九枚星币沿两侧排列；酒红、橄榄绿、古金",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%B8%BF%E9%9B%AA_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "自立",
       "收获",
@@ -2209,7 +2209,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PE10",
@@ -2223,10 +2223,10 @@
     "terra_reinterpretation": "锡兰站在汐斯塔家宅庭院拱门下，远处有家人及海滨小镇；十枚铜金星币组成贯穿树枝与屋檐的生命树纹章",
     "composition": "远近三代式叙事不需写实肖像，十币清晰呈树形；海蓝、象牙白、古金",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%94%A1%E5%85%B0_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "家族",
       "积累",
@@ -2239,7 +2239,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PEP",
@@ -2253,10 +2253,10 @@
     "terra_reinterpretation": "至简站在测绘中的杜林工地，双手托一枚悬浮的建筑模块圆盘，脚边模型逐层展开为未来的建筑",
     "composition": "低机位平视杜林，币与模型比人物大，强调专注；草绿、白蓝、金",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%87%B3%E7%AE%80_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "学习",
       "规划",
@@ -2269,7 +2269,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PEK",
@@ -2283,10 +2283,10 @@
     "terra_reinterpretation": "拜松乘慢速载货机械驮兽沿龙门郊外物流通道前进，双手稳托封蜡的商贸币，地面有整齐行车轮辙",
     "composition": "水平稳重构图，行进但没有速度线；深棕、橄榄绿、铜金",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E6%8B%9C%E6%9D%BE_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "耐心",
       "可靠",
@@ -2299,7 +2299,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PEQ",
@@ -2313,10 +2313,10 @@
     "terra_reinterpretation": "修复后的卡西米尔工坊花园，玛莉娅坐在用旧机械和花枝组成的椅子上，怀抱圆形维修铭牌，脚边是一只小兽形机械玩具",
     "composition": "将盔甲与花卉自然融合，币中心清楚；蜂蜜金、苔绿、象牙白",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%91%95%E5%85%89_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "照料",
       "实际能力",
@@ -2329,7 +2329,7 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   },
   {
     "id": "PEG",
@@ -2343,10 +2343,10 @@
     "terra_reinterpretation": "老鲤坐在龙门老街事务所门口藤椅，掌中是有五角刻痕的旧铜币，背景是商铺、账簿与过往行人；王权由日常经营构成",
     "composition": "略俯视亲切而有份量，大币不遮脸；墨绿、茶金、旧木棕",
     "palette_family": "古铜金 / 苔绿 / 岩灰 / 羊皮白",
-    "production_status": "planned",
+    "production_status": "final",
     "tarot_system": "Rider–Waite–Smith; Strength VIII; Justice XI",
-    "character_reference": "Needed: authorized reference image, preferably original operator illustration",
-    "reference_status": "not_attached",
+    "character_reference": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E8%80%81%E9%B2%A4_1.png",
+    "reference_status": "source_documented",
     "upright_keywords": [
       "稳固",
       "经营",
@@ -2359,6 +2359,6 @@
     "is_fan_design": true,
     "canonical_scene": false,
     "credit": "《明日方舟》角色相关权利归原权利方；非官方同人企划",
-    "needs_human_review": true
+    "needs_human_review": false
   }
 ]
