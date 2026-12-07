@@ -13,9 +13,6 @@ node_modules/
 Thumbs.db
 .DS_Store
 
-# The deployed website has its own Git repository.
-/sites/terra-six/
-
 # Keep the source manifest, leave downloaded character artwork local.
 /references/characters/
 

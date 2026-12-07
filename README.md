@@ -91,7 +91,7 @@ python .\produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6-fla
 
 ## 绒面牌桌与离线解读
 
-网站源码位于独立的 Sites Git 工作区 `sites/terra-six`。入口是 `dist/sandbox/index.html`。在站点仓库运行 `python -m http.server --directory dist` 后，可以在本地浏览器打开 `/sandbox/`。
+网站源码与测试由本仓库统一管理，位于 `sites/terra-six`。入口是 `dist/sandbox/index.html`。在该目录运行 `python -m http.server --directory dist` 后，可以在本地浏览器打开 `/sandbox/`。
 
 牌桌以浏览器安全随机源洗牌，每张牌独立掷一次正逆位。选中的牌从剩余牌堆移除。九种牌阵共用配置、桌面和移动端布局。用户主动保存离线资源后，可在该浏览器离线打开牌桌。问题和本局结果仅保留在页面内存中。
 
