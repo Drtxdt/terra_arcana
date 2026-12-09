@@ -20,7 +20,7 @@ def sync_labels(text, labels):
 
 def export(target=RELEASE):
     cards = json.loads((ROOT / "catalog/cards.json").read_text(encoding="utf-8"))
-    rows = {c["id"]: {key: c[key] for key in ("arcana", "upright_keywords", "reversed_keywords")} for c in cards}
+    rows = {c["id"]: {key: c[key] for key in ("arcana", "upright_keywords", "reversed_keywords", "prts")} for c in cards}
     if len(cards) != 78 or len(rows) != 78:
         raise ValueError("Expected 78 unique cards")
     book = json.loads((ROOT / "catalog/meanings.json").read_text(encoding="utf-8"))
