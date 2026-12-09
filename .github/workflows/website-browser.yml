@@ -5,12 +5,17 @@ defaults:
     working-directory: web
 jobs:
   chromium:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install playwright==1.52.0
+      - run: python -m pip install playwright==1.52.0 pillow==11.2.1
       - run: python -m playwright install --with-deps chromium
-      - run: python tests/browser.py
+      - run: python -u tests/browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: observatory-browser-captures
+          path: output/review/observatory/*.png

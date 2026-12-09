@@ -120,6 +120,8 @@ python tools/produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6
 
 运行 `node tools/render_reading_samples.mjs` 可重放六组已记录的抽牌，并更新[深度解读校样](docs/reading-samples.md)。
 
+[牌桌视觉验收](docs/visual-review/README.md)收录六种视口的实测牌宽，以及抽牌、完整牌阵、阅读和图鉴的浏览器截图。
+
 ## 离线解读
 
 网站源码与测试由本仓库统一管理，位于 `web`。入口是 `public/sandbox/index.html`。在该目录运行 `python -m http.server --directory public` 后，可以在本地浏览器打开 `/sandbox/`。

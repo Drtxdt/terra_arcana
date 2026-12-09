@@ -131,7 +131,7 @@ main { padding: var(--lg) 0 max(var(--lg), env(safe-area-inset-bottom)); }
   position: relative; height: clamp(416px,calc(100svh - 222px),710px); min-height: var(--shelf-min,460px);
   overflow: clip; border-radius: 0 0 var(--radius) var(--radius); scrollbar-color: #758476 #1b2b2b;
 }
-.exhibiting #viewport { min-height: 0; overflow: auto; overscroll-behavior: contain; }
+.exhibiting #viewport { min-height: 0; overflow: auto; overscroll-behavior-x: contain; }
 #surface {
   position: relative; overflow: hidden; user-select: none; -webkit-user-select: none;
   background: radial-gradient(ellipse at 50% 66%,#314644 0%,#263b39 45%,#1d302f 80%,#1c2b2b 100%);
@@ -256,6 +256,9 @@ figcaption { margin: .6rem auto 0; font: .93rem/1.4 var(--serif); overflow-wrap:
   .actions { flex-shrink: 0; margin: 0; }
   #viewport { height: clamp(410px,59svh,650px); }
 }
+@media (min-width: 640px) and (max-width: 999px) {
+  .folio, #entry { grid-template-columns: minmax(220px,.85fr) minmax(0,1.15fr); gap: 1.5rem; }
+}
 @media (max-width: 639px) {
   .masthead { min-height: 60px; }
   .brand { gap: .6rem; }
@@ -274,12 +277,9 @@ figcaption { margin: .6rem auto 0; font: .93rem/1.4 var(--serif); overflow-wrap:
   .field select,.field input { min-height: 44px; }
   .table-head { padding: .45rem .85rem; }
   #viewport { height: clamp(398px,53svh,575px); }
-  #chart-tools { display: grid; grid-template-columns: 1fr auto; gap: .3rem; padding-inline: .6rem; }
-  #map-panel { display: contents; }
-  #map-panel summary { grid-column: 1; grid-row: 1; }
-  #map-panel[open] { display: block; grid-column: 1 / -1; }
-  #map-panel[open] + .position-controls { grid-column: 2; grid-row: 1; align-self: start; }
-  .position-controls { gap: 2px; }
+  #chart-tools { position: relative; display: block; padding-inline: .6rem; }
+  #map-panel summary { padding-block: .72rem; }
+  .position-controls { position: absolute; top: .45rem; right: .6rem; gap: 2px; }
   .position-controls button { width: 32px; }
   #current-slot { min-width: 0; font-size: .8rem; }
   .command { align-items: flex-start; flex-wrap: wrap; gap: .45rem; }

@@ -89,7 +89,7 @@ export const copy = {
             "obstacle",
             "supply"
           ],
-          "起点「{start}」提示你{startHinge}。沿途遇到「{obstacle}」所示的阻力时，补给位的「{supply}」有实际用处，它提醒你{supplyHinge}。"
+          "起点「{start}」提示你{startHinge}。到了阻碍位「{obstacle}」，先{obstacleHinge}。这一段路上可以借用「{supply}」的补给，试着{supplyHinge}。"
         ],
         [
           [
