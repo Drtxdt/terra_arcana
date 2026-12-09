@@ -31,8 +31,12 @@ def export(target=RELEASE):
         article = stories[card_id]
         for direction in ("upright", "reversed"):
             side = article[direction]
-            if not all(side.get(key) for key in ("core", "challenge", "advice", "themes", "essay", "historical")):
+            if not all(side.get(key) for key in ("core", "challenge", "advice", "themes", "essay", "historical", "limit", "hinge")):
                 raise ValueError(f"Incomplete meaning: {card_id}/{direction}")
+            for topic in ("study", "career", "relationship", "choice", "growth"):
+                note = side.get("applications", {}).get(topic, {})
+                if not note.get("focus") or not note.get("text"):
+                    raise ValueError(f"Missing topic application: {card_id}/{direction}/{topic}")
         row.update(article)
     payload = {"edition": book["edition"], "sources": book["sources"], "cards": rows}
     target.write_bytes((json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode())

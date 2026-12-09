@@ -111,11 +111,14 @@ python tools/produce.py --ids MA02,MA13,CU07 --stage draft --model gpt-image-2.6
 | 修改内容 | 原稿位置 |
 | --- | --- |
 | 标题、表单、状态提示、牌阵名称 | `copy.ui`、`copy.controls`、`copy.states`、`copy.roles`、`copy.spreadNames` |
-| 阅读模式、主题应用、跨牌段落 | `copy.reader`、`copy.applications`、`copy.relations` |
-| 单牌稿、符号、干员构图 | `cards.<ID>` 下的 `upright`、`reversed`、`symbol`、`terra` |
+| 阅读标题、牌位职责、按牌阵组织的概览 | `copy.reader`、`copy.roleNotes`、`copy.relations` |
+| 单牌稿、符号、干员构图 | `cards.<ID>` 下的 `symbol`、`terra`、正逆位各自的 `essay`、`limit`、`hinge` |
+| 学业、职业、关系、选择、成长的逐牌情境 | `cards.<ID>.upright.applications` 与 `reversed.applications` |
 | 参考资料与署名 | `sources` 和各牌的 `sourceIds`、`modern`、`historical` |
 
 两份开放数据固定到具体提交。维护者可以运行 `python tools/import_reading_sources.py --check` 联网核对；去掉参数会重新导入参考字段。原典英文与本作的现代解读分别展示。早期六牌原型保留历史界面。
+
+运行 `node tools/render_reading_samples.mjs` 可重放六组已记录的抽牌，并更新[深度解读校样](docs/reading-samples.md)。
 
 ## 离线解读
 

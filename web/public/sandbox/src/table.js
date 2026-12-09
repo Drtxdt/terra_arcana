@@ -318,6 +318,7 @@ function evidence(parent,row){
   paragraph(panel,'summary',copy.reader.evidence);
   paragraph(panel,'h4',copy.reader.traditional);
   paragraph(panel,'p',row.record.symbol+' · '+row.keywords.join('、'));
+  if(row.record.imageReading)paragraph(panel,'p',row.record.imageReading);
   paragraph(panel,'p',row.position.label+' · '+row.position.meaning);
   paragraph(panel,'h4',copy.reader.historical);
   const quote=paragraph(panel,'blockquote',row.side.historical);quote.lang='en';
@@ -335,35 +336,51 @@ function evidence(parent,row){
   sourceLink(panel,copy.reader.license,sources.tarovia.license);
   paragraph(panel,'p',sources.tarovia.note);
 }
-function renderReading(mode=placed.length<=3?'deep':'short'){
+function renderReading(){
   const target=$('reading');target.replaceChildren();target.hidden=false;
   const result=interpret($('question').value,placed.map(v=>v.card),spreads[spreadId],meanings);
-  paragraph(target,'h2',copy.reader.title);
-  const controls=document.createElement('div');controls.className='reading-modes';target.append(controls);
+  const intro=document.createElement('div');intro.className='overview';target.append(intro);
+  paragraph(intro,'h2',copy.reader.title);
+  if($('question').value.trim())paragraph(intro,'p',$('question').value.trim()).className='asked';
+  paragraph(intro,'h3',copy.reader.overview);
+  for(const b of result.synthesis)paragraph(intro,'p',b.text);
+  paragraph(target,'h3',copy.reader.chapters);
+  const chapters=document.createElement('div');chapters.className='chapters';target.append(chapters);
+  chapters.setAttribute('role','group');chapters.setAttribute('aria-label',copy.reader.chapterList);
+  let index=0,mode='deep';
+  const buttons=result.rows.map((row,i)=>{
+    const button=paragraph(chapters,'button',row.position.label);button.type='button';
+    button.onclick=()=>{index=i;showChapter();};return button;
+  });
+  const folio=document.createElement('div');folio.className='folio';target.append(folio);
+  const figure=document.createElement('figure'),art=document.createElement('button'),img=new Image();
+  art.type='button';art.append(img);art.onclick=()=>zoom(placed[index]);figure.append(art);
+  const caption=paragraph(figure,'figcaption','');folio.append(figure);
+  const sheet=document.createElement('div');folio.append(sheet);
+  const title=paragraph(sheet,'h3','');title.setAttribute('aria-live','polite');
+  const controls=document.createElement('div');controls.className='reading-modes';sheet.append(controls);
   for(const key of ['short','deep']){
-    const button=paragraph(controls,'button',copy.reader[key]);
-    button.type='button';button.dataset.mode=key;
-    button.setAttribute('aria-pressed',String(mode===key));
-    button.onclick=()=>{renderReading(key);target.querySelector('[data-mode="'+key+'"]').focus({preventScroll:true});};
+    const button=paragraph(controls,'button',copy.reader[key]);button.type='button';button.dataset.mode=key;
+    button.onclick=()=>{mode=key;showChapter();};
   }
-  function together(){
-    if(!result.synthesis.length)return;
-    if(result.rows.length>1)paragraph(target,'h3',copy.reader.together);
-    for(const b of result.synthesis)paragraph(target,'p',b.text);
-  }
-  if(mode==='short')together();
-  for(const row of result.rows){
-    const section=document.createElement('article');target.append(section);
-    paragraph(section,'h3',row.position.label+' · '+row.card.title+' · '+row.card.operator+'｜'+copy.reader[row.dir]);
+  const section=document.createElement('article');sheet.append(section);
+  function showChapter(){
+    const row=result.rows[index];
+    buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===index)));
+    for(const btn of controls.children)btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode));
+    img.src=placed[index].img.src;img.alt=row.card.title+' · '+row.card.operator;
+    img.classList.toggle('inverted',row.card.reversed);art.setAttribute('aria-label',img.alt+copy.controls.zoom);
+    caption.textContent=row.card.mark+' · '+row.card.en;
+    title.textContent=row.position.label+' · '+row.card.title+' · '+row.card.operator+'｜'+copy.reader[row.dir];
+    section.replaceChildren();
     if(mode==='deep'){
-      for(const b of row.blocks){
-        paragraph(section,'p',b.text);
-
-      }
-      evidence(section,row);
-    }else paragraph(section,'p',row.text);
+      paragraph(section,'h4',copy.reader.terra);paragraph(section,'p',row.blocks[0].text);
+      paragraph(section,'h4',copy.reader.orientation);paragraph(section,'p',row.blocks[1].text);
+    }
+    paragraph(section,'h4',copy.reader.position);paragraph(section,'p',row.blocks[2].text);
+    if(mode==='deep')evidence(section,row);
   }
-  if(mode==='deep')together();
+  showChapter();
   const log=document.createElement('details');target.append(log);
   paragraph(log,'summary',copy.reader.log);
   for(const event of journal.slice(1))paragraph(log,'p',format(copy.reader.logLine,{

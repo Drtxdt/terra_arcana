@@ -1,19 +1,19 @@
 import {copy} from '../data/copy.js';
 const roles=copy.roles;
 const line3=[[0,0],[1,0],[2,0]];
-function spread(name, ids, points, mobile=points) {
-  return {name, positions:ids.split(' ').map((id,i)=>({id,label:roles[id][0],meaning:roles[id][1],point:points[i],mobile:mobile[i]}))};
+function spread(id, ids, points, mobile=points) {
+  return {id, name:copy.spreadNames[id], positions:ids.split(' ').map((id,i)=>({id,label:roles[id][0],meaning:roles[id][1],point:points[i],mobile:mobile[i]}))};
 }
 export const spreads={
-  one:spread(copy.spreadNames.one,'focus',[[0,0]]),
-  time:spread(copy.spreadNames.time,'past present future',line3),
-  guidance:spread(copy.spreadNames.guidance,'present obstacle advice',line3),
-  relationship:spread(copy.spreadNames.relationship,'self other bond',line3),
-  decision:spread(copy.spreadNames.decision,'present a b cost advice',[[1,0],[0,1],[2,1],[1,1],[1,2]]),
-  route:spread(copy.spreadNames.route,'start obstacle supply ally next end',[[0,0],[1,.25],[2,0],[2,1.25],[1,1.5],[0,1.25]]),
-  horseshoe:spread(copy.spreadNames.horseshoe,'past present under obstacle outside advice future',[[0,0],[1,.65],[2,1.15],[3,1.4],[4,1.15],[5,.65],[6,0]],[[0,0],[0,1],[0,2],[1,2.35],[2,2],[2,1],[2,0]]),
-  eight:spread(copy.spreadNames.eight,'past present under obstacle outside stance advice future',Array.from({length:8},(_,i)=>[i%4,Math.floor(i/4)])),
-  celtic:spread(copy.spreadNames.celtic,'focus obstacle under past aim future stance outside hope outcome',[[1,1],[2,1],[1.5,2.5],[0,1],[1.5,0],[3,1],[4,3],[4,2],[4,1],[4,0]],[[1,1],[1,2],[1,3],[0,1.5],[1,0],[2,1.5],[3,3],[3,2],[3,1],[3,0]])
+  one:spread('one','focus',[[0,0]]),
+  time:spread('time','past present future',line3),
+  guidance:spread('guidance','present obstacle advice',line3),
+  relationship:spread('relationship','self other bond',line3),
+  decision:spread('decision','present a b cost advice',[[1,0],[0,1],[2,1],[1,1],[1,2]]),
+  route:spread('route','start obstacle supply ally next end',[[0,0],[1,.25],[2,0],[2,1.25],[1,1.5],[0,1.25]]),
+  horseshoe:spread('horseshoe','past present under obstacle outside advice future',[[0,0],[1,.65],[2,1.15],[3,1.4],[4,1.15],[5,.65],[6,0]],[[0,0],[0,1],[0,2],[1,2.35],[2,2],[2,1],[2,0]]),
+  eight:spread('eight','past present under obstacle outside stance advice future',Array.from({length:8},(_,i)=>[i%4,Math.floor(i/4)])),
+  celtic:spread('celtic','focus obstacle under past aim future stance outside hope outcome',[[1,1],[2,1],[1.5,2.5],[0,1],[1.5,0],[3,1],[4,3],[4,2],[4,1],[4,0]],[[1,1],[1,2],[1,3],[0,1.5],[1,0],[2,1.5],[3,3],[3,2],[3,1],[3,0]])
 };
 const cardRatio = 1984 / 1152;
 const bound = (n, min, max) => Math.max(min, Math.min(n, max));
