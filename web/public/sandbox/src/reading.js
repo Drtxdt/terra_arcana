@@ -1,67 +1,95 @@
-const domains=[
-  ['career','工作',/实习|投递|简历|求职|面试|职场|工作|同事|辞职|转岗/g,'找一件最近发生的工作或求职小事，看看哪些环节由你决定。'],
-  ['study','学习',/考试|考研|学业|复习|学习|课程|作业/g,'选一道题或一次学习经历，把已经掌握的部分和仍需练习的部分写下来。'],
-  ['relationship','关系',/感情|恋爱|伴侣|分手|恋人|朋友|沟通|复合/g,'回想一次具体对话，分开记录对方说过的话和你对它的理解。'],
-  ['choice','选择',/选择|方案|取舍|选哪|二选一/g,'写下两个选项各自的代价，再标出你最在意的条件。'],
-  ['growth','个人成长',/成长|自我|习惯|方向感|目标/g,'回想最近一次做出不同选择的时刻，从那里寻找可以重复的小改变。']
+import {copy} from '../data/copy.js';
+
+const subjectWords = {
+  career: /实习|求职|投递|简历|面试|应聘|工作|上班|岗位|职业|事业|辞职|转岗|跳槽|同事|升职|项目交付/g,
+  study: /考试|考研|备考|学业|复习|学习|学期|课程|作业|期末|错题|选课|读研|高考|论文/g,
+  relationship: /感情|恋爱|伴侣|分手|恋人|朋友|友情|沟通|复合|相处|对象|婚姻|约会|表白|冷战/g,
+  growth: /成长|自我|习惯|方向感|自律|拖延|目标|坚持|作息/g
+};
+const states = [
+  ['unwilling', /不想(?:去)?工作|不想上班/], ['seeking', /没有工作|没工作|失业/],
+  ['blocked', /(求职|实习|面试|工作|投递).{0,12}(不顺|受阻|碰壁|没回|失败)/]
 ];
-const signals=[
-  [/不想(?:去)?工作|不想上班/,'意愿','可以先分清，你想避开的是哪项任务或哪种环境。'],
-  [/没有工作|没工作|失业/,'空档','给下一步安排一个可承受的时间范围。'],
-  [/(求职|实习|面试|工作|投递).{0,10}(不顺|受阻|碰壁|没回应|失败)/,'受阻','从最近一次受阻的经历中，找一个可以获得反馈的环节。']
-];
-export function parseQuestion(raw=''){
-  const q=raw.trim();
-  const matches=domains.map(([id,name,pattern,prompt])=>({id,name,prompt,score:[...q.matchAll(pattern)].length})).sort((a,b)=>b.score-a.score);
-  const best=matches[0],matched=best.score>0&&best.score>matches[1].score;
-  const signal=signals.find(([p])=>p.test(q));
-  const intent=/怎么|怎样|如何|应该|建议|调整/.test(q)?'advice':/哪个|哪种|要不要|是否|二选一/.test(q)?'compare':'reflect';
-  return {domain:matched?best.id:'general',label:matched?best.name:'通用',intent,
-    signal:signal?.[1]??'',prompt:signal?.[2]??(matched?best.prompt:'想一件与你的问题有关的具体经历，用它核对下面的牌义。')};
+export function parseQuestion(question = '') {
+  const ranked = Object.entries(subjectWords)
+    .map(([key, pattern]) => [key, [...question.matchAll(pattern)].length])
+    .sort((a,b) => b[1] - a[1]);
+  const compare = /选哪|哪个|哪种|要不要|是否|二选一|还是|取舍|选择|比较|方案/.test(question);
+  let domain = ranked[0][1] > ranked[1][1] ? ranked[0][0] : 'general';
+  if (!ranked[0][1] && compare) domain = 'choice';
+  const intent = compare ? 'compare' : /怎么|怎样|如何|应该|建议|调整|分配/.test(question) ? 'advice' : 'reflect';
+  const jobSearch = domain === 'career' && /找实习|投递|求职|找工作|面试|实习.{0,8}不顺/.test(question);
+  const state = states.find(([, pattern]) => pattern.test(question))?.[0];
+  let focus = domain;
+  if (domain === 'study' && /复习|备考|期末/.test(question) && /时间|分配|安排|来不及|计划/.test(question)) focus = 'revision';
+  else if (domain === 'relationship' && /重新|和好|复合|少联系|沟通很少/.test(question)) focus = 'reconnect';
+  else if (intent === 'compare' && ['career','study'].includes(domain)) focus = domain + 'Choice';
+  else if (jobSearch) focus = 'jobSearch';
+  else if (domain === 'career' && state) focus = state;
+  return {domain, intent, focus, jobSearch, label:copy.domainLabels[domain], signal:state ? copy.signalLabels[state] : ''};
 }
-const angles={
-  obstacle:'challenge',cost:'challenge',hope:'challenge',advice:'advice',next:'advice',supply:'advice',ally:'advice'
-};
-const themes={reflection:'反思',action:'行动',constraint:'限制',freedom:'自主',connection:'联结',conflict:'分歧',recovery:'修复',change:'转变',stability:'稳定',craft:'练习'};
-const reflections={
-  past:'回看一件已经发生的事，哪段经验延续到了现在？',present:'今天有哪些细节能印证这层含义？',future:'如果照现在的做法走下去，哪些信号值得继续观察？',
-  self:'你最想让对方了解哪一点？',other:'把这点作为一个可以向对方求证的问题。',bond:'想想这种模式怎样在两次互动之间重复。',
-  a:'若走第一条路，哪些条件已经具备？',b:'若走第二条路，你愿意为它留出什么？',cost:'这一取舍需要投入多少时间和精力？',
-  stance:'你目前有哪些选择余地？',hope:'你期待的结果和担心的结果，各有什么依据？'
-};
-const contextBridges={
-  career:'放回工作情境，可以在哪一项任务或一次沟通中验证这个线索？',
-  study:'下一次学习时，可以通过哪项小练习观察变化？',
-  relationship:'下一次交谈时，可以怎样开口，听到对方自己的说法？',
-  choice:'用同一个条件重新比较两个选项，哪一处取舍更清楚了？',
-  growth:'回到最近的生活记录，哪一个小习惯值得试着改变？'
-};
-const suitNames={cups:'情感与关系',wands:'意愿与行动',swords:'判断与表达',pentacles:'资源与实践'};
-export function interpret(question,cards,config,meanings){
-  const context=parseQuestion(question);
-  const rows=cards.map((card,i)=>{
-    const position=config.positions[i],dir=card.reversed?'reversed':'upright',record=meanings[card.id];
-    const side=record[dir],angle=angles[position.id]||'core';
-    return {card,position,dir,side,keywords:record[dir+'_keywords'],arcana:record.arcana,text:side[angle],reflection:reflections[position.id]||''};
-  });
-  const relations=[];
-  const findTheme=t=>rows.find(r=>r.side.themes.includes(t));
-  for(const [a,b] of [['constraint','freedom'],['action','reflection'],['change','stability'],['connection','conflict']]){
-    const x=findTheme(a),y=rows.find(r=>r!==x&&r.side.themes.includes(b));
-    if(x&&y){relations.push('「'+x.card.title+'」带出'+themes[a]+'，「'+y.card.title+'」带出'+themes[b]+'。把两张牌放在一起看，你眼下更需要给哪一边留些空间？');break;}
+
+const angles = {obstacle:'challenge',cost:'challenge',hope:'challenge',advice:'advice',next:'advice',supply:'advice',ally:'advice'};
+export const format = (template, values) => template.replace(/\{(\w+)\}/g, (_,key) => values[key]);
+function block(type, text, rows, evidence) {
+  return {type, text, cardIds:rows.map(r => r.card.id), evidence};
+}
+
+function chapter(card, position, record, context) {
+  const dir = card.reversed ? 'reversed' : 'upright';
+  const side = record[dir], angle = angles[position.id] || 'core';
+  const row = {card, position, record, side, dir, arcana:record.arcana, keywords:record[dir + '_keywords'], text:side[angle]};
+  const tailored = context.jobSearch && side.jobSearch;
+  const application = tailored || side.applications[context.domain]?.text;
+  row.blocks = [
+    block('terra', record.terra, [row], ['terra']),
+    block('orientation', side.essay + side.limit, [row], [dir + '.essay', dir + '.limit']),
+    block('position', copy.roleNotes[position.id] + (application || side[angle]), [row],
+      [position.id, dir + '.' + (tailored ? 'jobSearch' : application ? 'applications.' + context.domain : angle)])
+  ];
+  return row;
+}
+
+function joinCards(rows, spread, context) {
+  if (!rows.length) return [];
+  const words = copy.relations;
+  const result = [];
+  const lead = words.leads[context.focus];
+  if (lead) result.push(block('question', lead, [], [context.focus]));
+  const byRole = new Map(rows.map(row => [row.position.id, row]));
+  for (const [roles, template] of words.paths[spread.id] || []) {
+    const sequence = roles.map(id => byRole.get(id));
+    if (sequence.some(row => !row)) continue;
+    const values = {};
+    for (const row of sequence) {
+      values[row.position.id] = row.card.title;
+      values[row.position.id + 'Hinge'] = row.side.applications[context.domain]?.focus || row.side.hinge;
+    }
+    result.push(block('sequence', format(template, values), sequence, sequence.map(row =>
+      context.domain === 'general' ? row.dir + '.hinge' : row.dir + '.applications.' + context.domain + '.focus')));
   }
-  for(const theme of Object.keys(themes)){
-    const same=rows.filter(r=>r.side.themes.includes(theme));
-    if(same.length>1){relations.push('从「'+same[0].position.label+'」到「'+same[1].position.label+'」，两处都出现了'+themes[theme]+'的线索。可以回到这两个牌位，看看同一个主题如何影响不同环节。');break;}
+  for (const [pair, topics] of Object.entries(words.pairs)) {
+    const body = topics[context.domain];
+    if (!body) continue;
+    const [a,b] = pair.split('/');
+    const left = rows.find(row => row.side.themes.includes(a) && rows.some(other => other !== row && other.side.themes.includes(b)));
+    const right = rows.find(row => row !== left && row.side.themes.includes(b));
+    if (left && right) {
+      result.push(block('contrast', format(words.pairLead, {first:left.card.title, last:right.card.title}) + body,
+        [left, right], [a, b, context.domain]));
+      break;
+    }
   }
-  const obstacle=rows.find(r=>r.position.id==='obstacle'),advice=rows.find(r=>r.position.id==='advice'||r.position.id==='next');
-  if(obstacle&&advice)relations.push('面对「'+obstacle.card.title+'」提示的'+obstacle.keywords[0]+'，可以试着从「'+advice.card.title+'」的'+advice.keywords[0]+'入手。');
-  const groups=Object.keys(suitNames).concat('major').map(id=>[id,rows.filter(r=>r.arcana===id)]).sort((a,b)=>b[1].length-a[1].length);
-  const [id,group]=groups[0];
-  if(group.length>=2&&group.length>=rows.length/2)relations.push(group.length+' 张'+(id==='major'?'大阿尔卡那将注意力带向较长期的选择。':'同花色牌共同指向'+suitNames[id]+'，这个角度值得单独回顾。'));
-  if(rows.length>1&&!relations.length)relations.push('从「'+rows[0].card.title+'」的'+rows[0].keywords[0]+'读到「'+rows.at(-1).card.title+'」的'+rows.at(-1).keywords[0]+'，哪一个更贴近你能观察到的事实？');
-  const last=rows.find(r=>r.position.id==='advice')||rows.at(-1);
-  const bridge=contextBridges[context.domain];
-  if(bridge)relations.push('带着「'+last.card.title+'」的'+last.keywords[0]+'再看你的问题。'+bridge);
-  return {context,rows,relations};
+  for (const [family, text] of Object.entries(words.suite)) {
+    const related = rows.filter(row => row.arcana === family);
+    if (related.length >= 2 && related.length > rows.length / 2) result.push(block('family', text, related, [family]));
+  }
+  return result;
+}
+
+export function interpret(question, cards, spread, meanings) {
+  const context = parseQuestion(question);
+  const rows = cards.map((card,i) => chapter(card, spread.positions[i], meanings[card.id], context));
+  const synthesis = joinCards(rows, spread, context);
+  return {context, rows, synthesis, relations:synthesis.map(b => b.text)};
 }

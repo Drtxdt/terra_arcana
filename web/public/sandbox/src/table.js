@@ -1,24 +1,70 @@
 import {shuffle,takeCard} from './session.js';
-import {interpret} from './reading.js';
-import {spreads,layoutSlots} from './spreads.js';
+import {copy} from '../data/copy.js';
+import {interpret,format} from './reading.js';
+import {spreads,selectionLayout,exhibitionLayout} from './spreads.js';
 let spreadId='time';
 const $=id=>document.getElementById(id);
 const table=$('table'), pieces=$('pieces'), slots=$('slots'), act=$('act');
+const viewport=$('viewport'), surface=$('surface');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let catalog=[], remaining=[], placed=[], phase='idle', n=3, cursor=0;
 let journal=[];
 let epoch=0, timer=0, raf=0, snapping=false, gesture=null, auto=false, opening=[];
-let W=0,H=0,bw=0,bh=0,step=0, anchors=[], lastPick=0;
+let W=0,H=0,bw=0,bh=0,step=0, deck, anchors=[], lastPick=0;
+let activeSlot=0;
 const nodes=new Map(), poses=new WeakMap();
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 const duration=ms=>reduced.matches?0:ms;
+const exhibiting=()=>phase==='full'||phase==='reading';
 function dimensions(){
-  W=table.clientWidth;H=table.clientHeight;
-  bw=Math.min(W<620?W*.31:W*.185,H*.235,164);bh=bw*1984/1152;
+  table.classList.toggle('exhibiting',exhibiting());
+  $('chart-tools').hidden=!exhibiting();
+  W=viewport.clientWidth;
+  const shelf=selectionLayout(n,placed.length,W,viewport.clientHeight);
+  viewport.style.setProperty('--shelf-min',shelf.minHeight+'px');
+  H=viewport.clientHeight;
+  deck=shelf.deck;bw=deck.w;bh=deck.h;
+  surface.style.setProperty('--deck-y',deck.y+'px');
   step=Math.max(23,Math.min(bw*.36,W/14+7));
-  anchors=layoutSlots(spreads[spreadId],W,H,['full','reading'].includes(phase));
+  const frame=exhibiting()?exhibitionLayout(spreads[spreadId],W,H):shelf;
+  surface.style.width=frame.width+'px';surface.style.height=frame.height+'px';
+  anchors=frame.anchors;
+  if(exhibiting())buildMap(frame);
 }
+function buildMap({coords,columns,rows}){
+  const map=$('spread-map');
+  map.style.setProperty('--columns',columns+1);map.style.setProperty('--rows',rows+1);
+  for(const [i,[x,y]] of coords.entries()){
+    let button=map.children[i];
+    if(!button){
+      button=document.createElement('button');button.type='button';
+      button.onclick=()=>locate(i);map.append(button);
+    }
+    button.textContent=spreads[spreadId].positions[i].label;
+    button.style.left=((x+.5)/(columns+1)*100)+'%';button.style.top=((y+.5)/(rows+1)*100)+'%';
+  }
+  while(map.children.length>coords.length)map.lastChild.remove();
+  markPosition();
+}
+function markPosition(){
+  for(const [i,button] of Array.from($('spread-map').children).entries()){
+    button.setAttribute('aria-current',String(i===activeSlot));
+    slots.children[i]?.classList.toggle('current',i===activeSlot);
+  }
+  $('current-slot').textContent=(activeSlot+1)+' / '+n+' · '+spreads[spreadId].positions[activeSlot].label;
+  placed.forEach((v,i)=>{v.el.tabIndex=i===activeSlot?0:-1;});
+  $('prev-slot').disabled=activeSlot===0;$('next-slot').disabled=activeSlot===n-1;
+}
+function locate(index,instant=false){
+  if(!exhibiting())return;
+  activeSlot=clamp(index,0,n-1);markPosition();
+  const p=anchors[activeSlot];
+  viewport.scrollTo({left:p.x-viewport.clientWidth/2,top:p.y+12-viewport.clientHeight/2,
+    behavior:instant||reduced.matches?'instant':'smooth'});
+}
+$('prev-slot').onclick=()=>locate(activeSlot-1);
+$('next-slot').onclick=()=>locate(activeSlot+1);
 function move(el,{x,y,w,r=0},instant=false){
   const t='translate3d('+(x-bw/2)+'px,'+(y-bh/2)+'px,0) rotate('+r+'deg) scale('+w/bw+')';
   el.style.width=bw+'px';el.style.height=bh+'px';
@@ -28,7 +74,7 @@ function move(el,{x,y,w,r=0},instant=false){
 }
 function make(card){
   const el=document.createElement('button');el.className='piece';el.type='button';el.tabIndex=-1;
-  el.dataset.card=card.id;el.setAttribute('aria-label','选择这张牌');
+  el.dataset.card=card.id;el.setAttribute('aria-label',copy.controls.select);
   el.innerHTML='<span class="lift"><span class="orientation"><span class="turn"><span class="back"></span><span class="front"></span></span></span></span>';
   pieces.append(el);nodes.set(card.id,el);return el;
 }
@@ -38,16 +84,19 @@ function slotLayout(){
   }
   while(slots.children.length>n)slots.lastChild.remove();
   anchors.forEach((p,i)=>{
-    const el=slots.children[i];el.style.cssText='width:'+p.w+'px;height:'+p.h+'px;transform:translate('+(p.x-p.w/2)+'px,'+(p.y-p.h/2)+'px)';
-    el.classList.toggle('next',phase==='choose'&&placed.length===i);el.firstElementChild.textContent=spreads[spreadId].positions[i].label;
+    const el=slots.children[i];el.hidden=!p.visible;
+    el.style.cssText='width:'+p.w+'px;height:'+p.h+'px;transform:translate('+(p.x-p.w/2)+'px,'+(p.y-p.h/2)+'px)';
+    el.classList.toggle('next',!exhibiting()&&placed.length===i);
+    el.classList.toggle('current',exhibiting()&&activeSlot===i);
+    el.firstElementChild.textContent=spreads[spreadId].positions[i].label;
   });
 }
 function fanPose(d){
   const span=W<620?4.5:7, u=clamp(d/span,-1.2,1.2);
-  return {x:W/2+d*step,y:H*.74+u*u*Math.min(26,H*.04),w:bw*(1-.12*Math.min(1,Math.abs(u))),r:u*(W<620?13:21)};
+  return {x:W/2+d*step,y:deck.y+u*u*deck.curve,w:bw*(1-.12*Math.min(1,Math.abs(u))),r:u*(W<620?13:21)};
 }
 function stackPose(d){
-  return {x:W/2+d*1.35,y:H*.72-Math.abs(d)*.65,w:bw,r:d*1.15};
+  return {x:W/2+d*1.35,y:deck.y-Math.abs(d)*.65,w:bw,r:d*1.15};
 }
 let layoutKey='';
 function layout(instant=false){
@@ -78,21 +127,22 @@ function layout(instant=false){
       }else el.remove();
     }
   }
-  placed.forEach((v,i)=>{v.el.style.zIndex=String(200+i);move(v.el,anchors[i],instant);});
+  placed.forEach((v,i)=>{v.el.hidden=!anchors[i].visible;v.el.style.zIndex=String(200+i);move(v.el,anchors[i],instant);});
 }
 function ui(){
   const full=phase==='full'||phase==='reading';
-  $('phase').textContent=({idle:'备牌',shuffle:'洗牌中',choose:'选牌',placing:'落牌',full:'牌阵已就位',reading:'牌阵已揭示'})[phase];
+  $('phase').textContent=copy.states.phase[phase];
   $('count').textContent=placed.length+' / '+n;
-  $('hint').textContent=({idle:'选好牌阵，准备好时开始。',shuffle:'牌叠正在交错归拢。',placing:'牌正落入牌位。',choose:'左右拨动，轻点或向上拖出一张牌。',full:'轻点牌背翻开，点已揭示的牌可放大。',reading:'轻点牌面，细看这张牌。'})[phase];
-  act.textContent=({idle:'洗牌',shuffle:'跳过洗牌',placing:'落位中…',choose:'抽取中间牌',full:auto?'揭示中…':'依次揭示',reading:'再来一局'})[phase];
+  $('hint').textContent=copy.states.hint[phase];
+  act.textContent=copy.states.action[auto?"auto":phase];
   act.disabled=auto||phase==='placing'||!catalog.length;
-  $('restart').hidden=phase!=='full'&&phase!=='choose';
+  $('restart').hidden=!full&&phase!=='choose';
   $('question').disabled=phase!=='idle';$('spread-select').disabled=phase!=='idle';$('rev').disabled=phase!=='idle';
-  for(const v of placed){v.el.disabled=!full;v.el.tabIndex=full?0:-1;}
+  placed.forEach((v,i)=>{v.el.disabled=!full;v.el.tabIndex=full&&i===activeSlot?0:-1;});
 }
 function stopScroll(){cancelAnimationFrame(raf);raf=0;snapping=false;}
 function reset(){
+  activeSlot=0;$('map-panel').open=false;viewport.scrollTo(0,0);
   $('question').value='';$('reading').hidden=true;$('reading').replaceChildren();
   epoch++;clearTimeout(timer);stopScroll();for(const a of opening)a.cancel();opening=[];
   gesture=null;auto=false;phase='idle';journal=[];placed=[];nodes.clear();pieces.replaceChildren();
@@ -134,7 +184,7 @@ function pick(el){
   stopScroll();lastPick=performance.now();const card=takeCard(remaining,i);
   journal.push({event:'draw',index:i,id:card.id,reversed:card.reversed,slot:placed.length});
   const v={card,el,shown:false};placed.push(v);el.dataset.placed=String(placed.length-1);el.style.opacity='1';
-  el.classList.remove('selectable');el.setAttribute('aria-label',spreads[spreadId].positions[placed.length-1].label+'，翻开');
+  el.classList.remove('selectable');el.setAttribute('aria-label',spreads[spreadId].positions[placed.length-1].label+copy.controls.reveal);
   const print=document.createElement('span');print.className='print';
   const img=new Image();img.alt='';img.src='assets/cards/'+card.id+'.webp';
   const mark=document.createElement('span');mark.className='mark';mark.textContent=card.mark;
@@ -142,32 +192,37 @@ function pick(el){
   print.append(img,mark,title);el.querySelector('.front').append(print);v.img=img;
   cursor=clamp(Math.round(cursor)-(i<cursor?1:0),0,remaining.length-1);
   phase='placing';layout();ui();
-  const finish=()=>{phase=placed.length===n?'full':'choose';layout();ui();};
+  const finish=()=>{phase=placed.length===n?'full':'choose';layout();ui();if(exhibiting())locate(0,true);};
   if(reduced.matches)finish();else timer=setTimeout(finish,340);
 }
 async function reveal(v){
   if(!v||v.shown||v.loading||!['full','reading'].includes(phase))return;
   const id=epoch;v.loading=true;
   try{if(!v.img.complete||!v.img.naturalWidth){if(v.img.complete)v.img.src='assets/cards/'+v.card.id+'.webp';await v.img.decode();}}
-  catch{if(id===epoch)$('hint').textContent='牌面未加载，请再点一次重试。';return;}
+  catch{if(id===epoch)$('hint').textContent=copy.controls.imageFailure;return;}
   finally{v.loading=false;}
   if(id!==epoch)return;
   v.shown=true;v.el.classList.toggle('reverse',v.card.reversed);v.el.classList.add('revealed');
-  v.el.setAttribute('aria-label',v.card.title+'，'+(v.card.reversed?'逆位':'正位')+'，放大');
+  v.el.setAttribute('aria-label',v.card.title+'，'+(v.card.reversed?copy.reader.reversed:copy.reader.upright)+copy.controls.zoom);
   if(placed.every(x=>x.shown)){phase='reading';renderReading();}ui();
 }
 async function sequence(){
   if(auto)return;const id=epoch;auto=true;ui();
-  for(const v of placed){if(epoch!==id)return;if(!v.shown){await reveal(v);if(epoch!==id)return;if(!v.shown)break;await wait(duration(270));}}
+  for(const [i,v] of placed.entries()){if(epoch!==id)return;if(!v.shown){locate(i);await reveal(v);if(epoch!==id)return;if(!v.shown)break;await wait(duration(270));}}
   if(id===epoch){auto=false;ui();}
 }
 function zoom(v){
-  const im=new Image();im.src=v.img.src;im.alt=v.card.title;
-  im.style.transform=v.card.reversed?'rotate(180deg)':'';
-  $('large').replaceChildren(im);$('caption').textContent=v.card.mark+' · '+v.card.title+' · '+v.card.operator+' · '+(v.card.reversed?'逆位':'正位')+' ｜ '+v.card.en;
+  showArt(v.card,v.img.src,true);
+}
+function showArt(card,src,withDirection){
+  const im=new Image();im.src=src;im.alt=card.title+' · '+card.operator;
+  im.classList.toggle('inverted',!!card.reversed);
+  const parts=[card.mark,card.title,card.operator,card.en];
+  if(withDirection)parts.push(copy.reader[card.reversed?'reversed':'upright']);
+  $('large').replaceChildren(im);$('caption').textContent=parts.join(' · ');
   $('zoom').showModal();
 }
-function primaryAction(){if(phase==='idle')begin();else if(phase==='shuffle')openFan();else if(phase==='choose')pick(nodes.get(remaining[Math.round(cursor)].id));else if(phase==='full')sequence();else if(phase==='reading')reset()}
+function primaryAction(){if(phase==='idle')begin();else if(phase==='shuffle')openFan();else if(phase==='choose')pick(nodes.get(remaining[Math.round(cursor)].id));else if(phase==='full')sequence();else if(phase==='reading'){$('reading').tabIndex=-1;$('reading').focus();$('reading').scrollIntoView({block:'start'});}}
 let touchAction=null,lastTouchAction=-Infinity;
 act.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')touchAction={id:e.pointerId,x:e.clientX,y:e.clientY};});
 act.addEventListener('pointercancel',()=>touchAction=null);
@@ -183,18 +238,28 @@ selector.onchange=()=>{
 };
 $('offline').onclick=async()=>{
   const button=$('offline'),status=$('offline-status');button.disabled=true;
-  status.textContent='正在保存牌桌和 78 张牌面…';
+  status.textContent=copy.controls.offlineSaving;
   try{
-    await navigator.serviceWorker.register('./offline.js');
-    const reg=await navigator.serviceWorker.ready,channel=new MessageChannel();
+    const reg=await navigator.serviceWorker.register('./offline.js');
+    const worker=reg.installing||reg.waiting||reg.active,channel=new MessageChannel();
+    if(!worker)throw Error();
+    if(worker.state!=='activated')await new Promise((resolve,reject)=>{
+      function changed(){
+        if(worker.state==='activated'||worker.state==='redundant'){
+          worker.removeEventListener('statechange',changed);
+          if(worker.state==='activated')resolve();else reject(Error());
+        }
+      }
+      worker.addEventListener('statechange',changed);changed();
+    });
     const saved=new Promise((resolve,reject)=>{
       const timeout=setTimeout(()=>reject(Error()),120000);
       channel.port1.onmessage=e=>{clearTimeout(timeout);channel.port1.close();resolve(e.data);};
     });
-    reg.active.postMessage('prepare',[channel.port2]);
+    worker.postMessage('prepare',[channel.port2]);
     if(!await saved)throw Error();
-    status.textContent='已保存，可以在此浏览器离线打开牌桌。';
-  }catch{status.textContent='保存失败，请保持联网并重试。';}
+    status.textContent=copy.controls.offlineReady;
+  }catch{status.textContent=copy.controls.offlineFailure;}
   finally{button.disabled=false;}
 };
 $('help').onclick=()=>$('guide').showModal();
@@ -202,7 +267,8 @@ table.addEventListener('click',e=>{
   const el=e.target.closest('.piece');if(!el)return;
   if(el.hasAttribute('data-placed')){
     if(performance.now()-lastPick<220)return;
-    const v=placed[Number(el.dataset.placed)];if(v.shown)zoom(v);else reveal(v);
+    const i=Number(el.dataset.placed);activeSlot=i;markPosition();
+    const v=placed[i];if(v.shown)zoom(v);else reveal(v);
   }else if(e.detail===0)pick(el);
 });
 function neighborShift(el, active){
@@ -250,55 +316,151 @@ table.addEventListener('wheel',e=>{
 },{passive:false});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&gesture){endPointer({pointerId:gesture.id},true);return;}
+  if(exhibiting()&&e.target.closest?.('.piece[data-placed]')&&['ArrowLeft','ArrowRight'].includes(e.key)){
+    e.preventDefault();locate(activeSlot+(e.key==='ArrowRight'?1:-1));
+    placed[activeSlot].el.focus({preventScroll:true});return;
+  }
   if(phase!=='choose'||document.querySelector('dialog[open]')||!['ArrowLeft','ArrowRight'].includes(e.key))return;
   e.preventDefault();stopScroll();cursor=clamp(Math.round(cursor)+(e.key==='ArrowRight'?1:-1),0,remaining.length-1);layout(reduced.matches);
   nodes.get(remaining[cursor].id)?.focus({preventScroll:true});
 });
 window.addEventListener('blur',()=>{if(gesture)endPointer({pointerId:gesture.id},true);stopScroll();});
-new ResizeObserver(()=>{layoutKey='';if(gesture)endPointer({pointerId:gesture.id},true);layout(true)}).observe(table);
-let meanings={};
+new ResizeObserver(()=>{layoutKey='';if(gesture)endPointer({pointerId:gesture.id},true);layout(true);if(exhibiting())locate(activeSlot,true)}).observe(viewport);
+let meanings={},sources={};
 function paragraph(parent,tag,content){
   const el=document.createElement(tag);el.textContent=content;parent.append(el);return el;
+}
+function sourceLink(parent,text,href){
+  const a=paragraph(parent,'a',text);
+  a.href=href;a.target='_blank';a.rel='noopener noreferrer';
+}
+function evidence(parent,row){
+  const panel=document.createElement('details');parent.append(panel);
+  paragraph(panel,'summary',copy.reader.evidence);
+  paragraph(panel,'h4',copy.reader.traditional);
+  paragraph(panel,'p',row.record.symbol+' · '+row.keywords.join('、'));
+  if(row.record.imageReading)paragraph(panel,'p',row.record.imageReading);
+  if(row.position)paragraph(panel,'p',row.position.label+' · '+row.position.meaning);
+  paragraph(panel,'h4',copy.reader.historical);
+  const quote=paragraph(panel,'blockquote',row.side.historical);quote.lang='en';
+  for(const source of [sources.waite,sources.starTarot]){
+    sourceLink(panel,source.label,source.url);paragraph(panel,'p',source.note);
+    if(source.license)sourceLink(panel,copy.reader.license,source.license);
+  }
+  paragraph(panel,'h4',copy.reader.modern);
+  paragraph(panel,'p',row.record.modern.core);
+  for(const sample of row.record.modern.contexts){
+    paragraph(panel,'h5',sample.heading);paragraph(panel,'p',sample.text);
+  }
+  sourceLink(panel,sources.tarovia.label,sources.tarovia.url);
+  sourceLink(panel,copy.reader.cardSource,row.record.modern.url);
+  sourceLink(panel,copy.reader.license,sources.tarovia.license);
+  paragraph(panel,'p',sources.tarovia.note);
 }
 function renderReading(){
   const target=$('reading');target.replaceChildren();target.hidden=false;
   const result=interpret($('question').value,placed.map(v=>v.card),spreads[spreadId],meanings);
-  paragraph(target,'h2','本次解读');
-  const {context}=result;
-  const intentText={advice:'可以尝试的行动',compare:'比较选择的条件',reflect:'值得观察的线索'};
-  paragraph(target,'p',context.label+' · '+intentText[context.intent]+(context.signal?' · '+context.signal:''));
-  paragraph(target,'p',context.prompt);
-  for(const row of result.rows){
-    const box=document.createElement('details');target.append(box);
-    paragraph(box,'summary',row.position.label+' · '+row.card.title+'（'+(row.card.reversed?'逆位':'正位')+'）');
-    paragraph(box,'p',row.position.meaning+'。'+row.text);
-    if(row.reflection)paragraph(box,'p',row.reflection);
-    paragraph(box,'p','牌义依据 · '+row.keywords.join('、'));
-    if(row.text!==row.side.core)paragraph(box,'p',row.side.core);
+  const intro=document.createElement('div');intro.className='overview';target.append(intro);
+  paragraph(intro,'h2',copy.reader.title);
+  if($('question').value.trim())paragraph(intro,'p',$('question').value.trim()).className='asked';
+  paragraph(intro,'h3',copy.reader.overview);
+  for(const b of result.synthesis)paragraph(intro,'p',b.text);
+  paragraph(target,'h3',copy.reader.chapters);
+  const chapters=document.createElement('div');chapters.className='chapters';target.append(chapters);
+  chapters.setAttribute('role','group');chapters.setAttribute('aria-label',copy.reader.chapterList);
+  let index=0,mode='deep';
+  const buttons=result.rows.map((row,i)=>{
+    const button=paragraph(chapters,'button',row.position.label);button.type='button';
+    button.onclick=()=>{index=i;showChapter();};return button;
+  });
+  const folio=document.createElement('div');folio.className='folio';target.append(folio);
+  const figure=document.createElement('figure'),art=document.createElement('button'),img=new Image();
+  art.type='button';art.append(img);art.onclick=()=>zoom(placed[index]);figure.append(art);
+  const caption=paragraph(figure,'figcaption','');folio.append(figure);
+  const sheet=document.createElement('div');folio.append(sheet);
+  const title=paragraph(sheet,'h3','');title.setAttribute('aria-live','polite');
+  const controls=document.createElement('div');controls.className='reading-modes';sheet.append(controls);
+  for(const key of ['short','deep']){
+    const button=paragraph(controls,'button',copy.reader[key]);button.type='button';button.dataset.mode=key;
+    button.onclick=()=>{mode=key;showChapter();};
   }
-  if(result.relations.length){paragraph(target,'h3','合起来看');for(const line of result.relations)paragraph(target,'p',line);}
-  else paragraph(target,'p',result.rows[0].side.advice);
-  const log=document.createElement('details');target.append(log);paragraph(log,'summary','查看本局抽牌记录');
-  for(const event of journal.slice(1))paragraph(log,'p',spreads[spreadId].positions[event.slot].label+' · 从剩余牌堆第 '+(event.index+1)+' 张抽出 · '+event.id+' · '+(event.reversed?'逆位':'正位'));
+  const section=document.createElement('article');sheet.append(section);
+  const paging=document.createElement('div');paging.className='chapter-paging';sheet.append(paging);
+  const previous=paragraph(paging,'button',copy.ui.previous),next=paragraph(paging,'button',copy.ui.next);
+  paging.hidden=result.rows.length===1;
+  for(const [button,delta] of [[previous,-1],[next,1]]){
+    button.type='button';button.onclick=()=>{
+      index+=delta;showChapter();title.tabIndex=-1;title.focus({preventScroll:true});folio.scrollIntoView({block:'start'});
+    };
+  }
+  function showChapter(){
+    const row=result.rows[index];
+    previous.disabled=index===0;next.disabled=index===result.rows.length-1;
+    buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===index)));
+    for(const btn of controls.children)btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode));
+    const src=placed[index].img.src;
+    if(img.src!==src&&!reduced.matches){
+      for(const animation of img.getAnimations())animation.cancel();
+      img.animate([{opacity:.55},{opacity:1}],{duration:180,easing:'ease-out'});
+    }
+    img.src=src;img.alt=row.card.title+' · '+row.card.operator;
+    img.classList.toggle('inverted',row.card.reversed);art.setAttribute('aria-label',img.alt+copy.controls.zoom);
+    caption.textContent=row.card.mark+' · '+row.card.en;
+    title.textContent=row.position.label+' · '+row.card.title+' · '+row.card.operator+'｜'+copy.reader[row.dir];
+    section.replaceChildren();
+    if(mode==='deep'){
+      paragraph(section,'h4',copy.reader.terra);paragraph(section,'p',row.blocks[0].text);
+      paragraph(section,'h4',copy.reader.orientation);paragraph(section,'p',row.blocks[1].text);
+    }
+    paragraph(section,'h4',copy.reader.position);paragraph(section,'p',row.blocks[2].text);
+    if(mode==='deep')evidence(section,row);
+  }
+  showChapter();
+  const log=document.createElement('details');target.append(log);
+  paragraph(log,'summary',copy.reader.log);
+  for(const event of journal.slice(1))paragraph(log,'p',format(copy.reader.logLine,{
+    slot:spreads[spreadId].positions[event.slot].label,index:event.index+1,id:event.id,
+    direction:copy.reader[event.reversed?'reversed':'upright']}));
 }
 function showEntry(){
   const card=catalog.find(c=>c.id===$('catalog-list').value);
   if(!card)return;
   const entry=$('entry'),record=meanings[card.id];entry.replaceChildren();
-  paragraph(entry,'h3',card.title+' · '+card.operator);
-  for(const [dir,label] of [['upright','正位'],['reversed','逆位']]){
-    paragraph(entry,'h4',label);
-    paragraph(entry,'p',record[dir+'_keywords'].join(' · '));
-    for(const key of ['core','challenge','advice'])paragraph(entry,'p',record[dir][key]);
+  const figure=document.createElement('figure'),button=document.createElement('button'),img=new Image();
+  button.type='button';img.alt=card.title+' · '+card.operator;img.src='assets/cards/'+card.id+'.webp';
+  button.setAttribute('aria-label',img.alt+copy.controls.zoom);button.onclick=()=>showArt(card,img.src,false);
+  button.append(img);figure.append(button);paragraph(figure,'figcaption',card.mark+' · '+card.en);entry.append(figure);
+  const notes=document.createElement('div');entry.append(notes);
+  paragraph(notes,'h3',card.title+' · '+card.operator);
+  const byline=paragraph(notes,'p',copy.suits[record.arcana]+'　');byline.className='byline';
+  sourceLink(byline,copy.ui.operatorProfile,record.prts);
+  paragraph(notes,'p',record.terra);
+  for(const dir of ['upright','reversed']){
+    const side=record[dir],keywords=record[dir+'_keywords'];
+    const section=document.createElement('section');section.className='direction-note';notes.append(section);
+    paragraph(section,'h4',copy.reader[dir]+' · '+keywords.join('、'));
+    paragraph(section,'p',side.essay+side.limit);paragraph(section,'p',side.advice);
+    evidence(section,{record,side,keywords});
   }
 }
+function filterCatalog(){
+  const select=$('catalog-list'),previous=select.value,suit=$('suit-filter').value;
+  const filtered=catalog.filter(c=>!suit||meanings[c.id].arcana===suit);
+  select.replaceChildren(...filtered.map(c=>new Option(c.mark+' · '+c.title+' · '+c.operator,c.id)));
+  if(filtered.some(c=>c.id===previous))select.value=previous;
+  if($('library').open)showEntry();
+}
+$('suit-filter').onchange=filterCatalog;
 $('catalog-list').onchange=showEntry;
 $('atlas').onclick=()=>{showEntry();$('library').showModal();};
 async function readJSON(path){const r=await fetch(path);if(!r.ok)throw Error(path);return r.json();}
 try{
-  [catalog,meanings]=await Promise.all([readJSON('data/deck.json'),readJSON('data/meanings.json')]);
-  for(const c of catalog)$('catalog-list').add(new Option(c.mark+' · '+c.title+' · '+c.operator,c.id));
+  const [deck,book]=await Promise.all([readJSON('data/deck.json'),readJSON('data/meanings.json')]);
+  catalog=deck;meanings=book.cards;sources=book.sources;
+  $('suit-filter').add(new Option(copy.ui.allSuits,''));
+  for(const [id,label] of Object.entries(copy.suits))$('suit-filter').add(new Option(label,id));
+  filterCatalog();
   reset();
 }
-catch{$('hint').textContent='牌组加载失败，请刷新重试。';}
+catch{$('hint').textContent=copy.controls.loadFailure;}
 
