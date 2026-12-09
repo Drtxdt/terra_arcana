@@ -15,29 +15,50 @@ export const spreads={
   eight:spread(copy.spreadNames.eight,'past present under obstacle outside stance advice future',Array.from({length:8},(_,i)=>[i%4,Math.floor(i/4)])),
   celtic:spread(copy.spreadNames.celtic,'focus obstacle under past aim future stance outside hope outcome',[[1,1],[2,1],[1.5,2.5],[0,1],[1.5,0],[3,1],[4,3],[4,2],[4,1],[4,0]],[[1,1],[1,2],[1,3],[0,1.5],[1,0],[2,1.5],[3,3],[3,2],[3,1],[3,0]])
 };
-const cardRatio=1984/1152;
+const cardRatio = 1984 / 1152;
+const bound = (n, min, max) => Math.max(min, Math.min(n, max));
 
-export function deckLayout(width,height) {
-  // Reserve room for rotated fan edges, the curved baseline and hover lift.
-  const lane=Math.min(320,Math.max(138,height*.35));
-  const top=height-lane;
-  const w=Math.min(width*.25,(lane-42)/2.12,164);
-  return {top,w,h:w*cardRatio,y:top+lane*.49,curve:Math.min(17,lane*.05)};
+// During selection only recent backs and the next destination occupy the upper shelf.
+export function selectionLayout(count, drawn, width, availableHeight) {
+  const compact = width < 640;
+  const w = compact ? bound(width * .34, 112, 138) : bound(width * .17, 152, 176);
+  const h = w * cardRatio;
+  const shelfWidth = compact ? 76 : 94;
+  const shelfHeight = shelfWidth * cardRatio;
+  const pitch = shelfWidth + (compact ? 18 : 28);
+  const visible = Math.min(count, drawn + 1, Math.max(1, Math.floor((width - 12) / pitch)));
+  const stop = Math.min(count, drawn + 1);
+  const first = stop - visible;
+  const minHeight = Math.ceil(20 + shelfHeight + 28 + 34 + h + 58);
+  const height = Math.max(availableHeight, minHeight);
+  const slack = height - minHeight;
+  const anchors = Array.from({length: count}, (_, i) => ({
+    x: width / 2 + (i - first - (visible - 1) / 2) * pitch,
+    y: 20 + shelfHeight / 2 + slack * .25,
+    w: shelfWidth, h: shelfHeight, visible: i >= first && i < stop
+  }));
+  return {width, height, minHeight, anchors, deck: {w, h, y: height - 52 - h / 2 - slack * .24, curve: 16}};
 }
 
-export function layoutSlots(config,width,height,finished) {
-  const mobile=width<620;
-  const coords=config.positions.map(p=>mobile?p.mobile:p.point);
-  const cols=1+Math.max(...coords.map(p=>p[0])), rows=1+Math.max(...coords.map(p=>p[1]));
-  const inset=mobile?10:20, columnGap=mobile?6:14;
-  // Each row owns the card, its caption and the space before the next card.
-  const caption=24, rowGap=mobile?8:12;
-  const bottom=finished?height-inset:deckLayout(width,height).top-8;
-  const available=bottom-inset;
-  const cell=(width-2*inset)/cols;
-  const w=Math.min(cell-columnGap,((available+rowGap)/rows-caption-rowGap)/cardRatio,finished?255:178);
-  const h=w*cardRatio, pitch=h+caption+rowGap;
-  const dx=Math.min(cell,Math.max(w+columnGap,mobile?68:88));
-  const top=inset+(available-(rows*pitch-rowGap))/2;
-  return coords.map(([x,y])=>({x:width/2+(x-(cols-1)/2)*dx,y:top+h/2+y*pitch,w,h,r:0}));
+// Size the canvas from the cards. The viewport can pan in both axes.
+export function exhibitionLayout(config, width, height) {
+  const compact = width < 640;
+  const count = config.positions.length;
+  const coords = config.positions.map(p => compact ? p.mobile : p.point);
+  const columns = Math.max(...coords.map(([x]) => x));
+  const rows = Math.max(...coords.map(([, y]) => y));
+  const w = count === 1 ? bound(width * .61, 168, 258)
+    : count === 3 ? (compact ? 162 : bound((width - 90) / 3, 184, 224))
+    : compact ? 142 : bound(width * .15, 156, 178);
+  const h = w * cardRatio;
+  const dx = w + (compact ? 18 : 28), dy = h + 48;
+  const padding = compact ? 18 : 28;
+  const canvasWidth = Math.max(width, columns * dx + w + padding * 2);
+  const canvasHeight = Math.max(height, rows * dy + h + 28 + padding * 2);
+  const anchors = coords.map(([x,y]) => ({
+    x: (canvasWidth - columns * dx) / 2 + x * dx,
+    y: (canvasHeight - rows * dy - 28) / 2 + y * dy,
+    w, h, visible: true
+  }));
+  return {width: canvasWidth, height: canvasHeight, anchors, coords, columns, rows};
 }

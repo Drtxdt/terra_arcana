@@ -3,7 +3,19 @@
 <body><header><div class="brand"><i class="sigil" aria-hidden="true"></i><b><span data-ui="brand">泰拉秘仪</span></b><span><span data-ui="brandEnglish">ARCANA OF TERRA</span></span></div><nav><button id="atlas"><span data-ui="atlas">牌义图鉴</span></button> <button id="help" data-ui-aria-label="help" aria-label="操作说明">?</button></nav></header>
 <main><div class="topline"><h1 class="visually-hidden"><span data-ui="brand">泰拉秘仪</span></h1><div class="options"><label class="spread-label"><span data-ui="spread">牌阵</span><select id="spread-select"></select></label><label class="switch"><input id="rev" type="checkbox" checked><i></i><span data-ui="reversals">正逆位</span></label></div></div>
 <label class="question-label" for="question"><span data-ui="question">有什么想问的？</span><input type="text" id="question" maxlength="300" autocomplete="off" data-ui-placeholder="optional" placeholder="可选，仅在本次牌桌使用"></label>
-<section id="table" data-ui-aria-label="table" aria-label="抽牌桌"><div class="inlay" aria-hidden="true"></div><div id="slots"></div><div id="pieces"></div></section>
+<section id="table" data-ui-aria-label="table" aria-label="抽牌桌">
+  <div id="chart-tools" hidden>
+    <details id="map-panel"><summary><span data-ui="map">牌阵概览</span></summary>
+      <div id="spread-map" role="group" data-ui-aria-label="positions" aria-label="选择牌位"></div>
+    </details>
+    <div class="position-controls">
+      <button id="prev-slot" type="button" data-ui-aria-label="previous" aria-label="上一张">‹</button>
+      <output id="current-slot"></output>
+      <button id="next-slot" type="button" data-ui-aria-label="next" aria-label="下一张">›</button>
+    </div>
+  </div>
+  <div id="viewport"><div id="surface"><div class="inlay" aria-hidden="true"></div><div id="slots"></div><div id="pieces"></div></div></div>
+</section>
 <footer><div><div class="readout"><span id="phase"><span data-ui="ready">备牌</span></span><span id="count">0 / 3</span></div><p id="hint" role="status"><span data-ui="loading">牌面加载中…</span></p></div><div class="actions"><button id="restart" hidden><span data-ui="restart">新一局</span></button><button id="act" disabled><span data-ui="shuffle">洗牌</span></button></div></footer><section id="reading" hidden data-ui-aria-label="reading" aria-label="本次解读"></section></main>
 <dialog id="library"><form method="dialog"><button><span data-ui="back">回到牌桌</span></button></form><h2><span data-ui="atlas">牌义图鉴</span></h2><label><span data-ui="selectCard">选择牌面</span><select id="catalog-list"></select></label><article id="entry"></article></dialog>
 <dialog id="guide"><h2><span data-ui="guide">牌桌操作</span></h2><p><a href="../six-card.html"><span data-ui="legacy">打开早期六张牌体验</span></a></p><p><span data-ui="chooseHelp">洗牌后左右滑动浏览。轻点牌背或向上拖出，即可放入下一个牌位。滑动时轻触可停住牌列。</span></p><p><span data-ui="revealHelp">抽齐后，点任一张翻开，或按「依次揭示」。再点已揭示的牌可放大。</span></p><p><span data-ui="keysHelp">键盘用左右方向键选牌，Enter 确认，Esc 取消拖取或关闭。</span></p><button id="offline" type="button"><span data-ui="save">保存到此设备以离线使用</span></button><p id="offline-status" role="status"></p><form method="dialog"><button><span data-ui="close">返回牌桌</span></button></form></dialog>
